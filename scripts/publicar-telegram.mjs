@@ -17,6 +17,7 @@ import { fileURLToPath } from "node:url";
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const ARCHIVO_PENDIENTES = path.join(RAIZ, "data", "pendientes-telegram.json");
+const ARCHIVO_ENVIADOS = path.join(RAIZ, "data", "enviados-telegram.json");
 const PRUEBA = process.argv.includes("--prueba");
 
 const { TELEGRAM_BOT_TOKEN, TELEGRAM_CHANNEL_ID } = process.env;
@@ -82,6 +83,7 @@ async function enviar(texto, url, grafico) {
     err.reintentarEn = datos.parameters?.retry_after;
     throw err;
   }
+  return datos.result.message_id;
 }
 
 async function main() {
@@ -101,6 +103,8 @@ async function main() {
   }
 
   const restantes = [];
+  // Registro de lo enviado (id del mensaje en el canal), para poder borrarlo o editarlo después
+  const enviados = JSON.parse(await fs.readFile(ARCHIVO_ENVIADOS, "utf8").catch(() => "[]"));
   for (const nota of pendientes) {
     const url = `${SITE_URL}${BASE_PATH}noticias/${nota.id}/`;
     const mensaje = armarMensaje(nota, url);
@@ -116,8 +120,9 @@ async function main() {
       continue;
     }
     try {
-      await enviar(mensaje, url, grafico);
-      console.log(`✓ Publicada en Telegram: ${nota.titulo}`);
+      const messageId = await enviar(mensaje, url, grafico);
+      enviados.push({ id: nota.id, message_id: messageId, fecha: new Date().toISOString(), url });
+      console.log(`✓ Publicada en Telegram (mensaje ${messageId}): ${nota.titulo}`);
       await esperar(3000); // no saturar el canal
     } catch (e) {
       console.error(`✗ ${nota.titulo}: ${e.message}`);
@@ -128,6 +133,7 @@ async function main() {
 
   if (!PRUEBA) {
     await fs.writeFile(ARCHIVO_PENDIENTES, JSON.stringify(restantes, null, 2) + "\n", "utf8");
+    await fs.writeFile(ARCHIVO_ENVIADOS, JSON.stringify(enviados, null, 2) + "\n", "utf8");
     // Si algo quedó sin enviar, el job termina en rojo para que se note en GitHub.
     if (restantes.length > 0) process.exitCode = 1;
   }

@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "2026-12-02-bitcoin-rebota-tras-su-peor-mes-desde-2022",
+    "titulo": "Bitcoin rebota a USD 60.000 tras su peor mes desde 2022, con la Fed en la mira",
+    "texto": "📉➡️📈 Bitcoin vuelve a la zona de USD 60.000 después de su peor mes desde junio de 2022. Los ETF acumulan nueve días seguidos de salidas, y el mercado ya mira la reunión de la Fed del 9 de diciembre.",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-60500-treasury-yields"
+    }
+  },
+  {
+    "id": "2026-12-02-etf-bitcoin-peor-mes-salidas-6200-millones",
+    "titulo": "Los ETF de bitcoin al contado cierran su peor mes con USD 6.200 millones de salidas",
+    "texto": "📉 Los ETF de bitcoin al contado en EE. UU. tuvieron en noviembre su peor mes desde que existen: unos USD 6.200 millones de salidas netas. Analistas lo ligan a la inflación y a la expectativa de una suba de tasas de la Fed en diciembre.",
+    "fuente": {
+      "nombre": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656"
+    }
+  },
+  {
+    "id": "2026-12-02-trump-media-pide-450-millones-con-bitcoin",
+    "titulo": "Trump Media toma USD 450 millones con su bitcoin como garantía para pagar deuda",
+    "texto": "🏛️ Trump Media pidió unos USD 450 millones con su bitcoin como garantía y recompró todos sus bonos convertibles pendientes (USD 883,5 millones). La empresa dice que buscará convertir más bitcoin en efectivo para operar.",
+    "fuente": {
+      "nombre": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc"
+    }
+  }
+]
