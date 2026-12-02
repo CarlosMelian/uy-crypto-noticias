@@ -6,47 +6,106 @@ import { SITIO, ruta } from "../config.mjs";
 const notas = (await getCollection("noticias")).sort(
   (a, b) => b.data.fecha.getTime() - a.data.fecha.getTime(),
 );
-const formato = new Intl.DateTimeFormat("es", { dateStyle: "long", timeZone: "America/Montevideo" });
+const zona = "UTC"; // el navegador las pasa a la hora local (ver Base.astro)
+const dia = new Intl.DateTimeFormat("es", { weekday: "long", day: "numeric", month: "long", timeZone: zona });
+const hora = new Intl.DateTimeFormat("es", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: zona });
+const mayuscula = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+
+const [principal, ...resto] = notas;
+
+// El resto, agrupado por día (UTC, como la fecha del nombre de archivo). La hora solo se muestra cuando cambia de una nota a la siguiente.
+const dias = [];
+for (const nota of resto) {
+  const nombre = mayuscula(dia.format(nota.data.fecha));
+  let grupo = dias.at(-1);
+  if (!grupo || grupo.nombre !== nombre) dias.push((grupo = { nombre, notas: [] }));
+  const h = hora.format(nota.data.fecha);
+  grupo.notas.push({ nota, hora: grupo.notas.at(-1)?.hora === h ? null : h, h });
+}
 ---
-<Base>
-  <section class="intro">
-    <h1>{SITIO.nombre}</h1>
-    <p>{SITIO.descripcion}</p>
-    <a class="boton" href={SITIO.telegram} target="_blank" rel="noopener">Únete al canal de Telegram</a>
-  </section>
+<Base portada>
+  {!principal && (
+    <p class="vacio">Todavía no hay notas publicadas. Mientras tanto, las noticias llegan primero al <a href={SITIO.telegram}>canal de Telegram</a>.</p>
+  )}
 
-  {notas.length === 0 && <p>Todavía no hay notas publicadas.</p>}
+  {principal && (
+    <article class="principal">
+      <p class="datos">
+        {principal.data.etiquetas[0] && <span class="etiqueta">{principal.data.etiquetas[0]}</span>}
+        <time class="fecha" datetime={principal.data.fecha.toISOString()} data-formato="dia-hora">
+          {mayuscula(dia.format(principal.data.fecha))}, {hora.format(principal.data.fecha)} UTC
+        </time>
+      </p>
+      <h2><a href={ruta(`noticias/${principal.id}/`)}>{principal.data.titulo}</a></h2>
+      <p class="resumen">{principal.data.resumen}</p>
+    </article>
+  )}
 
-  <ol class="lista">
-    {notas.map((nota) => (
-      <li>
-        <article>
-          <div class="meta">
-            {nota.data.etiquetas[0] && <span class="chip">{nota.data.etiquetas[0]}</span>}
-            <time class="fecha" datetime={nota.data.fecha.toISOString()}>{formato.format(nota.data.fecha)}</time>
-          </div>
-          <h2><a href={ruta(`noticias/${nota.id}/`)}>{nota.data.titulo}</a></h2>
-          <p>{nota.data.resumen}</p>
-        </article>
-      </li>
-    ))}
-  </ol>
+  {dias.map((grupo, i) => (
+    <section class="dia" aria-labelledby={`dia-${i}`}>
+      <h2 class="nombre-dia" id={`dia-${i}`}>{grupo.nombre}</h2>
+      <ol>
+        {grupo.notas.map(({ nota, hora: visible, h }) => (
+          <li class:list={{ tanda: visible }}>
+            <time class="fecha" datetime={nota.data.fecha.toISOString()} data-formato="hora">
+              {visible ? <span data-texto>{visible}</span> : <span class="visualmente-oculto" data-texto>{h}</span>}
+            </time>
+            <article>
+              <h3><a href={ruta(`noticias/${nota.id}/`)}>{nota.data.titulo}</a></h3>
+              <p>{nota.data.resumen}</p>
+              {nota.data.etiquetas[0] && <span class="etiqueta">{nota.data.etiquetas[0]}</span>}
+            </article>
+          </li>
+        ))}
+      </ol>
+    </section>
+  ))}
+
+  <aside class="canal">
+    <p>Recibe cada noticia en Telegram apenas sale.</p>
+    <a href={SITIO.telegram} target="_blank" rel="noopener">Unirme al canal</a>
+  </aside>
 </Base>
 
 <style>
-  .intro { margin-bottom: 32px; }
-  .intro h1 { font-size: 2rem; margin: 0 0 4px; }
-  .intro p { color: var(--gris); margin: 0 0 16px; }
-  .boton {
-    display: inline-block; background: var(--celeste); color: var(--noche); font-weight: 600;
-    text-decoration: none; padding: 10px 18px; border-radius: 8px;
+  .vacio { font-size: 1.15rem; max-width: 34em; }
+
+  .principal { padding-bottom: 40px; border-bottom: 1px solid var(--linea); }
+  .datos { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; margin: 0 0 12px; }
+  .principal h2 {
+    font-size: clamp(2rem, 5.4vw, 3.4rem);
+    font-weight: 800;
+    line-height: 1.04;
+    letter-spacing: -0.03em;
+    margin: 0 0 18px;
+    max-width: 17em;
   }
-  .boton:hover { background: var(--azul); color: var(--papel); }
-  .lista { list-style: none; padding: 0; margin: 0; }
-  .lista li { border-top: 1px solid var(--borde); padding: 20px 0; }
-  .meta { display: flex; align-items: center; gap: 10px; }
-  .lista h2 { font-size: 1.25rem; line-height: 1.3; margin: 8px 0; }
-  .lista h2 a { color: var(--noche); text-decoration: none; }
-  .lista h2 a:hover { color: var(--azul); }
-  .lista p { margin: 0; color: #2b3445; }
+  .principal h2 a, .dia h3 a { color: var(--tinta); text-decoration: none; }
+  .principal h2 a:hover, .dia h3 a:hover { color: var(--azul); }
+  .principal .resumen { font-size: 1.25rem; line-height: 1.55; margin: 0; max-width: 33em; }
+
+  .dia { margin-top: 40px; }
+  .nombre-dia { font-size: 1.05rem; font-weight: 700; margin: 0 0 4px; color: var(--piedra); }
+  .dia ol { list-style: none; margin: 0; padding: 0; }
+  .dia li {
+    display: grid; grid-template-columns: 4.5rem 1fr; gap: 0 20px;
+    padding: 20px 0;
+  }
+  .dia li + li { border-top: 1px solid var(--linea); }
+  .dia li + li.tanda { border-top-color: var(--piedra); }
+  .dia li .fecha { padding-top: 0.3em; font-weight: 600; color: var(--tinta); }
+  .dia h3 { font-size: 1.4rem; font-weight: 700; line-height: 1.2; letter-spacing: -0.015em; margin: 0 0 8px; max-width: 30em; }
+  .dia p { margin: 0 0 8px; max-width: 36em; }
+
+  .visualmente-oculto {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+  }
+
+  @media (max-width: 600px) {
+    .dia li { grid-template-columns: 1fr; }
+    .dia li:not(.tanda) .fecha { display: none; }
+    .dia li .fecha { padding: 0 0 4px; }
+    .dia h3 { font-size: 1.25rem; }
+    .principal .resumen { font-size: 1.125rem; }
+  }
 </style>
