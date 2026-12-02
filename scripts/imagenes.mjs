@@ -1,20 +1,92 @@
 // Genera las imágenes propias de cada nota (nunca se usan fotos de las fuentes):
 //   public/notas/<id>.png          tarjeta de marca, para la web y la vista previa de los links
 //   public/notas/<id>-grafico.png  gráfico de precio de 30 días, solo si la nota tiene `grafico: "<moneda>"`
-// Solo crea las que faltan: una imagen ya generada no cambia más (el gráfico queda "congelado" al día de la nota).
+//   public/notas/<id>-portada.png  imagen de la nota en la portada de la web: el tema en grande (y la línea de precio si hay gráfico)
+// Solo crea las que faltan: una imagen ya generada no cambia más (las que llevan precio quedan "congeladas" al día de la nota).
 //
 // Uso: node scripts/imagenes.mjs
+//      node scripts/imagenes.mjs --rehacer   vuelve a generar tarjetas y portadas (no las que llevan precio), p. ej. tras un cambio de diseño
 
 import fs from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
+import opentype from "opentype.js";
 import { DIR_NOTAS, RAIZ, leerFrontmatter } from "./lib.mjs";
 
 const DIR_IMG = path.join(RAIZ, "public", "notas");
 const W = 1200;
 const H = 630;
-const C = { celeste: "#568BDE", azul: "#2F5FB0", noche: "#0B0F1A", papel: "#F2F5FA", gris: "#9AA6BC" };
-const FUENTE = "DejaVu Sans, Segoe UI, Arial, sans-serif";
+// Los mismos colores que la web (src/layouts/Base.astro).
+const C = {
+  papel: "#F7F9FC", tinta: "#0F1F45", celeste: "#568BDE", azul: "#2A55A8", piedra: "#5B667D", linea: "#DFE6F2",
+  subida: "#1E8A5A", bajada: "#C9362E",
+};
+
+// El texto se convierte en trazos con la misma fuente de la web, así la imagen sale igual
+// en cualquier máquina (el runner de GitHub no tiene Schibsted Grotesk instalada).
+const DIR_FUENTES = path.join(RAIZ, "node_modules", "@fontsource", "schibsted-grotesk", "files");
+const fuentes = {};
+async function fuente(peso) {
+  if (!fuentes[peso]) {
+    const buf = await fs.readFile(path.join(DIR_FUENTES, `schibsted-grotesk-latin-${peso}-normal.woff`));
+    fuentes[peso] = opentype.parse(buf.buffer.slice(buf.byteOffset, buf.byteOffset + buf.byteLength));
+  }
+  return fuentes[peso];
+}
+for (const peso of [400, 600, 800]) await fuente(peso);
+
+/** Ancho de un texto en px. `tracking` en milésimas de em, como letter-spacing en CSS. */
+/** Ubica cada letra con su kerning y el tracking, una por una, para poder redondear su posición (ver texto). */
+function componer(t, { tam, peso = 400, tracking = 0 }) {
+  const f = fuentes[peso];
+  const escala = tam / f.unitsPerEm;
+  const glifos = f.stringToGlyphs(t);
+  const posiciones = [];
+  let x = 0;
+  glifos.forEach((g, i) => {
+    posiciones.push(x);
+    x += g.advanceWidth * escala + (tracking / 1000) * tam;
+    // Para algunos pares, opentype.js devuelve un kerning no numérico: se toma como 0.
+    const kern = glifos[i + 1] ? Number(f.getKerningValue(g, glifos[i + 1])) : 0;
+    if (Number.isFinite(kern)) x += kern * escala;
+  });
+  return { glifos, posiciones, ancho: x - (glifos.length ? (tracking / 1000) * tam : 0) };
+}
+
+function ancho(t, estilo) {
+  return componer(t, estilo).ancho;
+}
+
+/** Texto como <path>. `alinear: "fin"` lo alinea a la derecha de x. */
+function texto(t, { x, y, tam, peso = 400, color = C.tinta, tracking = 0, alinear = "inicio" }) {
+  const { glifos, posiciones, ancho: a } = componer(t, { tam, peso, tracking });
+  const x0 = alinear === "fin" ? x - a : x;
+  // Posiciones redondeadas: con algunos decimales largos, toPathData de opentype.js devuelve NaN.
+  const r = (n) => Math.round(n * 100) / 100;
+  const d = glifos.map((g, i) => g.getPath(r(x0 + posiciones[i]), r(y), tam).toPathData(1)).join("");
+  if (d.includes("NaN")) throw new Error(`no se pudo dibujar el texto "${t}"`);
+  return `<path d="${d}" fill="${color}"/>`;
+}
+
+/** Corta un texto en líneas que entren en `max` px, sin partir palabras.
+ *  Si sobran palabras, la última línea termina en "…". */
+function partir(t, max, maxLineas, estilo) {
+  // Una sigla de moneda no se separa de su cifra ("USD 6.200" va siempre junto).
+  const palabras = t.replace(/(?<=^|\s)(USD|US\$|BTC|ETH|R\$|\$)\s+(?=\d)/g, "$1\u00a0").split(/[ \t\n]+/);
+  const lineas = [];
+  while (palabras.length && lineas.length < maxLineas) {
+    let linea = palabras.shift();
+    while (palabras.length && ancho(`${linea} ${palabras[0]}`, estilo) <= max) linea += ` ${palabras.shift()}`;
+    lineas.push(linea);
+  }
+  const cortado = palabras.length > 0;
+  if (cortado) {
+    let ultima = lineas.pop();
+    while (ultima.includes(" ") && ancho(`${ultima}…`, estilo) > max) ultima = ultima.replace(/ [^ ]+$/, "");
+    lineas.push(`${ultima}…`);
+  }
+  return { lineas, cortado };
+}
 
 // Monedas con gráfico: valor del campo `grafico` → id y nombre en CoinGecko
 const MONEDAS = {
@@ -24,97 +96,139 @@ const MONEDAS = {
   xrp: { id: "ripple", nombre: "XRP", simbolo: "XRP" },
 };
 
-const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-
-/** Corta un texto en líneas de ~max caracteres sin partir palabras. */
-function partir(texto, max, maxLineas) {
-  const lineas = [];
-  let actual = "";
-  for (const palabra of texto.split(/\s+/)) {
-    if ((actual + " " + palabra).trim().length > max && actual) {
-      lineas.push(actual);
-      actual = palabra;
-    } else actual = (actual + " " + palabra).trim();
-  }
-  if (actual) lineas.push(actual);
-  if (lineas.length > maxLineas) {
-    lineas.length = maxLineas;
-    lineas[maxLineas - 1] = lineas[maxLineas - 1].replace(/\s+\S*$/, "") + "…";
-  }
-  return lineas;
-}
-
+/** Fondo, barra celeste y nombre del medio, como la cabecera de la web. */
 function cabecera() {
   return `
-    <rect width="${W}" height="${H}" fill="${C.noche}"/>
+    <rect width="${W}" height="${H}" fill="${C.papel}"/>
     <rect x="0" y="0" width="${W}" height="8" fill="${C.celeste}"/>
-    <rect x="64" y="56" width="52" height="52" rx="12" fill="${C.celeste}"/>
-    <text x="90" y="95" text-anchor="middle" font-family="${FUENTE}" font-size="32" font-weight="700" fill="${C.noche}">₿</text>
-    <text x="134" y="92" font-family="${FUENTE}" font-size="28" fill="${C.papel}">Uy Crypto <tspan font-weight="700" fill="${C.celeste}">Noticias</tspan></text>`;
+    ${texto("Uy Crypto Noticias", { x: 64, y: 82, tam: 34, peso: 800, tracking: -20 })}`;
 }
 
 function svgTarjeta(nota) {
-  const etiqueta = (nota.etiquetas?.[0] || "Cripto").toUpperCase();
-  // Título en la zona 230–540 px; con 4 líneas se achica la letra.
-  let lineas = partir(nota.titulo, 28, 3);
-  let tam = 60;
-  if (lineas.at(-1).endsWith("…")) {
-    lineas = partir(nota.titulo, 34, 4);
-    tam = 50;
+  const etiqueta = nota.etiquetas?.[0] || "Cripto";
+  const max = W - 128;
+  // Titular grande en hasta 3 líneas; si no entra, más chico en hasta 4 (y si tampoco, termina en "…").
+  let estilo = { tam: 70, peso: 800, tracking: -30 };
+  let { lineas, cortado } = partir(nota.titulo, max, 3, estilo);
+  if (cortado) {
+    estilo = { tam: 56, peso: 800, tracking: -25 };
+    ({ lineas } = partir(nota.titulo, max, 4, estilo));
   }
-  const paso = Math.round(tam * 1.22);
-  const y0 = 230 + tam + Math.round((310 - paso * lineas.length) / 2);
-  const titulo = lineas
-    .map((l, i) => `<text x="64" y="${y0 + i * paso}" font-family="${FUENTE}" font-size="${tam}" font-weight="700" fill="${C.papel}">${esc(l)}</text>`)
-    .join("");
-  const anchoChip = 32 + etiqueta.length * 14;
+  const paso = Math.round(estilo.tam * 1.06);
+  // Bloque etiqueta + titular centrado en la franja 130–540 px.
+  const alto = 44 + paso * lineas.length;
+  const y0 = 130 + Math.round((410 - alto) / 2) + 28;
+  const titular = lineas.map((l, i) => texto(l, { x: 64, y: y0 + 44 + estilo.tam * 0.8 + i * paso, ...estilo })).join("");
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}">
     ${cabecera()}
-    <circle cx="${W + 40}" cy="${H / 2 + 40}" r="300" fill="none" stroke="${C.celeste}" stroke-opacity="0.12" stroke-width="60"/>
-    <circle cx="${W + 40}" cy="${H / 2 + 40}" r="170" fill="${C.celeste}" fill-opacity="0.08"/>
-    <rect x="64" y="160" width="${anchoChip}" height="40" rx="20" fill="${C.azul}"/>
-    <text x="${64 + anchoChip / 2}" y="188" text-anchor="middle" font-family="${FUENTE}" font-size="20" font-weight="700" letter-spacing="1" fill="${C.papel}">${esc(etiqueta)}</text>
-    ${titulo}
-    <text x="64" y="${H - 48}" font-family="${FUENTE}" font-size="22" fill="${C.gris}">Noticias cripto para Latinoamérica</text>
+    ${texto(etiqueta, { x: 64, y: y0, tam: 28, peso: 600, color: C.azul })}
+    ${titular}
+    <rect x="64" y="${H - 96}" width="${W - 128}" height="1" fill="${C.linea}"/>
+    ${texto("Noticias cripto explicadas para Latinoamérica", { x: 64, y: H - 50, tam: 24, color: C.piedra })}
+  </svg>`;
+}
+
+/** Precios diarios de los últimos 30 días (una sola consulta por moneda en cada corrida). */
+const cachePrecios = {};
+function preciosDe(moneda) {
+  cachePrecios[moneda.id] ??= (async () => {
+    const url = `https://api.coingecko.com/api/v3/coins/${moneda.id}/market_chart?vs_currency=usd&days=30&interval=daily`;
+    const r = await fetch(url, { headers: { Accept: "application/json" } });
+    if (!r.ok) throw new Error(`CoinGecko respondió ${r.status}`);
+    const precios = (await r.json()).prices.map(([t, p]) => ({ t, p }));
+    if (precios.length < 5) throw new Error("CoinGecko devolvió pocos datos");
+    return precios;
+  })();
+  return cachePrecios[moneda.id];
+}
+
+// Portada: color de fondo por tema. Los temas que no están acá reciben siempre el mismo color según su nombre.
+const PW = 1200;
+const PH = 800;
+const FONDOS = {
+  tinta: { fondo: C.tinta, letra: C.papel },
+  azul: { fondo: C.azul, letra: C.papel },
+  celeste: { fondo: C.celeste, letra: C.tinta },
+  sol: { fondo: "#E8A900", letra: C.tinta },
+  claro: { fondo: "#DCE6F5", letra: C.tinta },
+};
+const TEMAS = { bitcoin: "sol", ethereum: "azul", stablecoins: "celeste", regulación: "tinta", etf: "claro" };
+function fondoDe(tema) {
+  const clave = TEMAS[tema.toLowerCase()];
+  if (clave) return FONDOS[clave];
+  const otros = ["tinta", "azul", "celeste", "claro"];
+  const h = [...tema.toLowerCase()].reduce((a, c) => (a * 31 + c.codePointAt(0)) >>> 0, 7);
+  return FONDOS[otros[h % otros.length]];
+}
+
+/** Palabra de la portada: la moneda si la nota tiene gráfico; si no, la primera etiqueta que no sea
+ *  genérica (así no salen varias portadas iguales que dicen "Bitcoin"). */
+const GENERICAS = new Set(["bitcoin", "ethereum", "cripto", "criptomonedas", "mercado"]);
+function temaDe(nota) {
+  const etiquetas = nota.etiquetas ?? [];
+  if (nota.grafico) return MONEDAS[String(nota.grafico).toLowerCase()]?.nombre ?? etiquetas[0] ?? "Cripto";
+  return etiquetas.find((e) => !GENERICAS.has(e.toLowerCase())) ?? etiquetas[0] ?? "Cripto";
+}
+
+function svgPortada(nota, precios) {
+  const tema = temaDe(nota);
+  const { fondo, letra } = fondoDe(tema);
+  // El tema ocupa el ancho disponible, con un tope para las palabras cortas.
+  const base = { tam: 100, peso: 800, tracking: -40 };
+  const tam = Math.min(260, Math.floor(((PW - 128) / ancho(tema, base)) * 100));
+  let linea = "";
+  if (precios) {
+    // La línea de precio de 30 días, detrás de la palabra, en la mitad de arriba.
+    const min = Math.min(...precios.map((d) => d.p));
+    const max = Math.max(...precios.map((d) => d.p));
+    const x = (i) => (i / (precios.length - 1)) * PW;
+    const y = (p) => 90 + (1 - (p - min) / (max - min || 1)) * 330;
+    const d = precios.map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(v.p).toFixed(1)}`).join(" ");
+    linea = `<path d="${d} L${PW},${PH} L0,${PH} Z" fill="${letra}" fill-opacity="0.08"/>
+      <path d="${d}" fill="none" stroke="${letra}" stroke-opacity="0.45" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>`;
+  }
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${PW}" height="${PH}">
+    <rect width="${PW}" height="${PH}" fill="${fondo}"/>
+    ${linea}
+    ${texto(tema, { x: 60, y: PH - 64 - Math.round(tam * 0.22), tam, peso: 800, tracking: -40, color: letra })}
   </svg>`;
 }
 
 async function svgGrafico(nota, moneda) {
-  const url = `https://api.coingecko.com/api/v3/coins/${moneda.id}/market_chart?vs_currency=usd&days=30&interval=daily`;
-  const r = await fetch(url, { headers: { Accept: "application/json" } });
-  if (!r.ok) throw new Error(`CoinGecko respondió ${r.status}`);
-  const precios = (await r.json()).prices.map(([t, p]) => ({ t, p }));
-  if (precios.length < 5) throw new Error("CoinGecko devolvió pocos datos");
+  const precios = await preciosDe(moneda);
 
   const min = Math.min(...precios.map((d) => d.p));
   const max = Math.max(...precios.map((d) => d.p));
   const ultimo = precios.at(-1).p;
   const variacion = ((ultimo - precios[0].p) / precios[0].p) * 100;
-  const color = variacion >= 0 ? "#3FB68B" : "#E5534B";
+  const color = variacion >= 0 ? C.subida : C.bajada;
 
   // área del gráfico
-  const gx = 64, gy = 250, gw = W - 128, gh = 300;
+  const gx = 64, gy = 280, gw = W - 128, gh = 240;
   const x = (i) => gx + (i / (precios.length - 1)) * gw;
   const y = (p) => gy + gh - ((p - min) / (max - min || 1)) * gh;
   const linea = precios.map((d, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(d.p).toFixed(1)}`).join(" ");
   const area = `${linea} L${x(precios.length - 1)},${gy + gh} L${gx},${gy + gh} Z`;
 
-  const usd = (n) => "USD " + Math.round(n).toLocaleString("es-UY");
-  const pct = `${variacion >= 0 ? "+" : ""}${variacion.toFixed(1).replace(".", ",")}%`;
-  const fecha = new Date(precios.at(-1).t).toLocaleDateString("es-UY", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  const usd = (n) => "USD " + Math.round(n).toLocaleString("es", { useGrouping: "always" });
+  const pct = `${variacion >= 0 ? "+" : "−"}${Math.abs(variacion).toFixed(1).replace(".", ",")} %`;
+  const fecha = new Date(precios.at(-1).t).toLocaleDateString("es", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  const precio = { tam: 60, peso: 800, tracking: -30 };
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}">
     <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="${color}" stop-opacity="0.35"/><stop offset="1" stop-color="${color}" stop-opacity="0"/>
+      <stop offset="0" stop-color="${color}" stop-opacity="0.18"/><stop offset="1" stop-color="${color}" stop-opacity="0"/>
     </linearGradient></defs>
     ${cabecera()}
-    <text x="64" y="176" font-family="${FUENTE}" font-size="30" fill="${C.gris}">${esc(moneda.nombre)} (${moneda.simbolo}) · últimos 30 días</text>
-    <text x="64" y="226" font-family="${FUENTE}" font-size="46" font-weight="700" fill="${C.papel}">${usd(ultimo)} <tspan font-size="36" fill="${color}">${pct}</tspan></text>
-    <text x="${W - 64}" y="176" text-anchor="end" font-family="${FUENTE}" font-size="22" fill="${C.gris}">máx. ${usd(max)}</text>
-    <text x="${W - 64}" y="206" text-anchor="end" font-family="${FUENTE}" font-size="22" fill="${C.gris}">mín. ${usd(min)}</text>
+    ${texto(`${moneda.nombre} (${moneda.simbolo}), últimos 30 días`, { x: 64, y: 170, tam: 28, peso: 600, color: C.azul })}
+    ${texto(usd(ultimo), { x: 64, y: 236, ...precio })}
+    ${texto(pct, { x: 64 + ancho(usd(ultimo), precio) + 20, y: 236, tam: 40, peso: 800, color })}
+    ${texto(`máx. ${usd(max)}`, { x: W - 64, y: 200, tam: 24, color: C.piedra, alinear: "fin" })}
+    ${texto(`mín. ${usd(min)}`, { x: W - 64, y: 234, tam: 24, color: C.piedra, alinear: "fin" })}
+    <rect x="${gx}" y="${gy + gh}" width="${gw}" height="1" fill="${C.linea}"/>
     <path d="${area}" fill="url(#g)"/>
     <path d="${linea}" fill="none" stroke="${color}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-    <text x="64" y="${H - 36}" font-family="${FUENTE}" font-size="20" fill="${C.gris}">Datos: CoinGecko · al ${esc(fecha)}</text>
+    ${texto(`Datos de CoinGecko al ${fecha}`, { x: 64, y: H - 44, tam: 22, color: C.piedra })}
   </svg>`;
 }
 
@@ -126,30 +240,40 @@ await fs.mkdir(DIR_IMG, { recursive: true });
 const notas = (await fs.readdir(DIR_NOTAS)).filter((f) => f.endsWith(".md"));
 let creadas = 0;
 
+const rehacer = process.argv.includes("--rehacer");
+
 for (const archivo of notas) {
-  const id = archivo.replace(/\.md$/, "");
+  const id = archivo.replace(/.md$/, "");
   const nota = await leerFrontmatter(path.join(DIR_NOTAS, archivo));
+  const moneda = nota.grafico ? MONEDAS[String(nota.grafico).toLowerCase()] : null;
+  if (nota.grafico && !moneda) console.warn(`✗ ${id}: grafico "${nota.grafico}" no soportado (opciones: ${Object.keys(MONEDAS).join(", ")})`);
 
   const tarjeta = path.join(DIR_IMG, `${id}.png`);
-  if (!(await existe(tarjeta))) {
+  if (rehacer || !(await existe(tarjeta))) {
     await sharp(Buffer.from(svgTarjeta(nota))).png().toFile(tarjeta);
     console.log(`✓ tarjeta ${id}.png`);
     creadas++;
   }
 
-  if (nota.grafico) {
-    const moneda = MONEDAS[String(nota.grafico).toLowerCase()];
-    const grafico = path.join(DIR_IMG, `${id}-grafico.png`);
-    if (!moneda) console.warn(`✗ ${id}: grafico "${nota.grafico}" no soportado (opciones: ${Object.keys(MONEDAS).join(", ")})`);
-    else if (!(await existe(grafico))) {
-      try {
-        await sharp(Buffer.from(await svgGrafico(nota, moneda))).png().toFile(grafico);
-        console.log(`✓ gráfico ${id}-grafico.png`);
-        creadas++;
-      } catch (e) {
-        console.warn(`✗ ${id}: no se pudo generar el gráfico (${e.message}); la nota sale sin gráfico`);
-      }
+  const grafico = path.join(DIR_IMG, `${id}-grafico.png`);
+  if (moneda && !(await existe(grafico))) {
+    try {
+      await sharp(Buffer.from(await svgGrafico(nota, moneda))).png().toFile(grafico);
+      console.log(`✓ gráfico ${id}-grafico.png`);
+      creadas++;
+    } catch (e) {
+      console.warn(`✗ ${id}: no se pudo generar el gráfico (${e.message}); la nota sale sin gráfico`);
     }
+  }
+
+  // La portada con línea de precio queda congelada como el gráfico; la que es solo el tema se rehace con --rehacer.
+  const portada = path.join(DIR_IMG, `${id}-portada.png`);
+  if (!(await existe(portada)) || (rehacer && !moneda)) {
+    let precios = null;
+    if (moneda) precios = await preciosDe(moneda).catch((e) => (console.warn(`✗ ${id}: portada sin línea de precio (${e.message})`), null));
+    await sharp(Buffer.from(svgPortada(nota, precios))).png().toFile(portada);
+    console.log(`✓ portada ${id}-portada.png`);
+    creadas++;
   }
 }
 console.log(`${creadas} imagen(es) nueva(s).`);

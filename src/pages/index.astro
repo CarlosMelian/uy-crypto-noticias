@@ -1,4 +1,5 @@
 ---
+import fs from "node:fs";
 import { getCollection } from "astro:content";
 import Base from "../layouts/Base.astro";
 import { SITIO, ruta } from "../config.mjs";
@@ -12,6 +13,9 @@ const hora = new Intl.DateTimeFormat("es", { hour: "2-digit", minute: "2-digit",
 const mayuscula = (t) => t.charAt(0).toUpperCase() + t.slice(1);
 
 const [principal, ...resto] = notas;
+
+// Imagen de cada nota en la portada (la genera scripts/imagenes.mjs).
+const portada = (nota) => (fs.existsSync(`public/notas/${nota.id}-portada.png`) ? ruta(`notas/${nota.id}-portada.png`) : null);
 
 // El resto, agrupado por día (UTC, como la fecha del nombre de archivo). La hora solo se muestra cuando cambia de una nota a la siguiente.
 const dias = [];
@@ -30,6 +34,12 @@ for (const nota of resto) {
 
   {principal && (
     <article class="principal">
+      {portada(principal) && (
+        <a class="imagen" href={ruta(`noticias/${principal.id}/`)} tabindex="-1" aria-hidden="true">
+          <img src={portada(principal)} width="1200" height="800" alt="" fetchpriority="high" />
+        </a>
+      )}
+      <div class="texto">
       <p class="datos">
         {principal.data.etiquetas[0] && <span class="etiqueta">{principal.data.etiquetas[0]}</span>}
         <time class="fecha" datetime={principal.data.fecha.toISOString()} data-formato="dia-hora">
@@ -38,6 +48,7 @@ for (const nota of resto) {
       </p>
       <h2><a href={ruta(`noticias/${principal.id}/`)}>{principal.data.titulo}</a></h2>
       <p class="resumen">{principal.data.resumen}</p>
+      </div>
     </article>
   )}
 
@@ -55,6 +66,11 @@ for (const nota of resto) {
               <p>{nota.data.resumen}</p>
               {nota.data.etiquetas[0] && <span class="etiqueta">{nota.data.etiquetas[0]}</span>}
             </article>
+            {portada(nota) && (
+              <a class="imagen" href={ruta(`noticias/${nota.id}/`)} tabindex="-1" aria-hidden="true">
+                <img src={portada(nota)} width="1200" height="800" alt="" loading="lazy" />
+              </a>
+            )}
           </li>
         ))}
       </ol>
@@ -70,10 +86,18 @@ for (const nota of resto) {
 <style>
   .vacio { font-size: 1.15rem; max-width: 34em; }
 
-  .principal { padding-bottom: 40px; border-bottom: 1px solid var(--linea); }
+  .principal {
+    display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 0 40px; align-items: start;
+    padding-bottom: 40px; border-bottom: 1px solid var(--linea);
+  }
+  .principal .imagen { grid-column: 2; grid-row: 1; }
+  .principal .texto { grid-column: 1; grid-row: 1; }
+  .principal:not(:has(.imagen)) { grid-template-columns: 1fr; }
+  .imagen { display: block; }
+  .imagen img { display: block; width: 100%; height: auto; border-radius: 4px; }
   .datos { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; margin: 0 0 12px; }
   .principal h2 {
-    font-size: clamp(2rem, 5.4vw, 3.4rem);
+    font-size: clamp(2rem, 4.6vw, 3rem);
     font-weight: 800;
     line-height: 1.04;
     letter-spacing: -0.03em;
@@ -88,12 +112,13 @@ for (const nota of resto) {
   .nombre-dia { font-size: 1.05rem; font-weight: 700; margin: 0 0 4px; color: var(--piedra); }
   .dia ol { list-style: none; margin: 0; padding: 0; }
   .dia li {
-    display: grid; grid-template-columns: 4.5rem 1fr; gap: 0 20px;
+    display: grid; grid-template-columns: 4.5rem minmax(0, 1fr) 200px; gap: 0 24px; align-items: start;
     padding: 20px 0;
   }
   .dia li + li { border-top: 1px solid var(--linea); }
   .dia li + li.tanda { border-top-color: var(--piedra); }
   .dia li .fecha { padding-top: 0.3em; font-weight: 600; color: var(--tinta); }
+  .dia li .imagen { grid-column: 3; }
   .dia h3 { font-size: 1.4rem; font-weight: 700; line-height: 1.2; letter-spacing: -0.015em; margin: 0 0 8px; max-width: 30em; }
   .dia p { margin: 0 0 8px; max-width: 36em; }
 
@@ -101,8 +126,17 @@ for (const nota of resto) {
     position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
   }
 
+  @media (max-width: 760px) {
+    .principal { grid-template-columns: 1fr; }
+    .principal .imagen { grid-column: 1; grid-row: 1; margin-bottom: 20px; }
+    .principal .texto { grid-row: 2; }
+    .dia li { grid-template-columns: 4.5rem minmax(0, 1fr) 140px; gap: 0 16px; }
+  }
   @media (max-width: 600px) {
-    .dia li { grid-template-columns: 1fr; }
+    .dia li { grid-template-columns: minmax(0, 1fr) 96px; }
+    .dia li .fecha { grid-column: 1 / -1; }
+    .dia li article { grid-column: 1; }
+    .dia li .imagen { grid-column: 2; grid-row: 2; margin-top: 4px; }
     .dia li:not(.tanda) .fecha { display: none; }
     .dia li .fecha { padding: 0 0 4px; }
     .dia h3 { font-size: 1.25rem; }
