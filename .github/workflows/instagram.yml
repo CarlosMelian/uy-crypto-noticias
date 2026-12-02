@@ -1,6 +1,7 @@
 name: Instagram
 
-# Publica un carrusel por día en cada cuenta (@uycryptonoticias, @uycryptonews, @uycryptonewsbr)
+# Publica un carrusel por día en cada cuenta, en su idioma: @uycryptonoticias (español),
+# @uycryptonews (inglés) y @uycryptonewsbr (portugués)
 # a partir de las 19:00 en UTC−3 (22:00 UTC). Corre cuatro veces por la noche: el publicador decide por
 # "¿ya publiqué hoy?", así que correrlo de más nunca duplica un post y una corrida perdida la recupera la siguiente.
 # Ver scripts/instagram/publicar.mjs.

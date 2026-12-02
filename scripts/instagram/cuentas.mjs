@@ -1,4 +1,5 @@
-// Las tres cuentas de Instagram, una por idioma, y todo lo que cambia entre ellas.
+// Las cuentas de Instagram y los idiomas en que publican. Los carruseles se escriben y se dibujan por IDIOMA;
+// cada CUENTA publica los de su idioma, con su propia cola y sus propias credenciales.
 // Este archivo solo usa módulos de Node: lo importa el publicador, que corre en GitHub Actions sin `npm ci`.
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -18,13 +19,10 @@ export const HORA = 19;
 // Un carrusel es una noticia: si no salió en 36 horas, ya no se publica.
 export const VIGENCIA_HORAS = 36;
 
-export const CUENTAS = {
+// Lo que cambia entre idiomas: el nombre del medio, dónde están las notas, la web y los textos de las placas.
+export const IDIOMAS_IG = {
   es: {
-    usuario: "uycryptonoticias",
     nombre: "Uy Crypto Noticias",
-    // Secrets del repo en GitHub (Settings → Secrets and variables → Actions)
-    envUsuario: "IG_USER_ID_ES",
-    envToken: "IG_TOKEN_ES",
     carpetaNotas: "noticias",
     web: `${SITIO}/`,
     textos: {
@@ -40,10 +38,7 @@ export const CUENTAS = {
     },
   },
   en: {
-    usuario: "uycryptonews",
     nombre: "Uy Crypto News",
-    envUsuario: "IG_USER_ID_EN",
-    envToken: "IG_TOKEN_EN",
     carpetaNotas: "en",
     web: `${SITIO}/en/`,
     textos: {
@@ -59,10 +54,7 @@ export const CUENTAS = {
     },
   },
   pt: {
-    usuario: "uycryptonewsbr",
     nombre: "Uy Crypto Notícias",
-    envUsuario: "IG_USER_ID_PT",
-    envToken: "IG_TOKEN_PT",
     carpetaNotas: "pt",
     web: `${SITIO}/pt/`,
     textos: {
@@ -79,7 +71,16 @@ export const CUENTAS = {
   },
 };
 
-export const IDIOMAS = Object.keys(CUENTAS);
+export const IDIOMAS = Object.keys(IDIOMAS_IG);
+
+// Las cuentas. Cada una publica en su idioma. Credenciales: secrets del repo en GitHub
+// (Settings → Secrets and variables → Actions); si falta el token propio, se usa IG_TOKEN, el compartido.
+// @uycryptomonedas NO va acá: es un proyecto independiente, sin relación con Uy Crypto News.
+export const CUENTAS = [
+  { usuario: "uycryptonoticias", lang: "es", envUsuario: "IG_USER_ID_ES", envToken: "IG_TOKEN_ES" },
+  { usuario: "uycryptonews", lang: "en", envUsuario: "IG_USER_ID_EN", envToken: "IG_TOKEN_EN" },
+  { usuario: "uycryptonewsbr", lang: "pt", envUsuario: "IG_USER_ID_PT", envToken: "IG_TOKEN_PT" },
+];
 
 /** Fecha (AAAA-MM-DD) y hora en la zona de publicación. */
 export function ahoraLocal(fecha = new Date()) {

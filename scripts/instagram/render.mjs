@@ -10,7 +10,7 @@ import path from "node:path";
 import puppeteer from "puppeteer-core";
 import { pathToFileURL } from "node:url";
 import { leerFrontmatter } from "../lib.mjs";
-import { CUENTAS, DIR_CARRUSELES, DIR_PLACAS, RAIZ } from "./cuentas.mjs";
+import { IDIOMAS_IG, DIR_CARRUSELES, DIR_PLACAS, RAIZ } from "./cuentas.mjs";
 import { documentoHTML, revisar } from "../../instagram/plantilla/slides.mjs";
 
 const CHROMES = [
@@ -43,7 +43,7 @@ const navegador = await puppeteer.launch({ executablePath: chrome, headless: tru
 let fallas = 0;
 
 for (const id of ids) {
-  for (const [lang, cuenta] of Object.entries(CUENTAS)) {
+  for (const [lang, cuenta] of Object.entries(IDIOMAS_IG)) {
     const json = path.join(DIR_CARRUSELES, lang, `${id}.json`);
     if (!existsSync(json)) {
       console.warn(`· ${id} (${lang}): sin carrusel`);

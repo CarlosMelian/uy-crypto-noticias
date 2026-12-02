@@ -1,11 +1,12 @@
 {
-  "es": {
+  "uycryptonoticias": {
     "pendientes": [
       {
         "id": "2026-12-02-binance-rendimientos-pesos-reales",
+        "lang": "es",
         "prioridad": 3,
         "fechaNota": "2026-12-02T16:45:00.000Z",
-        "encolado": "2026-12-02T18:37:41.277Z",
+        "encolado": "2026-12-02T18:45:16.670Z",
         "imagenes": [
           "https://uycryptonews.com/instagram/es/2026-12-02-binance-rendimientos-pesos-reales/01.jpg",
           "https://uycryptonews.com/instagram/es/2026-12-02-binance-rendimientos-pesos-reales/02.jpg",
@@ -20,13 +21,14 @@
     "publicados": [],
     "descartados": []
   },
-  "en": {
+  "uycryptonews": {
     "pendientes": [
       {
         "id": "2026-12-02-binance-rendimientos-pesos-reales",
+        "lang": "en",
         "prioridad": 3,
         "fechaNota": "2026-12-02T16:45:00.000Z",
-        "encolado": "2026-12-02T18:37:41.280Z",
+        "encolado": "2026-12-02T18:45:16.672Z",
         "imagenes": [
           "https://uycryptonews.com/instagram/en/2026-12-02-binance-rendimientos-pesos-reales/01.jpg",
           "https://uycryptonews.com/instagram/en/2026-12-02-binance-rendimientos-pesos-reales/02.jpg",
@@ -41,13 +43,14 @@
     "publicados": [],
     "descartados": []
   },
-  "pt": {
+  "uycryptonewsbr": {
     "pendientes": [
       {
         "id": "2026-12-02-binance-rendimientos-pesos-reales",
+        "lang": "pt",
         "prioridad": 3,
         "fechaNota": "2026-12-02T16:45:00.000Z",
-        "encolado": "2026-12-02T18:37:41.282Z",
+        "encolado": "2026-12-02T18:45:16.673Z",
         "imagenes": [
           "https://uycryptonews.com/instagram/pt/2026-12-02-binance-rendimientos-pesos-reales/01.jpg",
           "https://uycryptonews.com/instagram/pt/2026-12-02-binance-rendimientos-pesos-reales/02.jpg",

@@ -5,19 +5,17 @@
 // con el caption, y media_publish. Instagram baja cada imagen de una URL pública, en JPEG.
 //
 // Credenciales, por cuenta (secrets del repo):
-//   IG_USER_ID_ES / IG_USER_ID_EN / IG_USER_ID_PT   el ID de cada cuenta de Instagram
-//   IG_TOKEN_ES / IG_TOKEN_EN / IG_TOKEN_PT         el token de cada una; si las tres están en el mismo
-//   IG_TOKEN                                        Business Manager, alcanza con este, compartido
-//   IG_GRAPH_BASE                                   opcional; por defecto, graph.facebook.com (System User)
-import { CUENTAS } from "./cuentas.mjs";
+//   IG_USER_ID_ES / _EN / _PT              el ID de cada cuenta de Instagram (ver CUENTAS en cuentas.mjs)
+//   IG_TOKEN_ES / _EN / _PT                el token de cada una; si están en el mismo Business Manager,
+//   IG_TOKEN                               alcanza con este, compartido
+//   IG_GRAPH_BASE                          opcional; por defecto, graph.facebook.com (System User)
 
 // `||` y no `??`: un secret que no existe llega a Actions como string vacío.
 const GRAPH = process.env.IG_GRAPH_BASE || "https://graph.facebook.com/v25.0";
 const esInstagramLogin = () => GRAPH.includes("graph.instagram.com");
 
-/** Las credenciales de la cuenta de un idioma, o null si falta alguna. */
-export function credenciales(lang) {
-  const c = CUENTAS[lang];
+/** Las credenciales de una cuenta (ver CUENTAS en cuentas.mjs), o null si falta alguna. */
+export function credenciales(c) {
   const usuario = process.env[c.envUsuario];
   const token = process.env[c.envToken] || process.env.IG_TOKEN;
   return usuario && token ? { usuario, token } : null;

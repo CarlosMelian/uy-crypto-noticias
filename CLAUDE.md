@@ -8,5 +8,5 @@ Medio de noticias cripto para Latinoamérica: web en Astro (GitHub Pages), en es
 - Un push a `main` dispara `.github/workflows/noticias.yml`, que publica la web y después manda a Telegram lo que está en `data/pendientes-telegram.json`.
 - Antes de trabajar, haz `git pull`: la Action commitea la cola de Telegram.
 - El frontmatter de las notas es un campo por línea con el valor en JSON; los scripts lo leen así.
-- Instagram: una cuenta por idioma, un carrusel por día (paso 4d de la rutina). Publica solo `.github/workflows/instagram.yml`; nunca a mano.
+- Instagram: tres cuentas, cada una en su idioma (`scripts/instagram/cuentas.mjs`), un carrusel por día. @uycryptomonedas es un proyecto independiente: no publicar ahí (paso 4d de la rutina). Publica solo `.github/workflows/instagram.yml`; nunca a mano.
 - `scripts/generar-notas.mjs` es la versión por API (opción A, se paga aparte). Hoy no se usa.

@@ -35,7 +35,7 @@ const organizacion = {
   alternateName: [TEXTOS.en.nombre, TEXTOS.pt.nombre],
   url: absoluta(ruta()),
   logo: { "@type": "ImageObject", url: absoluta(ruta("logo.png")), width: 512, height: 512 },
-  sameAs: [SITIO.telegram, SITIO.instagram],
+  sameAs: [SITIO.telegram, SITIO.instagram].filter(Boolean),
 };
 const sitioWeb = {
   "@type": "WebSite",
@@ -95,7 +95,7 @@ const grafo = JSON.stringify({ "@context": "https://schema.org", "@graph": [orga
         <div class="navegacion">
           <nav aria-label={t.redes}>
             {lang === "es" && <a href={SITIO.telegram} target="_blank" rel="noopener">Telegram</a>}
-            {lang === "es" && <a href={SITIO.instagram} target="_blank" rel="noopener">Instagram</a>}
+            {lang === "es" && SITIO.instagram && <a href={SITIO.instagram} target="_blank" rel="noopener">Instagram</a>}
             <a href={rutaRss(lang)}>RSS</a>
           </nav>
           <nav class="idiomas" aria-label={t.idiomas}>

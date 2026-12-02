@@ -1,11 +1,12 @@
-// Comprueba las credenciales de las tres cuentas sin publicar nada.
+// Comprueba las credenciales de las cuentas sin publicar nada.
 // Uso: IG_USER_ID_ES=… IG_TOKEN=… node scripts/instagram/comprobar.mjs   (o con un .env.local: npm run ig:comprobar)
 import { CUENTAS } from "./cuentas.mjs";
 import { credenciales, quienSoy } from "./api.mjs";
 
 let mal = 0;
-for (const [lang, cuenta] of Object.entries(CUENTAS)) {
-  const cred = credenciales(lang);
+for (const cuenta of CUENTAS) {
+  const lang = cuenta.lang;
+  const cred = credenciales(cuenta);
   if (!cred) {
     console.log(`· @${cuenta.usuario} (${lang}): sin credenciales (${cuenta.envUsuario}, ${cuenta.envToken} o IG_TOKEN)`);
     continue;

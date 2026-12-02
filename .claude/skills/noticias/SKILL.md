@@ -5,7 +5,7 @@ description: Rutina de Uy Crypto Noticias. Lee los feeds cripto, elige las notic
 
 # Rutina de noticias
 
-La web sale en tres idiomas: español (la original, en la raíz), inglés (`/en/`, "Uy Crypto News") y portugués de Brasil (`/pt/`, "Uy Crypto Notícias"). Cada nota se escribe en español y después se adapta a los otros dos (paso 4c). Telegram es solo en español. En Instagram hay una cuenta por idioma (@uycryptonoticias, @uycryptonews, @uycryptonewsbr) y cada una publica un carrusel por día, a las 19:00 (UTC−3), con la noticia más importante (paso 4d).
+La web sale en tres idiomas: español (la original, en la raíz), inglés (`/en/`, "Uy Crypto News") y portugués de Brasil (`/pt/`, "Uy Crypto Notícias"). Cada nota se escribe en español y después se adapta a los otros dos (paso 4c). Telegram es solo en español. En Instagram hay tres cuentas, cada una en su idioma: @uycryptonoticias (español), @uycryptonews (inglés) y @uycryptonewsbr (portugués); @uycryptomonedas es otro proyecto y no se toca. Cada una publica un carrusel por día, a las 19:00 (UTC−3), con la noticia más importante (paso 4d).
 
 Cada corrida publica **hasta 3 notas** (pueden ser menos, o ninguna si no hay nada que valga la pena). El push a `main` dispara GitHub Actions, que publica la web y después manda cada nota al canal de Telegram. No hay que hacer nada más.
 
@@ -141,7 +141,7 @@ La ilustración del paso 4b es una sola para los tres idiomas. Las tarjetas y gr
 Cada cuenta publica **un solo carrusel por día**: el de mayor `prioridad` que esté en su cola a las 19:00 (UTC−3). Los que tengan más de 36 h se descartan solos. Por eso, en cada corrida haz **como mucho un carrusel**: el de la nota más importante de esta corrida, y solo si vale la pena.
 
 - `prioridad`: 3 = la noticia del día (algo que mueve a la región o al mercado); 2 = buena nota; 1 = de relleno. Si en la cola de hoy ya hay un carrusel con prioridad igual o mayor que el que harías (mira `instagram/cola.json`), no hagas otro.
-- Escribe los tres en la misma corrida, uno por idioma, con el mismo nombre que la nota: `instagram/carruseles/es/<id>.json`, `…/en/<id>.json`, `…/pt/<id>.json`. Cada uno sale **de la nota de su idioma**.
+- Escribe los tres en la misma corrida, uno por idioma (cada cuenta toma el de su idioma), con el mismo nombre que la nota: `instagram/carruseles/es/<id>.json`, `…/en/<id>.json`, `…/pt/<id>.json`. Cada uno sale **de la nota de su idioma**.
 
 ```json
 {
@@ -177,7 +177,7 @@ Informação, não recomendação de investimento.". De 3 a 6 hashtags, sin repe
 ```bash
 node scripts/instagram/render.mjs 2026-12-02-slug      # renderiza las placas de los tres idiomas en public/instagram/
 node scripts/instagram/hoja.mjs 2026-12-02-slug es     # hoja con todas las placas; ábrela y mírala (también en y pt)
-node scripts/instagram/encolar.mjs 2026-12-02-slug     # a la cola de cada cuenta
+node scripts/instagram/encolar.mjs 2026-12-02-slug     # a la cola de cada cuenta, en su idioma
 ```
 
 Si el render avisa que una placa se achicó por debajo de 0,85, acorta ese texto. **Mira la hoja de cada idioma antes de encolar**: titular cortado, placa vacía o texto apretado se corrigen antes, no después. Nunca publiques a mano: publica GitHub Actions (`.github/workflows/instagram.yml`).

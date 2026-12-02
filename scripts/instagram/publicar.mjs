@@ -3,6 +3,7 @@
 //   node scripts/instagram/publicar.mjs --simulacro  muestra qué publicaría, sin publicar ni tocar la cola
 //
 // Reglas, por cuenta:
+//   · Cada cuenta publica en su idioma (ver CUENTAS en cuentas.mjs).
 //   · Una publicación por día, a partir de las 19:00 (UTC−3). Decide por "¿ya publiqué hoy?" y no por la hora
 //     exacta: se lo puede correr de más sin duplicar nada, y una corrida perdida la recupera la siguiente.
 //   · Sale el carrusel de mayor prioridad y, a igual prioridad, el de la nota más nueva.
@@ -22,10 +23,10 @@ let cambio = false;
 let error = false;
 const resumen = { fecha, hora, cuentas: {} };
 
-for (const [lang, cuenta] of Object.entries(CUENTAS)) {
-  const q = cola[lang];
-  const anotar = (datos) => (resumen.cuentas[`@${cuenta.usuario}`] = datos);
-  const cred = credenciales(lang);
+for (const cuenta of CUENTAS) {
+  const q = cola[cuenta.usuario];
+  const anotar = (datos) => (resumen.cuentas[`@${cuenta.usuario}`] = { idioma: cuenta.lang, ...datos });
+  const cred = credenciales(cuenta);
   if (cred && !simulacro) await renovarToken(cred);
 
   // Descartar lo vencido.
