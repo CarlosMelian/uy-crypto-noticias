@@ -6,10 +6,20 @@ import { SITIO, ruta } from "../../config.mjs";
 
 export async function getStaticPaths() {
   const notas = await getCollection("noticias");
-  return notas.map((nota) => ({ params: { id: nota.id }, props: { nota } }));
+  // Hasta 3 notas relacionadas: primero las que comparten más etiquetas, después las más recientes.
+  const relacionadasDe = (nota) => {
+    const propias = new Set(nota.data.etiquetas.map((e) => e.toLowerCase()));
+    return notas
+      .filter((n) => n.id !== nota.id)
+      .map((n) => ({ n, comunes: n.data.etiquetas.filter((e) => propias.has(e.toLowerCase())).length }))
+      .sort((a, b) => b.comunes - a.comunes || b.n.data.fecha.getTime() - a.n.data.fecha.getTime())
+      .slice(0, 3)
+      .map(({ n }) => n);
+  };
+  return notas.map((nota) => ({ params: { id: nota.id }, props: { nota, relacionadas: relacionadasDe(nota) } }));
 }
 
-const { nota } = Astro.props;
+const { nota, relacionadas } = Astro.props;
 const { Content } = await render(nota);
 // Imágenes propias generadas por scripts/imagenes.mjs
 const hay = (archivo) => fs.existsSync(`public/notas/${archivo}`);
@@ -48,6 +58,22 @@ const formato = new Intl.DateTimeFormat("es", {
       </ul>
     </aside>
 
+    {relacionadas.length > 0 && (
+      <nav class="relacionadas" aria-label="Notas relacionadas">
+        <h2>Sigue leyendo</h2>
+        <ul>
+          {relacionadas.map((r) => (
+            <li>
+              <a href={ruta(`noticias/${r.id}/`)}>
+                {hay(`${r.id}.png`) && <img src={ruta(`notas/${r.id}.png`)} width="1200" height="630" alt="" loading="lazy" />}
+                <span>{r.data.titulo}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    )}
+
     <aside class="cta">
       <p><strong>¿Quieres recibir estas noticias apenas salen?</strong></p>
       <a href={SITIO.telegram} target="_blank" rel="noopener">Únete al canal de Telegram →</a>
@@ -68,6 +94,19 @@ const formato = new Intl.DateTimeFormat("es", {
   }
   .fuentes h2 { font-size: 1rem; margin: 0 0 8px; }
   .fuentes ul { margin: 0; padding-left: 20px; }
+  .relacionadas { margin-top: 32px; }
+  .relacionadas h2 { font-size: 1.1rem; margin: 0 0 12px; }
+  .relacionadas ul {
+    list-style: none; padding: 0; margin: 0;
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px;
+  }
+  .relacionadas a {
+    display: block; text-decoration: none; color: var(--noche); background: #fff;
+    border: 1px solid var(--borde); border-radius: 10px; overflow: hidden; height: 100%;
+  }
+  .relacionadas a:hover { border-color: var(--celeste); }
+  .relacionadas img { width: 100%; height: auto; display: block; }
+  .relacionadas span { display: block; padding: 10px 12px; font-weight: 600; font-size: 0.95rem; line-height: 1.35; }
   .cta { background: var(--noche); color: var(--papel); border: none; }
   .cta p { margin: 0 0 6px; }
   .cta a { color: var(--celeste); font-weight: 600; }
