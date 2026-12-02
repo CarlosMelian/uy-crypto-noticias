@@ -5,7 +5,7 @@ description: Rutina de Uy Crypto Noticias. Lee los feeds cripto, elige las notic
 
 # Rutina de noticias
 
-La web sale en tres idiomas: español (la original, en la raíz), inglés (`/en/`, "Uy Crypto News") y portugués de Brasil (`/pt/`, "Uy Crypto Notícias"). Cada nota se escribe en español y después se adapta a los otros dos (paso 4c). Telegram es solo en español.
+La web sale en tres idiomas: español (la original, en la raíz), inglés (`/en/`, "Uy Crypto News") y portugués de Brasil (`/pt/`, "Uy Crypto Notícias"). Cada nota se escribe en español y después se adapta a los otros dos (paso 4c). Telegram es solo en español. En Instagram hay una cuenta por idioma (@uycryptonoticias, @uycryptonews, @uycryptonewsbr) y cada una publica un carrusel por día, a las 19:00 (UTC−3), con la noticia más importante (paso 4d).
 
 Cada corrida publica **hasta 3 notas** (pueden ser menos, o ninguna si no hay nada que valga la pena). El push a `main` dispara GitHub Actions, que publica la web y después manda cada nota al canal de Telegram. No hay que hacer nada más.
 
@@ -136,12 +136,58 @@ Respeta esos títulos tal cual: la web resalta en dorado la segunda sección por
 
 La ilustración del paso 4b es una sola para los tres idiomas. Las tarjetas y gráficos de cada idioma los genera GitHub Actions.
 
+## 4d. Carrusel de Instagram
+
+Cada cuenta publica **un solo carrusel por día**: el de mayor `prioridad` que esté en su cola a las 19:00 (UTC−3). Los que tengan más de 36 h se descartan solos. Por eso, en cada corrida haz **como mucho un carrusel**: el de la nota más importante de esta corrida, y solo si vale la pena.
+
+- `prioridad`: 3 = la noticia del día (algo que mueve a la región o al mercado); 2 = buena nota; 1 = de relleno. Si en la cola de hoy ya hay un carrusel con prioridad igual o mayor que el que harías (mira `instagram/cola.json`), no hagas otro.
+- Escribe los tres en la misma corrida, uno por idioma, con el mismo nombre que la nota: `instagram/carruseles/es/<id>.json`, `…/en/<id>.json`, `…/pt/<id>.json`. Cada uno sale **de la nota de su idioma**.
+
+```json
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Binance", "titulo": "Titular corto y directo (máx. 95 caracteres)" },
+    { "tipo": "pasó", "texto": "Una idea por placa, máx. 300 caracteres." },
+    { "tipo": "pasó", "texto": "Si hace falta, otra placa de qué pasó (el título de la sección no se repite)." },
+    { "tipo": "dato", "cifra": "US$ 6.200 M", "pie": "La cifra clave, con qué es (máx. 130 caracteres)." },
+    { "tipo": "importa", "texto": "El ángulo latinoamericano, en condicional (máx. 320 caracteres)." },
+    { "tipo": "mirar", "texto": "Qué viene (máx. 240 caracteres)." }
+  ],
+  "caption": "1 o 2 oraciones con el hecho.
+
+La nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).
+
+Información, no consejo financiero.",
+  "hashtags": ["#Binance", "#criptomonedas", "#Argentina"]
+}
+```
+
+**Reglas:**
+1. **Nada que no esté en la nota.** El carrusel resume la nota publicada: ni un dato, cifra o nombre más. Si no está en la nota, no va.
+2. La portada va primero; `importa` es obligatoria. `dato` solo con una cifra que esté en la nota; `grafico` (sin campos, o con un `texto` corto) solo si la nota tiene gráfico. Como mucho 9 placas: la de cierre (sitio, fuentes y aviso) se agrega sola.
+3. El diseño no se toca desde el JSON: solo texto, sin campos de más (el render los rechaza).
+4. Caption: en inglés, "The full story, with its sources, is on uycryptonews.com/en (link in bio).
+
+News, not financial advice."; en portugués, "A notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).
+
+Informação, não recomendação de investimento.". De 3 a 6 hashtags, sin repetir los mismos todos los días.
+5. Mismas reglas de redacción que las notas: tuteo neutro en español, condicional en el ángulo, nunca consejo de inversión.
+
+```bash
+node scripts/instagram/render.mjs 2026-12-02-slug      # renderiza las placas de los tres idiomas en public/instagram/
+node scripts/instagram/hoja.mjs 2026-12-02-slug es     # hoja con todas las placas; ábrela y mírala (también en y pt)
+node scripts/instagram/encolar.mjs 2026-12-02-slug     # a la cola de cada cuenta
+```
+
+Si el render avisa que una placa se achicó por debajo de 0,85, acorta ese texto. **Mira la hoja de cada idioma antes de encolar**: titular cortado, placa vacía o texto apretado se corrigen antes, no después. Nunca publiques a mano: publica GitHub Actions (`.github/workflows/instagram.yml`).
+
 ## 5. Registrar, validar y publicar
 
 ```bash
 node scripts/registrar.mjs 2026-12-02-slug-uno 2026-12-02-slug-dos   # los ids de las notas escritas (sin .md)
 npm run build                                                        # tiene que terminar sin errores
-git add src/content/noticias src/content/en src/content/pt ilustraciones data
+git add src/content/noticias src/content/en src/content/pt ilustraciones data instagram public/instagram
 git commit -m "Noticias AAAA-MM-DD HH:MM UTC"
 git push
 ```
@@ -154,8 +200,9 @@ Si el push falla porque el remoto cambió (la Action commitea `data/pendientes-t
 
 ## 6. Reporte
 
-Termina con 3 a 6 líneas:
+Termina con 3 a 7 líneas:
 - las notas publicadas (título e id);
 - cuántos candidatos se evaluaron;
 - qué se descartó que estuvo cerca, y por qué;
+- el carrusel de Instagram que quedó en cola (id y prioridad), o por qué no se hizo;
 - cualquier fuente que dio error en `candidatos.mjs`.

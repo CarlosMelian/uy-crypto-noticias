@@ -1,0 +1,62 @@
+name: Instagram
+
+# Publica un carrusel por día en cada cuenta (@uycryptonoticias, @uycryptonews, @uycryptonewsbr)
+# a partir de las 19:00 en UTC−3 (22:00 UTC). Corre cuatro veces por la noche: el publicador decide por
+# "¿ya publiqué hoy?", así que correrlo de más nunca duplica un post y una corrida perdida la recupera la siguiente.
+# Ver scripts/instagram/publicar.mjs.
+on:
+  schedule:
+    - cron: "7 22,23,0,1 * * *" # 19:07, 20:07, 21:07 y 22:07 en UTC−3
+  workflow_dispatch:
+    inputs:
+      simulacro:
+        description: "Simulacro: muestra qué publicaría, sin publicar"
+        type: boolean
+        default: false
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      # El publicador solo usa módulos de Node y fetch: no hace falta npm ci.
+      - name: Publicar
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_TOKEN_ES: ${{ secrets.IG_TOKEN_ES }}
+          IG_TOKEN_EN: ${{ secrets.IG_TOKEN_EN }}
+          IG_TOKEN_PT: ${{ secrets.IG_TOKEN_PT }}
+          IG_USER_ID_ES: ${{ secrets.IG_USER_ID_ES }}
+          IG_USER_ID_EN: ${{ secrets.IG_USER_ID_EN }}
+          IG_USER_ID_PT: ${{ secrets.IG_USER_ID_PT }}
+          IG_GRAPH_BASE: ${{ secrets.IG_GRAPH_BASE }}
+        run: |
+          if [ "${{ inputs.simulacro }}" = "true" ]; then
+            node scripts/instagram/publicar.mjs --simulacro | tee resumen.json
+          else
+            node scripts/instagram/publicar.mjs | tee resumen.json
+          fi
+      - name: Guardar la cola
+        if: always()
+        run: |
+          git diff --quiet -- instagram/cola.json && exit 0
+          git config user.name "uy-crypto-noticias-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add instagram/cola.json
+          git commit -m "Instagram: cola actualizada"
+          git pull --rebase && git push
+      - name: Resumen
+        if: always()
+        run: |
+          [ -f resumen.json ] && { echo '### Instagram'; echo '```json'; cat resumen.json; echo; echo '```'; } >> "$GITHUB_STEP_SUMMARY" || true

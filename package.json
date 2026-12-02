@@ -11,7 +11,12 @@
     "generar": "node scripts/generar-notas.mjs",
     "generar:prueba": "node scripts/generar-notas.mjs --prueba",
     "telegram": "node scripts/publicar-telegram.mjs",
-    "telegram:prueba": "node scripts/publicar-telegram.mjs --prueba"
+    "telegram:prueba": "node scripts/publicar-telegram.mjs --prueba",
+    "ig:render": "node scripts/instagram/render.mjs",
+    "ig:encolar": "node scripts/instagram/encolar.mjs",
+    "ig:publicar": "node --env-file-if-exists=.env.local scripts/instagram/publicar.mjs",
+    "ig:simulacro": "node --env-file-if-exists=.env.local scripts/instagram/publicar.mjs --simulacro",
+    "ig:comprobar": "node --env-file-if-exists=.env.local scripts/instagram/comprobar.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.16.0",
@@ -22,6 +27,7 @@
     "@fontsource/schibsted-grotesk": "^5.3.0",
     "astro": "^7.4.14",
     "opentype.js": "^2.0.0",
+    "puppeteer-core": "^24.43.1",
     "rss-parser": "^3.13.0",
     "sharp": "^0.35.6",
     "zod": "^4.6.7"

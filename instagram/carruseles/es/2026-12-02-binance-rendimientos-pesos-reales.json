@@ -1,0 +1,12 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Binance", "titulo": "Binance quiere pagar rendimientos en pesos argentinos y reales" },
+    { "tipo": "pasó", "texto": "Binance presentó un plan para ir más allá de las criptomonedas. Lo más directo para la región se llama Fiat Yield: pagaría rendimientos sobre saldos en pesos argentinos y reales, sin convertirlos antes a cripto." },
+    { "tipo": "pasó", "texto": "Todavía no informó las tasas, los requisitos, de dónde saldrían los rendimientos ni sus riesgos. También sumará más de 1.000 acciones y ETF de Hong Kong que se compran con USDC." },
+    { "tipo": "importa", "texto": "Para quien ahorra en pesos o en reales, podría ser una opción más junto a los plazos fijos y las billeteras virtuales. Pero hasta que Binance publique las tasas, sería difícil compararlo y saber qué riesgo se asume." },
+    { "tipo": "mirar", "texto": "Cuándo se lanza Fiat Yield, con qué tasas y con qué permisos de los reguladores de Argentina y Brasil." }
+  ],
+  "caption": "Binance prepara Fiat Yield: rendimientos sobre saldos en pesos argentinos y reales, sin pasar por cripto. Todavía no publicó tasas ni requisitos.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Binance", "#criptomonedas", "#Argentina", "#Brasil", "#finanzas"]
+}

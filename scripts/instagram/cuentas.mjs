@@ -1,0 +1,91 @@
+// Las tres cuentas de Instagram, una por idioma, y todo lo que cambia entre ellas.
+// Este archivo solo usa módulos de Node: lo importa el publicador, que corre en GitHub Actions sin `npm ci`.
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+export const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
+export const DIR_CARRUSELES = path.join(RAIZ, "instagram", "carruseles"); // <lang>/<id>.json
+export const DIR_PLACAS = path.join(RAIZ, "public", "instagram"); // <lang>/<id>/01.jpg… (las sirve la web)
+export const RUTA_COLA = path.join(RAIZ, "instagram", "cola.json");
+export const DOMINIO = "uycryptonews.com";
+export const SITIO = `https://${DOMINIO}`;
+
+// Hora de publicación: 19:00 en UTC−3 (Cono Sur; tarde en el resto de la región). Una por día y por cuenta.
+// "Etc/GMT+3" es UTC−3 fijo, sin horario de verano (el signo de las zonas Etc/ va al revés).
+export const ZONA = "Etc/GMT+3";
+export const HORA = 19;
+
+// Un carrusel es una noticia: si no salió en 36 horas, ya no se publica.
+export const VIGENCIA_HORAS = 36;
+
+export const CUENTAS = {
+  es: {
+    usuario: "uycryptonoticias",
+    nombre: "Uy Crypto Noticias",
+    // Secrets del repo en GitHub (Settings → Secrets and variables → Actions)
+    envUsuario: "IG_USER_ID_ES",
+    envToken: "IG_TOKEN_ES",
+    carpetaNotas: "noticias",
+    web: `${SITIO}/`,
+    textos: {
+      pasó: "Qué pasó",
+      importa: "Por qué importa en Latinoamérica",
+      mirar: "Qué mirar ahora",
+      fuente: "Fuente",
+      fuentes: "Fuentes",
+      cierre: "La nota completa, con sus fuentes, en",
+      bio: "Link en la bio",
+      grafico: "últimos 30 días",
+      sinConsejo: "Información, no consejo financiero.",
+    },
+  },
+  en: {
+    usuario: "uycryptonews",
+    nombre: "Uy Crypto News",
+    envUsuario: "IG_USER_ID_EN",
+    envToken: "IG_TOKEN_EN",
+    carpetaNotas: "en",
+    web: `${SITIO}/en/`,
+    textos: {
+      pasó: "What happened",
+      importa: "Why it matters for Latin America",
+      mirar: "What to watch",
+      fuente: "Source",
+      fuentes: "Sources",
+      cierre: "The full story, with its sources, at",
+      bio: "Link in bio",
+      grafico: "last 30 days",
+      sinConsejo: "News, not financial advice.",
+    },
+  },
+  pt: {
+    usuario: "uycryptonewsbr",
+    nombre: "Uy Crypto Notícias",
+    envUsuario: "IG_USER_ID_PT",
+    envToken: "IG_TOKEN_PT",
+    carpetaNotas: "pt",
+    web: `${SITIO}/pt/`,
+    textos: {
+      pasó: "O que aconteceu",
+      importa: "Por que importa para a América Latina",
+      mirar: "O que observar",
+      fuente: "Fonte",
+      fuentes: "Fontes",
+      cierre: "A notícia completa, com as fontes, em",
+      bio: "Link na bio",
+      grafico: "últimos 30 dias",
+      sinConsejo: "Informação, não recomendação de investimento.",
+    },
+  },
+};
+
+export const IDIOMAS = Object.keys(CUENTAS);
+
+/** Fecha (AAAA-MM-DD) y hora en la zona de publicación. */
+export function ahoraLocal(fecha = new Date()) {
+  const p = new Intl.DateTimeFormat("en-CA", {
+    timeZone: ZONA, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", hour12: false,
+  }).formatToParts(fecha);
+  const v = (t) => p.find((x) => x.type === t).value;
+  return { fecha: `${v("year")}-${v("month")}-${v("day")}`, hora: Number(v("hour")) % 24 };
+}

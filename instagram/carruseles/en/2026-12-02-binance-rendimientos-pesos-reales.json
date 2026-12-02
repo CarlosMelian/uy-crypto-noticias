@@ -1,0 +1,12 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Binance", "titulo": "Binance wants to pay yield on Argentine pesos and Brazilian reais" },
+    { "tipo": "pasó", "texto": "Binance laid out a plan to go beyond crypto. The piece most relevant to Latin America is Fiat Yield: it would pay yield on balances in Argentine pesos and Brazilian reais, without first converting them to crypto." },
+    { "tipo": "pasó", "texto": "It has not disclosed the rates, the requirements, where the yield would come from or the risks. It will also add more than 1,000 Hong Kong stocks and ETFs, bought with USDC." },
+    { "tipo": "importa", "texto": "Argentina and Brazil are two of the region's largest crypto markets, and inflation has long pushed Argentine savers to chase any return on their pesos. Until rates are published, though, it would be hard to know what risk they'd take on." },
+    { "tipo": "mirar", "texto": "When Fiat Yield launches, at what rates, and under which permits from Argentine and Brazilian regulators." }
+  ],
+  "caption": "Binance is preparing Fiat Yield: yield on balances in Argentine pesos and Brazilian reais, without converting them to crypto. No rates or requirements yet.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Binance", "#crypto", "#LatAm", "#Argentina", "#Brazil"]
+}

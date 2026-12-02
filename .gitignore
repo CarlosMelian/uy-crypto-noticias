@@ -3,3 +3,7 @@ dist/
 .astro/
 .env
 data/candidatos.json
+
+# Vistas previas del render de Instagram
+instagram/plantilla/.vista-*.html
+.env.local

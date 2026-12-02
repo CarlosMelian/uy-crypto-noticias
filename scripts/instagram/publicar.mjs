@@ -1,0 +1,87 @@
+// El publicador de Instagram. Lo corre GitHub Actions varias veces por la noche (.github/workflows/instagram.yml).
+//   node scripts/instagram/publicar.mjs              publica lo que toque en cada cuenta
+//   node scripts/instagram/publicar.mjs --simulacro  muestra qué publicaría, sin publicar ni tocar la cola
+//
+// Reglas, por cuenta:
+//   · Una publicación por día, a partir de las 19:00 (UTC−3). Decide por "¿ya publiqué hoy?" y no por la hora
+//     exacta: se lo puede correr de más sin duplicar nada, y una corrida perdida la recupera la siguiente.
+//   · Sale el carrusel de mayor prioridad y, a igual prioridad, el de la nota más nueva.
+//   · Un carrusel cuya nota tiene más de 36 horas se descarta: ya no es noticia.
+//   · Si las imágenes todavía no están en la web (el deploy no terminó), espera a la corrida siguiente.
+//   · Sin credenciales, simula: registra en el resumen qué habría publicado y no toca la cola.
+// La publicación la hace solo este script: publicar a mano desincroniza la cola y duplica posts.
+import { CUENTAS, HORA, VIGENCIA_HORAS, ahoraLocal } from "./cuentas.mjs";
+import { leerCola, escribirCola } from "./cola.mjs";
+import { credenciales, publicarCarrusel, renovarToken } from "./api.mjs";
+
+const simulacro = process.argv.includes("--simulacro");
+const ahora = new Date();
+const { fecha, hora } = ahoraLocal(ahora);
+const cola = await leerCola();
+let cambio = false;
+let error = false;
+const resumen = { fecha, hora, cuentas: {} };
+
+for (const [lang, cuenta] of Object.entries(CUENTAS)) {
+  const q = cola[lang];
+  const anotar = (datos) => (resumen.cuentas[`@${cuenta.usuario}`] = datos);
+  const cred = credenciales(lang);
+  if (cred && !simulacro) await renovarToken(cred);
+
+  // Descartar lo vencido.
+  const vigentes = [];
+  for (const p of q.pendientes) {
+    if (ahora - new Date(p.fechaNota) > VIGENCIA_HORAS * 3600e3) {
+      if (!simulacro) {
+        q.descartados.push({ id: p.id, motivo: `más de ${VIGENCIA_HORAS} h sin publicarse`, fecha });
+        cambio = true;
+      }
+    } else vigentes.push(p);
+  }
+  if (!simulacro) q.pendientes = vigentes;
+
+  if (q.publicados.some((p) => p.fecha === fecha)) {
+    anotar({ accion: "nada", motivo: "ya publicó hoy" });
+    continue;
+  }
+  if (hora < HORA && !simulacro) {
+    anotar({ accion: "nada", motivo: `todavía no son las ${HORA}:00 (UTC−3)` });
+    continue;
+  }
+  const siguiente = [...vigentes].sort((a, b) => b.prioridad - a.prioridad || new Date(b.fechaNota) - new Date(a.fechaNota))[0];
+  if (!siguiente) {
+    anotar({ accion: "nada", motivo: "no hay carruseles vigentes en la cola" });
+    continue;
+  }
+  // Las imágenes las sirve la web: si el deploy todavía no terminó, se espera.
+  const enLinea = await fetch(siguiente.imagenes[0], { method: "HEAD" }).then((r) => r.ok, () => false);
+  if (!enLinea) {
+    anotar({ accion: "esperar", id: siguiente.id, motivo: "las imágenes todavía no están en la web" });
+    continue;
+  }
+  if (simulacro || !cred) {
+    anotar({
+      accion: simulacro ? "simulacro" : "simulado",
+      ...(cred ? {} : { motivo: `faltan ${cuenta.envUsuario} y ${cuenta.envToken} (o IG_TOKEN)` }),
+      id: siguiente.id,
+      imagenes: siguiente.imagenes.length,
+      caption: siguiente.caption.slice(0, 120),
+    });
+    continue;
+  }
+  const r = await publicarCarrusel(cred, siguiente);
+  if (!r.ok) {
+    // No se marca nada: la corrida siguiente reintenta.
+    error = true;
+    anotar({ accion: "error", id: siguiente.id, error: r.error });
+    continue;
+  }
+  q.pendientes = q.pendientes.filter((p) => p.id !== siguiente.id);
+  q.publicados.push({ id: siguiente.id, fecha, mediaId: r.mediaId, publicadoEn: new Date().toISOString() });
+  cambio = true;
+  anotar({ accion: "publicado", id: siguiente.id, mediaId: r.mediaId });
+}
+
+if (cambio) await escribirCola(cola);
+console.log(JSON.stringify(resumen, null, 2));
+if (error) process.exit(1);
