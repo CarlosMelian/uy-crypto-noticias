@@ -1,7 +1,7 @@
 ---
 titulo: "El administrador de USD1 sacó USD 27,8 millones de la billetera del hacker de Binance"
 resumen: "Binance empieza a recuperar fondos del hackeo de octubre: recibió activos de BitGo y notificó una orden judicial a 23.444 direcciones de bitcoin. Los 18.270 BTC robados, en cambio, siguen sin moverse."
-fecha: 2026-12-02T19:45:00.000Z
+fecha: 2026-12-02T16:45:00.000Z
 etiquetas: ["Binance", "Stablecoins", "USD1", "Hackeos"]
 fuentes: [{"nombre":"DiarioBitcoin","url":"https://www.diariobitcoin.com/seguridad/usd1-mueve-usd-278-millones-desde-una-billetera-vinculada-al-hackeo-de-binance/"},{"nombre":"CoinDesk","url":"https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet"},{"nombre":"DiarioBitcoin","url":"https://www.diariobitcoin.com/exchanges/binance-recibe-fondos-de-bitgo-en-el-intento-de-recuperar-cripto-congelada-tras-el-hackeo/"},{"nombre":"Bitcoin Magazine","url":"https://bitcoinmagazine.com/news/binance-court-order-bitcoin-hackers"}]
 telegram: "🔐 El administrador de USD1 sacó 27,8 millones de tokens de una billetera del hackeo a Binance y los mandó al exchange, sin la clave del titular. Las stablecoins se pueden congelar y mover así; los 18.270 BTC robados, no: siguen quietos."

@@ -1,7 +1,7 @@
 ---
 titulo: "Binance prepara rendimientos en pesos argentinos y reales, y suma acciones de Hong Kong"
 resumen: "El exchange presentó su plan para ir más allá de las criptomonedas: un producto que pagaría rendimientos sobre saldos en moneda local en Argentina y Brasil, acciones pagadas con USDC y nuevas herramientas con IA."
-fecha: 2026-12-02T19:45:00.000Z
+fecha: 2026-12-02T16:45:00.000Z
 etiquetas: ["Binance", "Argentina", "Brasil"]
 fuentes: [{"nombre":"DiarioBitcoin","url":"https://www.diariobitcoin.com/binance/binance-se-transforma-con-acciones-herramientas-ia-y-rendimientos-en-fiat-para-america-latina/"}]
 telegram: "🏦 Binance prepara Fiat Yield: rendimientos sobre saldos en pesos argentinos y reales brasileños, sin pasar a cripto. Todavía no dio a conocer tasas ni requisitos. También suma más de 1.000 acciones y ETF de Hong Kong que se pagan con USDC."

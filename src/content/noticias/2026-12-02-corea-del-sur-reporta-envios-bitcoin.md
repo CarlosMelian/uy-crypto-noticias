@@ -1,7 +1,7 @@
 ---
 titulo: "Corea del Sur vigilará los envíos de cripto al exterior y a billeteras propias"
 resumen: "Desde el 3 de diciembre, los exchanges coreanos deberán reportar al Banco de Corea las transferencias a plataformas extranjeras y a billeteras personales, con datos de quien envía y quien recibe."
-fecha: 2026-12-02T19:45:00.000Z
+fecha: 2026-12-02T16:45:00.000Z
 etiquetas: ["Corea del Sur", "Regulación", "Bitcoin"]
 fuentes: [{"nombre":"Bitcoin Magazine","url":"https://bitcoinmagazine.com/news/south-korea-bitcoin-transfers-personal"}]
 telegram: "🇰🇷 Corea del Sur controlará los envíos de cripto: desde el 3 de diciembre, los exchanges reportarán al banco central cada transferencia al exterior o a billeteras personales, con datos de quién envía y quién recibe. Busca frenar la evasión de las reglas cambiarias."
