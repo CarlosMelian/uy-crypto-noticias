@@ -36,9 +36,10 @@ Lee `data/candidatos.json` y elige hasta 3 noticias, de más a menos importante.
 - análisis técnico diario de una altcoin ("FIL cae 2,41%…");
 - predicciones de precio sin hechos y rumores;
 - todo lo que no sea cripto o finanzas digitales (DiarioBitcoin publica también tecnología general y entretenimiento);
-- temas que ya están en `recientes`, salvo que haya un hecho nuevo importante.
+- temas que ya están en `recientes`, salvo que haya un hecho nuevo importante. Compara por **hecho**, no por título: "Bitcoin rebota tras su peor mes" y "Los ETF cierran su peor mes con salidas récord" son la misma historia;
+- noticias a las que no puedas darles un ángulo latinoamericano concreto (ver regla 4 de redacción). Si no hay ángulo, no hay nota.
 
-Si varios candidatos cuentan lo mismo, se juntan en **una** nota con todas esas fuentes.
+Si varios candidatos cuentan lo mismo, se juntan en **una** nota con todas esas fuentes. Es mejor publicar 1 nota buena que 3 flojas.
 
 ## 3. Leer las fuentes
 
@@ -72,7 +73,7 @@ telegram: "Texto para el canal: 2 a 4 líneas, 1 o 2 emojis como mucho. Sin link
 ```
 
 - `fecha`: la hora actual en UTC, en formato ISO.
-- `etiquetas`: de 1 a 4. Si la noticia es de un país, el país va como etiqueta.
+- `etiquetas`: de 1 a 4, solo temas, países o entidades que aparecen en la nota. Si la noticia es de un país, el país va como etiqueta.
 - `fuentes`: el `nombre` tal como figura en el candidato y la `url` exacta del candidato.
 - Cuerpo: de 250 a 450 palabras. La sección *Qué mirar ahora* es opcional. No pongas la lista de fuentes en el cuerpo: la web la agrega sola.
 
@@ -80,9 +81,13 @@ telegram: "Texto para el canal: 2 a 4 líneas, 1 o 2 emojis como mucho. Sin link
 1. **Español neutro latinoamericano**, con tuteo ("tú", "puedes"), sin voseo ni modismos de un solo país. El público es toda LatAm.
 2. **Solo hechos que estén en las fuentes.** Nada de cifras, fechas, citas o nombres inventados. Si un dato no está, no va.
 3. **No copiar.** Redacta con tus palabras; no traduzcas párrafos literales. Una cita textual solo si está en la fuente, corta y atribuida.
-4. **El valor propio es el ángulo latinoamericano**: qué significa para alguien que ahorra en dólares, cobra remesas, sufre inflación, usa exchanges de la región o sigue la regulación de su país. Presenta ese análisis como análisis ("esto podría…", "para quien…"), nunca como un hecho nuevo.
+4. **El valor propio es el ángulo latinoamericano**: qué significa para alguien que ahorra en dólares, cobra remesas, sufre inflación, usa exchanges de la región o sigue la regulación de su país.
+   - Todos los hechos van en *Qué pasó*. La sección *Por qué importa en Latinoamérica* es solo ese ángulo, no más datos de la noticia.
+   - Escríbelo en condicional y desde el lector ("esto podría…", "para quien cobra en pesos…"), nunca como un hecho nuevo.
+   - No escribas frases que hablen de la nota o de las fuentes, como "esto es análisis" o "según mi interpretación". El condicional ya lo deja claro.
 5. **Nunca des consejo de inversión** ni digas qué comprar o vender.
 6. Tono claro, directo y sin sensacionalismo. Explica la jerga la primera vez que aparece.
+7. **Todo en español.** Traduce cargos y términos ("director ejecutivo interino", no "interim CEO"). Los nombres propios de empresas y productos quedan como son.
 
 ## 5. Registrar, validar y publicar
 
