@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#0F1F45"/>
+  <rect x="300" y="120" width="360" height="560" rx="30" fill="#DCE6F5"/>
+  <rect x="330" y="150" width="300" height="250" rx="16" fill="#0F1F45" opacity="0.15"/>
+  <rect x="330" y="400" width="300" height="250" rx="16" fill="#568BDE"/>
+  <line x1="290" y1="400" x2="680" y2="400" stroke="#E8A900" stroke-width="10" stroke-dasharray="30 18"/>
+  <g fill="#E8A900" stroke="#C98F00" stroke-width="6">
+    <ellipse cx="480" cy="620" rx="110" ry="26"/><ellipse cx="480" cy="590" rx="110" ry="26"/><ellipse cx="480" cy="560" rx="110" ry="26"/><ellipse cx="480" cy="530" rx="110" ry="26"/><ellipse cx="480" cy="500" rx="110" ry="26"/>
+  </g>
+  <path d="M760,280 H1000 L1000,560 H760 Z" fill="#2A55A8"/>
+  <polygon points="760,280 1000,280 880,180" fill="#568BDE"/>
+  <circle cx="880" cy="420" r="60" fill="#F7F9FC"/>
+  <rect x="868" y="380" width="24" height="50" fill="#0F1F45"/>
+  <rect x="868" y="440" width="24" height="24" fill="#0F1F45"/>
+</svg>
