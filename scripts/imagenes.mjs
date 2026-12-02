@@ -1,7 +1,8 @@
 // Genera las imágenes propias de cada nota (nunca se usan fotos de las fuentes):
 //   public/notas/<id>.png          tarjeta de marca, para la web y la vista previa de los links
 //   public/notas/<id>-grafico.png  gráfico de precio de 30 días, solo si la nota tiene `grafico: "<moneda>"`
-//   public/notas/<id>-portada.png  imagen de la nota en la portada de la web: el tema en grande (y la línea de precio si hay gráfico)
+//   public/notas/<id>-portada.png  imagen de la nota en la portada de la web: la ilustración de ilustraciones/<id>.svg
+//                                  (ver scripts/ilustraciones.mjs) o, si no hay, el tema en grande (y la línea de precio si hay gráfico)
 // Solo crea las que faltan: una imagen ya generada no cambia más (las que llevan precio quedan "congeladas" al día de la nota).
 //
 // Uso: node scripts/imagenes.mjs
@@ -12,6 +13,7 @@ import path from "node:path";
 import sharp from "sharp";
 import opentype from "opentype.js";
 import { DIR_NOTAS, RAIZ, leerFrontmatter } from "./lib.mjs";
+import { leerIlustracion } from "./ilustraciones.mjs";
 
 const DIR_IMG = path.join(RAIZ, "public", "notas");
 const W = 1200;
@@ -266,9 +268,20 @@ for (const archivo of notas) {
     }
   }
 
-  // La portada con línea de precio queda congelada como el gráfico; la que es solo el tema se rehace con --rehacer.
   const portada = path.join(DIR_IMG, `${id}-portada.png`);
-  if (!(await existe(portada)) || (rehacer && !moneda)) {
+  const ilustracion = await leerIlustracion(id);
+  if (ilustracion) {
+    // Con ilustración, la portada sale de ella. Se dibuja siempre y se guarda solo si cambió,
+    // así una ilustración corregida reemplaza a la anterior.
+    const png = await sharp(Buffer.from(ilustracion)).png().toBuffer();
+    const anterior = await fs.readFile(portada).catch(() => null);
+    if (!anterior || !anterior.equals(png)) {
+      await fs.writeFile(portada, png);
+      console.log(`✓ portada ${id}-portada.png (ilustración)`);
+      creadas++;
+    }
+  } else if (!(await existe(portada)) || (rehacer && !moneda)) {
+    // Sin ilustración, la portada tipográfica. La que lleva línea de precio queda congelada como el gráfico.
     let precios = null;
     if (moneda) precios = await preciosDe(moneda).catch((e) => (console.warn(`✗ ${id}: portada sin línea de precio (${e.message})`), null));
     await sharp(Buffer.from(svgPortada(nota, precios))).png().toFile(portada);

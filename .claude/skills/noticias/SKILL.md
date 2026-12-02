@@ -72,9 +72,9 @@ telegram: "Texto para el canal: 2 a 4 líneas, 1 o 2 emojis como mucho. Sin link
 ...
 ```
 
-- `grafico` (opcional, va después de `telegram`): `grafico: "bitcoin"`. Ponlo **solo** cuando la noticia trata sobre el precio de esa moneda (una suba o caída fuerte, un piso, un récord); así la nota sale con un gráfico de 30 días en la web y en Telegram. Valores posibles: `"bitcoin"`, `"ethereum"`, `"solana"`, `"xrp"`. En las demás notas no lo pongas. Las imágenes las genera GitHub Actions; no las crees tú.
+- `grafico` (opcional, va después de `telegram`): `grafico: "bitcoin"`. Ponlo **solo** cuando la noticia trata sobre el precio de esa moneda (una suba o caída fuerte, un piso, un récord); así la nota sale con un gráfico de 30 días en la web y en Telegram. Valores posibles: `"bitcoin"`, `"ethereum"`, `"solana"`, `"xrp"`. En las demás notas no lo pongas. La tarjeta y el gráfico los genera GitHub Actions; tú solo dibujas la ilustración (paso 4b).
 - `fecha`: la hora actual en UTC, en formato ISO.
-- `etiquetas`: de 1 a 4, solo temas, países o entidades que aparecen en la nota. Si la noticia es de un país, el país va como etiqueta. El orden importa: la primera etiqueta que no sea genérica (Bitcoin, Ethereum, Cripto, Criptomonedas, Mercado) es la palabra que sale en grande en la imagen de la nota en la portada, así que pon primero la más específica y corta ("Argentina", "Binance", "Stablecoins").
+- `etiquetas`: de 1 a 4, solo temas, países o entidades que aparecen en la nota. Si la noticia es de un país, el país va como etiqueta. El orden importa: si la nota se queda sin ilustración, la primera etiqueta que no sea genérica (Bitcoin, Ethereum, Cripto, Criptomonedas, Mercado) es la palabra que sale en grande en su imagen de portada, así que pon primero la más específica y corta ("Argentina", "Binance", "Stablecoins").
 - `fuentes`: el `nombre` tal como figura en el candidato y la `url` exacta del candidato.
 - Cuerpo: de 250 a 450 palabras. La sección *Qué mirar ahora* es opcional. No pongas la lista de fuentes en el cuerpo: la web la agrega sola.
 
@@ -90,12 +90,33 @@ telegram: "Texto para el canal: 2 a 4 líneas, 1 o 2 emojis como mucho. Sin link
 6. Tono claro, directo y sin sensacionalismo. Explica la jerga la primera vez que aparece.
 7. **Todo en español.** Traduce cargos y términos ("director ejecutivo interino", no "interim CEO"). Los nombres propios de empresas y productos quedan como son.
 
+## 4b. Ilustrar cada nota
+
+Cada nota lleva una ilustración propia, que es su imagen en la portada de la web. Dibújala como SVG en `ilustraciones/<id>.svg` (el mismo id que la nota).
+
+**Qué dibujar:** una sola metáfora visual del hecho central de la nota, que se entienda aunque la imagen se vea chica (200 px de ancho). Ejemplos ya publicados: un banco con una moneda prohibida afuera (un banco que no puede ofrecer bitcoin); una balanza donde la moneda estable pesa menos que el dólar (una stablecoin que perdió la paridad); un depósito que se vacía, con la línea de hasta dónde estaba lleno (salidas récord de un fondo); una moneda que pega en el piso y vuelve a subir (un rebote de precio). Evita la metáfora genérica que serviría para cualquier noticia.
+
+**Reglas de estilo** (`scripts/ilustraciones.mjs` rechaza las que no las cumplen, y la nota sale con la imagen tipográfica):
+- Lienzo: `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">`, con un `<rect>` de fondo que lo cubra entero.
+- Solo estos colores, en hex: `#0F1F45` azul marino, `#2A55A8` azul, `#568BDE` celeste, `#DCE6F5` celeste claro, `#F7F9FC` casi blanco, `#E8A900` dorado, `#C98F00` dorado oscuro (el aro de las monedas). Fondo de un solo color; alterna los fondos entre notas de la misma corrida.
+- Formas planas y grandes: `rect`, `circle`, `ellipse`, `polygon`, `path`, `line`. Sin degradados, sin filtros ni sombras difusas, sin `<style>`. Se permiten `opacity`, `clipPath` y `transform`.
+- **Nunca** personas, caras ni siluetas de personas reales; **nunca** logos ni marcas (tampoco el símbolo ₿); **nunca** texto, letras ni números. Las monedas son un círculo dorado con un aro dorado oscuro.
+- Composición: el motivo principal ocupa al menos la mitad del lienzo, con aire alrededor y un margen de ~80 px a los bordes. Pocas piezas: si necesitas más de ~15 formas, la idea es demasiado complicada.
+
+**Revisa cada ilustración antes de seguir:**
+
+```bash
+node scripts/ilustraciones.mjs 2026-12-02-slug-uno 2026-12-02-slug-dos
+```
+
+El script valida las reglas y genera una vista previa en PNG; abre esa imagen y mírala. Si no se entiende la idea, si algo queda cortado o si se parece demasiado a otra de la misma corrida, corrígela. Si después de dos intentos no sale una ilustración clara, borra el archivo: la nota sale con la imagen tipográfica, que es mejor que un dibujo confuso.
+
 ## 5. Registrar, validar y publicar
 
 ```bash
 node scripts/registrar.mjs 2026-12-02-slug-uno 2026-12-02-slug-dos   # los ids de las notas escritas (sin .md)
 npm run build                                                        # tiene que terminar sin errores
-git add src/content/noticias data
+git add src/content/noticias ilustraciones data
 git commit -m "Noticias AAAA-MM-DD HH:MM UTC"
 git push
 ```

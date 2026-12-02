@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><rect width="1200" height="800" fill="#0F1F45"/>
+    <defs><clipPath id="lente"><circle cx="810" cy="400" r="150"/></clipPath></defs>
+    <rect x="250" y="383" width="70" height="34" rx="17" fill="none" stroke="#568BDE" stroke-width="12"/><rect x="460" y="383" width="70" height="34" rx="17" fill="none" stroke="#568BDE" stroke-width="12"/><rect x="670" y="383" width="70" height="34" rx="17" fill="none" stroke="#568BDE" stroke-width="12"/>
+    <rect x="880" y="383" width="70" height="34" rx="17" fill="none" stroke="#568BDE" stroke-width="12"/>
+    <circle cx="180" cy="400" r="80" fill="#E8A900"/><circle cx="180" cy="400" r="56" fill="none" stroke="#C98F00" stroke-width="9.6"/><circle cx="390" cy="400" r="80" fill="#E8A900"/><circle cx="390" cy="400" r="56" fill="none" stroke="#C98F00" stroke-width="9.6"/><circle cx="600" cy="400" r="80" fill="#E8A900"/><circle cx="600" cy="400" r="56" fill="none" stroke="#C98F00" stroke-width="9.6"/><circle cx="810" cy="400" r="80" fill="#E8A900"/><circle cx="810" cy="400" r="56" fill="none" stroke="#C98F00" stroke-width="9.6"/><circle cx="1020" cy="400" r="80" fill="#E8A900"/><circle cx="1020" cy="400" r="56" fill="none" stroke="#C98F00" stroke-width="9.6"/>
+    <circle cx="810" cy="400" r="150" fill="#0F1F45"/>
+    <g clip-path="url(#lente)">
+      <rect x="560" y="377" width="120" height="46" rx="23" fill="none" stroke="#568BDE" stroke-width="16"/>
+      <rect x="940" y="377" width="120" height="46" rx="23" fill="none" stroke="#568BDE" stroke-width="16"/>
+      <circle cx="810" cy="400" r="118" fill="#E8A900"/><circle cx="810" cy="400" r="82.6" fill="none" stroke="#C98F00" stroke-width="14.16"/>
+    </g>
+    <line x1="922" y1="512" x2="1070" y2="660" stroke="#F7F9FC" stroke-width="44" stroke-linecap="round"/>
+    <circle cx="810" cy="400" r="150" fill="none" stroke="#F7F9FC" stroke-width="26"/></svg>
