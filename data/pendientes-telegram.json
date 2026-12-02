@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "2026-12-02-mercado-pago-banco-argentina-sin-bitcoin",
+    "titulo": "Mercado Pago obtiene licencia bancaria en Argentina, pero el bitcoin sigue vetado",
+    "texto": "🏦 Mercado Pago recibió luz verde del BCRA para operar como banco en Argentina. Podrá captar depósitos y prestar, pero seguirá sin poder ofrecer compra y venta de bitcoin por la prohibición vigente desde 2022.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/regulacion/luz-verde-mercado-pago-banco-argentina-bitcoin/"
+    }
+  },
+  {
+    "id": "2026-12-02-usd1-depeg-occ-world-liberty",
+    "titulo": "El regulador de bancos de EE. UU. investigará la pérdida de paridad de USD1",
+    "texto": "🔎 La OCC, regulador bancario de EE. UU., investigará por qué USD1, la stablecoin de World Liberty Financial (ligada a la familia Trump), cayó a USD 0,94 el fin de semana. Ya se recuperó cerca de USD 1, pero el caso llegó al Congreso.",
+    "fuente": {
+      "nombre": "Decrypt",
+      "url": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress"
+    }
+  },
+  {
+    "id": "2026-12-02-binance-ejecutivo-tren-de-aragua-nyt",
+    "titulo": "Binance mantuvo más de un año a un ejecutivo que movió dinero ligado al Tren de Aragua",
+    "texto": "⚠️ Según el New York Times, Binance mantuvo más de un año a un ejecutivo de su operación en Latinoamérica que movió dinero ligado al Tren de Aragua. Fue despedido el 19 de agosto y el caso se envió al Departamento de Justicia.",
+    "fuente": {
+      "nombre": "Decrypt",
+      "url": "https://decrypt.co/384377/binance-executive-moved-money-drug-traffickers-nyt"
+    }
+  }
+]
