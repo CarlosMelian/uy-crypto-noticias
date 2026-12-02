@@ -1,0 +1,58 @@
+# Uy Crypto Noticias
+
+Medio automatizado de noticias cripto para Latinoamérica: **web propia + canal de Telegram**.
+
+## Cómo funciona
+
+Las notas las escribe **Claude Code con tu plan** (sin API paga), siguiendo la skill `/noticias`. Una tarea programada la dispara 2 veces por día.
+
+1. **Candidatos** (`scripts/candidatos.mjs`): lee los RSS de `scripts/fuentes.mjs` y deja en `data/candidatos.json` lo de las últimas 24 h que todavía no se evaluó.
+2. **Claude Code elige y redacta** hasta 3 notas con ángulo latinoamericano. Si el RSS trae poco texto, abre la nota original. Las guarda en `src/content/noticias/*.md`.
+3. **Registro** (`scripts/registrar.mjs`): marca los candidatos como vistos (`data/vistas.json`, 14 días) y encola las notas en `data/pendientes-telegram.json`.
+4. **Push a `main`**. GitHub Actions publica la web en GitHub Pages y después `scripts/publicar-telegram.mjs` manda cada nota al canal, con link a **nuestra** web y la fuente citada.
+
+Las reglas editoriales (qué elegir, cómo escribir, el formato de la nota) están en [.claude/skills/noticias/SKILL.md](.claude/skills/noticias/SKILL.md).
+
+## Puesta en marcha
+
+### 1. Telegram
+1. En Telegram, habla con **@BotFather**, usa `/newbot` y guarda el **token**.
+2. Crea el canal (por ejemplo `@uycryptonoticias`) y agrega al bot como **administrador** con permiso para publicar.
+
+### 2. GitHub
+1. Sube este proyecto a un repo (por ejemplo `uy-crypto-noticias`), rama `main`.
+2. **Settings → Pages → Source**: elige **GitHub Actions**.
+3. **Settings → Secrets and variables → Actions**:
+   - *Secret*: `TELEGRAM_BOT_TOKEN`
+   - *Variable*: `TELEGRAM_CHANNEL_ID` = `@uycryptonoticias` (o el id numérico `-100…`)
+
+### 3. Tarea programada en Claude
+Crea una tarea programada en Claude Code que corra `/noticias` en la carpeta de este proyecto, por ejemplo a las 9:00 y a las 18:00. Cada corrida usa parte de los límites de tu plan.
+
+### 4. Dominio propio (opcional, recomendado)
+Configúralo en **Settings → Pages → Custom domain**. El workflow toma solo la URL nueva.
+
+### 5. Ajustes de marca
+En `src/config.mjs` van el link real del canal de Telegram y el de Instagram.
+
+## Comandos útiles (PowerShell)
+
+```powershell
+npm install
+npm run dev                      # web en http://localhost:4321
+npm run candidatos               # ver candidatos de las últimas 24 h
+npm run telegram:prueba          # ver los mensajes de Telegram pendientes, sin enviar
+```
+
+## Pasar a la API más adelante (opción A)
+
+`scripts/generar-notas.mjs` hace la misma rutina con la API de Claude, sin depender de tu PC ni de tu plan, pero se paga aparte. Con Sonnet 5.5 cuesta unos USD 10–15 por mes. Para activarlo:
+
+1. Agrega el secret `ANTHROPIC_API_KEY`.
+2. Agrega al workflow un job con `schedule` que corra `npm run generar` y haga commit antes del job `web`.
+
+## Cuidados editoriales
+
+- Cada nota cita y enlaza sus fuentes. No se copian textos ni imágenes.
+- El valor propio es el contexto latinoamericano, presentado como análisis.
+- Revisa las primeras notas a mano y ajusta la skill si hace falta.

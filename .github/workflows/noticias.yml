@@ -1,0 +1,72 @@
+name: Publicar
+
+# Las notas las escribe Claude Code (skill /noticias) y hace push a main.
+# Este workflow publica la web y después manda las notas nuevas al canal de Telegram.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # botón "Run workflow" para correrlo a mano
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    outputs:
+      site_url: ${{ steps.pages.outputs.origin }}
+      base_path: ${{ steps.pages.outputs.base_path }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - id: pages
+        uses: actions/configure-pages@v5
+      - name: Build
+        env:
+          SITE_URL: ${{ steps.pages.outputs.origin }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: npm run build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+  telegram:
+    needs: web
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Publicar en el canal
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL_ID: ${{ vars.TELEGRAM_CHANNEL_ID }}
+          SITE_URL: ${{ needs.web.outputs.site_url }}
+          BASE_PATH: ${{ needs.web.outputs.base_path }}
+        run: npm run telegram
+      - name: Actualizar la cola
+        if: always()
+        run: |
+          git config user.name "uy-crypto-noticias-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          # un commit hecho con GITHUB_TOKEN no vuelve a disparar este workflow
+          git diff --cached --quiet || (git commit -m "Telegram: cola actualizada" && git pull --rebase && git push)

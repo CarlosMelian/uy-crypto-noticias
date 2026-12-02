@@ -1,0 +1,102 @@
+---
+import { SITIO, ruta } from "../config.mjs";
+
+interface Props {
+  titulo?: string;
+  descripcion?: string;
+  imagen?: string;
+  tipo?: "website" | "article";
+}
+const { titulo, descripcion = SITIO.descripcion, imagen, tipo = "website" } = Astro.props;
+const tituloCompleto = titulo ? `${titulo} | ${SITIO.nombre}` : SITIO.nombre;
+const canonica = new URL(Astro.url.pathname, Astro.site).href;
+---
+<!doctype html>
+<html lang={SITIO.idioma}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{tituloCompleto}</title>
+    <meta name="description" content={descripcion} />
+    <link rel="canonical" href={canonica} />
+    <link rel="icon" type="image/svg+xml" href={ruta("favicon.svg")} />
+    <link rel="alternate" type="application/rss+xml" title={SITIO.nombre} href={ruta("rss.xml")} />
+    <link rel="sitemap" href={ruta("sitemap-index.xml")} />
+    <meta property="og:site_name" content={SITIO.nombre} />
+    <meta property="og:type" content={tipo} />
+    <meta property="og:title" content={titulo ?? SITIO.nombre} />
+    <meta property="og:description" content={descripcion} />
+    <meta property="og:url" content={canonica} />
+    <meta property="og:locale" content="es_LA" />
+    {imagen && <meta property="og:image" content={imagen} />}
+    <meta name="twitter:card" content={imagen ? "summary_large_image" : "summary"} />
+  </head>
+  <body>
+    <header class="cabecera">
+      <div class="contenedor fila">
+        <a class="logo" href={ruta()}>
+          <span class="simbolo" aria-hidden="true">₿</span>
+          <span>Uy Crypto <strong>Noticias</strong></span>
+        </a>
+        <nav>
+          <a href={SITIO.telegram} target="_blank" rel="noopener">Telegram</a>
+          <a href={SITIO.instagram} target="_blank" rel="noopener">Instagram</a>
+        </nav>
+      </div>
+    </header>
+    <main class="contenedor">
+      <slot />
+    </main>
+    <footer class="pie">
+      <div class="contenedor">
+        <p>
+          Cada nota cita y enlaza su fuente original. Nada de lo publicado es consejo financiero.
+        </p>
+        <p>
+          <a href={SITIO.telegram} target="_blank" rel="noopener">Síguenos en Telegram</a> ·
+          <a href={ruta("rss.xml")}>RSS</a> · © {new Date().getFullYear()} {SITIO.nombre}
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    --celeste: #568bde;
+    --azul: #2f5fb0;
+    --noche: #0b0f1a;
+    --papel: #f2f5fa;
+    --gris: #5b6577;
+    --borde: #dde3ee;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--papel);
+    color: var(--noche);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+  }
+  a { color: var(--azul); }
+  .contenedor { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+  .fila { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .cabecera { background: var(--noche); color: var(--papel); padding: 14px 0; }
+  .cabecera nav { display: flex; gap: 16px; }
+  .cabecera a { color: var(--papel); text-decoration: none; font-size: 0.95rem; }
+  .cabecera nav a:hover { color: var(--celeste); }
+  .logo { display: flex; align-items: center; gap: 10px; font-size: 1.1rem; }
+  .logo strong { color: var(--celeste); }
+  .simbolo {
+    display: grid; place-items: center; width: 32px; height: 32px;
+    border-radius: 8px; background: var(--celeste); color: var(--noche); font-weight: 700;
+  }
+  main { padding: 32px 20px 48px; }
+  .pie { border-top: 1px solid var(--borde); color: var(--gris); font-size: 0.875rem; padding: 24px 0; }
+  .chip {
+    display: inline-block; font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+    letter-spacing: 0.04em; color: var(--azul); background: #e3ecfa; border-radius: 999px; padding: 2px 10px;
+  }
+  .fecha { color: var(--gris); font-size: 0.875rem; }
+</style>

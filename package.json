@@ -1,0 +1,24 @@
+{
+  "name": "uy-crypto-noticias",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "candidatos": "node scripts/candidatos.mjs",
+    "registrar": "node scripts/registrar.mjs",
+    "generar": "node scripts/generar-notas.mjs",
+    "generar:prueba": "node scripts/generar-notas.mjs --prueba",
+    "telegram": "node scripts/publicar-telegram.mjs",
+    "telegram:prueba": "node scripts/publicar-telegram.mjs --prueba"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.4.14",
+    "rss-parser": "^3.13.0",
+    "zod": "^4.6.7"
+  }
+}

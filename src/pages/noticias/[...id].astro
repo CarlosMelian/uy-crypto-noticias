@@ -1,0 +1,61 @@
+---
+import { getCollection, render } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import { SITIO, ruta } from "../../config.mjs";
+
+export async function getStaticPaths() {
+  const notas = await getCollection("noticias");
+  return notas.map((nota) => ({ params: { id: nota.id }, props: { nota } }));
+}
+
+const { nota } = Astro.props;
+const { Content } = await render(nota);
+const formato = new Intl.DateTimeFormat("es", {
+  dateStyle: "long",
+  timeStyle: "short",
+  timeZone: "America/Montevideo",
+});
+---
+<Base titulo={nota.data.titulo} descripcion={nota.data.resumen} imagen={nota.data.imagen} tipo="article">
+  <article class="nota">
+    <a class="volver" href={ruta()}>← Todas las noticias</a>
+    <div class="meta">
+      {nota.data.etiquetas.map((e) => <span class="chip">{e}</span>)}
+    </div>
+    <h1>{nota.data.titulo}</h1>
+    <time class="fecha" datetime={nota.data.fecha.toISOString()}>{formato.format(nota.data.fecha)} (UY)</time>
+    <p class="bajada">{nota.data.resumen}</p>
+
+    <div class="cuerpo"><Content /></div>
+
+    <aside class="fuentes">
+      <h2>Fuentes</h2>
+      <ul>
+        {nota.data.fuentes.map((f) => (
+          <li><a href={f.url} target="_blank" rel="noopener">{f.nombre}</a></li>
+        ))}
+      </ul>
+    </aside>
+
+    <aside class="cta">
+      <p><strong>¿Quieres recibir estas noticias apenas salen?</strong></p>
+      <a href={SITIO.telegram} target="_blank" rel="noopener">Únete al canal de Telegram →</a>
+    </aside>
+  </article>
+</Base>
+
+<style>
+  .volver { font-size: 0.875rem; text-decoration: none; }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 20px 0 8px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; }
+  .bajada { font-size: 1.15rem; color: #2b3445; margin: 16px 0 24px; }
+  .cuerpo :global(h2) { font-size: 1.25rem; margin-top: 28px; }
+  .fuentes, .cta {
+    border: 1px solid var(--borde); border-radius: 10px; padding: 16px 20px; margin-top: 32px; background: #fff;
+  }
+  .fuentes h2 { font-size: 1rem; margin: 0 0 8px; }
+  .fuentes ul { margin: 0; padding-left: 20px; }
+  .cta { background: var(--noche); color: var(--papel); border: none; }
+  .cta p { margin: 0 0 6px; }
+  .cta a { color: var(--celeste); font-weight: 600; }
+</style>

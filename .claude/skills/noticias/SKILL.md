@@ -1,0 +1,109 @@
+---
+name: noticias
+description: Rutina de Uy Crypto Noticias. Lee los feeds cripto, elige las noticias que importan en Latinoamérica, redacta las notas para la web, las encola para el canal de Telegram y hace push para que se publiquen. Usar cuando el pedido sea la rutina de noticias, publicar noticias, generar notas, o cuando la dispare una tarea programada.
+---
+
+# Rutina de noticias
+
+Cada corrida publica **hasta 3 notas** (pueden ser menos, o ninguna si no hay nada que valga la pena). El push a `main` dispara GitHub Actions, que publica la web y después manda cada nota al canal de Telegram. No hay que hacer nada más.
+
+Si la corrida la dispara una tarea programada, nadie está mirando: no hagas preguntas, decide con estas reglas y deja todo dicho en el reporte final.
+
+## 1. Preparar
+
+```bash
+git pull --rebase
+npm ci        # solo si falta node_modules
+node scripts/candidatos.mjs 24
+```
+
+El script lista los candidatos nuevos de las últimas 24 h y los guarda en `data/candidatos.json`: cada uno trae `n`, `fuente`, `titulo`, `url`, `fecha` y `texto`. También guarda en `recientes` los títulos de las últimas notas publicadas. Si hay 0 candidatos, salta al paso 5 sin ids.
+
+## 2. Elegir
+
+Lee `data/candidatos.json` y elige hasta 3 noticias, de más a menos importante.
+
+**Priorizar:**
+- regulación, impuestos y adopción en países de Latinoamérica;
+- stablecoins, remesas, pagos y ahorro en dólares;
+- movimientos fuertes de Bitcoin y Ethereum, con un hecho detrás;
+- exchanges y billeteras usados en la región;
+- hackeos, estafas y fallas que afecten a usuarios comunes;
+- decisiones de EE. UU. o de grandes empresas que mueven el mercado (ETFs, SEC, la Fed, Strategy).
+
+**Descartar:**
+- notas promocionales o de patrocinio;
+- análisis técnico diario de una altcoin ("FIL cae 2,41%…");
+- predicciones de precio sin hechos y rumores;
+- todo lo que no sea cripto o finanzas digitales (DiarioBitcoin publica también tecnología general y entretenimiento);
+- temas que ya están en `recientes`, salvo que haya un hecho nuevo importante.
+
+Si varios candidatos cuentan lo mismo, se juntan en **una** nota con todas esas fuentes.
+
+## 3. Leer las fuentes
+
+Las fuentes en inglés (CoinDesk, Decrypt, The Block) suelen traer en el RSS solo una o dos líneas. Si el `texto` de un candidato elegido tiene menos de ~800 caracteres, abre su `url` con WebFetch para leer la nota completa. Si la página no carga, usa solo lo que hay. Si con eso no alcanza para una nota honesta, descarta ese candidato y no inventes.
+
+## 4. Redactar cada nota
+
+Crea `src/content/noticias/AAAA-MM-DD-slug.md`. La fecha es la de hoy en UTC; el slug va en minúsculas, sin tildes, con guiones y con un máximo de 50 caracteres (Windows no admite rutas largas). El frontmatter tiene **un campo por línea con el valor en JSON**, exactamente así:
+
+```markdown
+---
+titulo: "Título propio, claro, sin clickbait (máx. 90 caracteres)"
+resumen: "Bajada de 1 o 2 oraciones."
+fecha: 2026-12-02T15:00:00.000Z
+etiquetas: ["Bitcoin", "Regulación", "Argentina"]
+fuentes: [{"nombre":"CoinDesk","url":"https://..."},{"nombre":"CriptoNoticias","url":"https://..."}]
+telegram: "Texto para el canal: 2 a 4 líneas, 1 o 2 emojis como mucho. Sin link (se agrega solo)."
+---
+
+## Qué pasó
+
+...
+
+## Por qué importa en Latinoamérica
+
+...
+
+## Qué mirar ahora
+
+...
+```
+
+- `fecha`: la hora actual en UTC, en formato ISO.
+- `etiquetas`: de 1 a 4. Si la noticia es de un país, el país va como etiqueta.
+- `fuentes`: el `nombre` tal como figura en el candidato y la `url` exacta del candidato.
+- Cuerpo: de 250 a 450 palabras. La sección *Qué mirar ahora* es opcional. No pongas la lista de fuentes en el cuerpo: la web la agrega sola.
+
+**Reglas de redacción:**
+1. **Español neutro latinoamericano**, con tuteo ("tú", "puedes"), sin voseo ni modismos de un solo país. El público es toda LatAm.
+2. **Solo hechos que estén en las fuentes.** Nada de cifras, fechas, citas o nombres inventados. Si un dato no está, no va.
+3. **No copiar.** Redacta con tus palabras; no traduzcas párrafos literales. Una cita textual solo si está en la fuente, corta y atribuida.
+4. **El valor propio es el ángulo latinoamericano**: qué significa para alguien que ahorra en dólares, cobra remesas, sufre inflación, usa exchanges de la región o sigue la regulación de su país. Presenta ese análisis como análisis ("esto podría…", "para quien…"), nunca como un hecho nuevo.
+5. **Nunca des consejo de inversión** ni digas qué comprar o vender.
+6. Tono claro, directo y sin sensacionalismo. Explica la jerga la primera vez que aparece.
+
+## 5. Registrar, validar y publicar
+
+```bash
+node scripts/registrar.mjs 2026-12-02-slug-uno 2026-12-02-slug-dos   # los ids de las notas escritas (sin .md)
+npm run build                                                        # tiene que terminar sin errores
+git add src/content/noticias data
+git commit -m "Noticias AAAA-MM-DD HH:MM UTC"
+git push
+```
+
+`registrar.mjs` marca como vistos **todos** los candidatos evaluados, así no vuelven a aparecer; encola las notas para Telegram y borra `data/candidatos.json`. Se corre aunque no se haya escrito ninguna nota (sin ids).
+
+Si el build falla, corrige la nota (casi siempre es el frontmatter) y vuelve a correrlo. No hagas push con el build roto.
+
+Si el push falla porque el remoto cambió (la Action commitea `data/pendientes-telegram.json`), corre `git pull --rebase` y vuelve a hacer push.
+
+## 6. Reporte
+
+Termina con 3 a 6 líneas:
+- las notas publicadas (título e id);
+- cuántos candidatos se evaluaron;
+- qué se descartó que estuvo cerca, y por qué;
+- cualquier fuente que dio error en `candidatos.mjs`.
