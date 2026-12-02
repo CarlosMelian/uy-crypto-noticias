@@ -109,6 +109,8 @@ async function main() {
 
   if (!PRUEBA) {
     await fs.writeFile(ARCHIVO_PENDIENTES, JSON.stringify(restantes, null, 2) + "\n", "utf8");
+    // Si algo quedó sin enviar, el job termina en rojo para que se note en GitHub.
+    if (restantes.length > 0) process.exitCode = 1;
   }
 }
 
