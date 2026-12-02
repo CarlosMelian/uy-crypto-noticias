@@ -1,0 +1,7 @@
+---
+import Nota from "../../../components/Nota.astro";
+import { rutasDeNotas } from "../../../notas.mjs";
+
+export const getStaticPaths = () => rutasDeNotas("pt");
+---
+<Nota {...Astro.props} />

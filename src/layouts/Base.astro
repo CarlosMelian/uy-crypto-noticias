@@ -2,21 +2,29 @@
 import "@fontsource-variable/schibsted-grotesk";
 import "@fontsource-variable/literata";
 import { SITIO, ruta } from "../config.mjs";
+import { IDIOMAS, TEXTOS, rutaInicio, rutaRss } from "../i18n.mjs";
 
 interface Props {
+  lang?: "es" | "en" | "pt";
   titulo?: string;
   descripcion?: string;
   imagen?: string;
   tipo?: "website" | "article";
   portada?: boolean; // la portada lleva la cabecera grande
+  // La misma página en cada idioma (para hreflang y el selector). Si falta un idioma, se enlaza su portada.
+  alternativas?: Partial<Record<"es" | "en" | "pt", string>>;
 }
-const { titulo, descripcion = SITIO.descripcion, imagen, tipo = "website", portada = false } = Astro.props;
-const tituloCompleto = titulo ? `${titulo} | ${SITIO.nombre}` : SITIO.nombre;
-const canonica = new URL(Astro.url.pathname, Astro.site).href;
+const { lang = "es", titulo, imagen, tipo = "website", portada = false } = Astro.props;
+const t = TEXTOS[lang];
+const descripcion = Astro.props.descripcion ?? t.descripcion;
+const alternativas = Astro.props.alternativas ?? Object.fromEntries(IDIOMAS.map((l) => [l, rutaInicio(l)]));
+const tituloCompleto = titulo ? `${titulo} | ${t.nombre}` : t.nombre;
+const absoluta = (p) => new URL(p, Astro.site).href;
+const canonica = absoluta(Astro.url.pathname);
 const Marca = portada ? "h1" : "p";
 ---
 <!doctype html>
-<html lang={SITIO.idioma}>
+<html lang={t.html}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -26,30 +34,40 @@ const Marca = portada ? "h1" : "p";
     <meta name="theme-color" content="#F7F9FC" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0C1631" media="(prefers-color-scheme: dark)" />
     <link rel="canonical" href={canonica} />
+    {Object.entries(alternativas).map(([l, url]) => <link rel="alternate" hreflang={TEXTOS[l].html} href={absoluta(url)} />)}
+    {alternativas.es && <link rel="alternate" hreflang="x-default" href={absoluta(alternativas.es)} />}
     <link rel="icon" type="image/svg+xml" href={ruta("favicon.svg")} />
-    <link rel="alternate" type="application/rss+xml" title={SITIO.nombre} href={ruta("rss.xml")} />
+    <link rel="alternate" type="application/rss+xml" title={t.nombre} href={rutaRss(lang)} />
     <link rel="sitemap" href={ruta("sitemap-index.xml")} />
-    <meta property="og:site_name" content={SITIO.nombre} />
+    <meta property="og:site_name" content={t.nombre} />
     <meta property="og:type" content={tipo} />
-    <meta property="og:title" content={titulo ?? SITIO.nombre} />
+    <meta property="og:title" content={titulo ?? t.nombre} />
     <meta property="og:description" content={descripcion} />
     <meta property="og:url" content={canonica} />
-    <meta property="og:locale" content="es_LA" />
+    <meta property="og:locale" content={t.og} />
+    {IDIOMAS.filter((l) => l !== lang && alternativas[l]).map((l) => <meta property="og:locale:alternate" content={TEXTOS[l].og} />)}
     {imagen && <meta property="og:image" content={imagen} />}
     <meta name="twitter:card" content={imagen ? "summary_large_image" : "summary"} />
   </head>
   <body>
-    <a class="saltar" href="#contenido">Ir al contenido</a>
+    <a class="saltar" href="#contenido">{t.saltar}</a>
     <div class="barra" aria-hidden="true"></div>
     <header class:list={["cabecera", { grande: portada }]}>
       <div class="ancho">
-        <Marca class="marca"><a href={ruta()}>Uy Crypto Noticias</a></Marca>
-        {portada && <p class="lema">{SITIO.descripcion}</p>}
-        <nav aria-label="Redes">
-          <a href={SITIO.telegram} target="_blank" rel="noopener">Telegram</a>
-          <a href={SITIO.instagram} target="_blank" rel="noopener">Instagram</a>
-          <a href={ruta("rss.xml")}>RSS</a>
-        </nav>
+        <Marca class="marca"><a href={rutaInicio(lang)}>{t.nombre}</a></Marca>
+        {portada && <p class="lema">{t.descripcion}</p>}
+        <div class="navegacion">
+          <nav aria-label={t.redes}>
+            {lang === "es" && <a href={SITIO.telegram} target="_blank" rel="noopener">Telegram</a>}
+            {lang === "es" && <a href={SITIO.instagram} target="_blank" rel="noopener">Instagram</a>}
+            <a href={rutaRss(lang)}>RSS</a>
+          </nav>
+          <nav class="idiomas" aria-label={t.idiomas}>
+            {IDIOMAS.map((l) => (
+              <a href={alternativas[l] ?? rutaInicio(l)} hreflang={TEXTOS[l].html} lang={TEXTOS[l].html} aria-current={l === lang ? "page" : undefined}>{TEXTOS[l].selector}</a>
+            ))}
+          </nav>
+        </div>
       </div>
     </header>
     <main id="contenido" class="ancho">
@@ -57,19 +75,20 @@ const Marca = portada ? "h1" : "p";
     </main>
     <footer class="pie">
       <div class="ancho">
-        <p>Cada nota cita y enlaza su fuente original. Nada de lo publicado es consejo financiero.</p>
-        <p>© {new Date().getFullYear()} {SITIO.nombre}.</p>
+        <p>{t.pie}</p>
+        <p>© {new Date().getFullYear()} {t.nombre}.</p>
       </div>
     </footer>
     <script is:inline>
-      // Las fechas se generan en UTC; acá se pasan a la hora local de quien lee, esté donde esté.
+      // Las fechas se generan en UTC; acá se pasan a la hora local de quien lee, en el idioma de la página.
       const formatos = {
         hora: { hour: "2-digit", minute: "2-digit", hour12: false },
         "dia-hora": { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", hour12: false },
         completa: { dateStyle: "full", timeStyle: "short" },
       };
+      const idioma = document.documentElement.lang;
       for (const t of document.querySelectorAll("time[data-formato]")) {
-        const texto = new Intl.DateTimeFormat("es", formatos[t.dataset.formato]).format(new Date(t.dateTime));
+        const texto = new Intl.DateTimeFormat(idioma, formatos[t.dataset.formato]).format(new Date(t.dateTime));
         const destino = t.querySelector("[data-texto]") ?? t;
         destino.textContent = texto.charAt(0).toUpperCase() + texto.slice(1);
       }
@@ -135,7 +154,10 @@ const Marca = portada ? "h1" : "p";
     line-height: 1.1;
   }
   .marca a { color: var(--tinta); text-decoration: none; }
+  .navegacion { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 28px; }
   .cabecera nav { display: flex; gap: 20px; font-family: var(--titulares); font-size: 0.95rem; font-weight: 500; }
+  .cabecera .idiomas { gap: 14px; }
+  .cabecera .idiomas a[aria-current] { color: var(--tinta); font-weight: 700; }
   .cabecera nav a { color: var(--piedra); text-decoration: none; }
   .cabecera nav a:hover { color: var(--azul); }
 

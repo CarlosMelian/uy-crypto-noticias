@@ -1,0 +1,153 @@
+---
+import fs from "node:fs";
+import { getCollection } from "astro:content";
+import Base from "../layouts/Base.astro";
+import Aviso from "./Aviso.astro";
+import { ruta } from "../config.mjs";
+import { TEXTOS, rutaNota } from "../i18n.mjs";
+
+// Portada de un idioma: la usan src/pages/index.astro, src/pages/en/index.astro y src/pages/pt/index.astro.
+const { lang = "es" } = Astro.props;
+const t = TEXTOS[lang];
+const notas = (await getCollection(t.coleccion)).sort(
+  (a, b) => b.data.fecha.getTime() - a.data.fecha.getTime(),
+);
+const zona = "UTC"; // el navegador las pasa a la hora local (ver Base.astro)
+const dia = new Intl.DateTimeFormat(t.intl, { weekday: "long", day: "numeric", month: "long", timeZone: zona });
+const hora = new Intl.DateTimeFormat(t.intl, { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: zona });
+const mayuscula = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+
+const [principal, ...resto] = notas;
+
+// Imagen de cada nota en la portada (la genera scripts/imagenes.mjs): la tipográfica del idioma si existe
+// (`<id>-portada-en.png`), si no la compartida (la ilustración, o la tipográfica en español).
+const portada = (nota) => {
+  for (const archivo of [`${nota.id}-portada-${lang}.png`, `${nota.id}-portada.png`]) {
+    if (fs.existsSync(`public/notas/${archivo}`)) return ruta(`notas/${archivo}`);
+  }
+  return null;
+};
+
+// El resto, agrupado por día (UTC, como la fecha del nombre de archivo). La hora solo se muestra cuando cambia de una nota a la siguiente.
+const dias = [];
+for (const nota of resto) {
+  const nombre = mayuscula(dia.format(nota.data.fecha));
+  let grupo = dias.at(-1);
+  if (!grupo || grupo.nombre !== nombre) dias.push((grupo = { nombre, notas: [] }));
+  const h = hora.format(nota.data.fecha);
+  grupo.notas.push({ nota, hora: grupo.notas.at(-1)?.hora === h ? null : h, h });
+}
+---
+<Base portada lang={lang}>
+  {!principal && (
+    <p class="vacio">{t.vacio}</p>
+  )}
+
+  {principal && (
+    <article class="principal">
+      {portada(principal) && (
+        <a class="imagen" href={rutaNota(lang, principal.id)} tabindex="-1" aria-hidden="true">
+          <img src={portada(principal)} width="1200" height="800" alt="" fetchpriority="high" />
+        </a>
+      )}
+      <div class="texto">
+      <p class="datos">
+        {principal.data.etiquetas[0] && <span class="etiqueta">{principal.data.etiquetas[0]}</span>}
+        <time class="fecha" datetime={principal.data.fecha.toISOString()} data-formato="dia-hora">
+          {mayuscula(dia.format(principal.data.fecha))}, {hora.format(principal.data.fecha)} UTC
+        </time>
+      </p>
+      <h2><a href={rutaNota(lang, principal.id)}>{principal.data.titulo}</a></h2>
+      <p class="resumen">{principal.data.resumen}</p>
+      </div>
+    </article>
+  )}
+
+  {dias.map((grupo, i) => (
+    <section class="dia" aria-labelledby={`dia-${i}`}>
+      <h2 class="nombre-dia" id={`dia-${i}`}>{grupo.nombre}</h2>
+      <ol>
+        {grupo.notas.map(({ nota, hora: visible, h }) => (
+          <li class:list={{ tanda: visible }}>
+            <time class="fecha" datetime={nota.data.fecha.toISOString()} data-formato="hora">
+              {visible ? <span data-texto>{visible}</span> : <span class="visualmente-oculto" data-texto>{h}</span>}
+            </time>
+            <article>
+              <h3><a href={rutaNota(lang, nota.id)}>{nota.data.titulo}</a></h3>
+              <p>{nota.data.resumen}</p>
+              {nota.data.etiquetas[0] && <span class="etiqueta">{nota.data.etiquetas[0]}</span>}
+            </article>
+            {portada(nota) && (
+              <a class="imagen" href={rutaNota(lang, nota.id)} tabindex="-1" aria-hidden="true">
+                <img src={portada(nota)} width="1200" height="800" alt="" loading="lazy" />
+              </a>
+            )}
+          </li>
+        ))}
+      </ol>
+    </section>
+  ))}
+
+  <Aviso lang={lang} />
+</Base>
+
+<style>
+  .vacio { font-size: 1.15rem; max-width: 34em; }
+
+  .principal {
+    display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 0 40px; align-items: start;
+    padding-bottom: 40px; border-bottom: 1px solid var(--linea);
+  }
+  .principal .imagen { grid-column: 2; grid-row: 1; }
+  .principal .texto { grid-column: 1; grid-row: 1; }
+  .principal:not(:has(.imagen)) { grid-template-columns: 1fr; }
+  .imagen { display: block; }
+  .imagen img { display: block; width: 100%; height: auto; border-radius: 4px; }
+  .datos { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; margin: 0 0 12px; }
+  .principal h2 {
+    font-size: clamp(2rem, 4.6vw, 3rem);
+    font-weight: 800;
+    line-height: 1.04;
+    letter-spacing: -0.03em;
+    margin: 0 0 18px;
+    max-width: 17em;
+  }
+  .principal h2 a, .dia h3 a { color: var(--tinta); text-decoration: none; }
+  .principal h2 a:hover, .dia h3 a:hover { color: var(--azul); }
+  .principal .resumen { font-size: 1.25rem; line-height: 1.55; margin: 0; max-width: 33em; }
+
+  .dia { margin-top: 40px; }
+  .nombre-dia { font-size: 1.05rem; font-weight: 700; margin: 0 0 4px; color: var(--piedra); }
+  .dia ol { list-style: none; margin: 0; padding: 0; }
+  .dia li {
+    display: grid; grid-template-columns: 4.5rem minmax(0, 1fr) 200px; gap: 0 24px; align-items: start;
+    padding: 20px 0;
+  }
+  .dia li + li { border-top: 1px solid var(--linea); }
+  .dia li + li.tanda { border-top-color: var(--piedra); }
+  .dia li .fecha { padding-top: 0.3em; font-weight: 600; color: var(--tinta); }
+  .dia li .imagen { grid-column: 3; }
+  .dia h3 { font-size: 1.4rem; font-weight: 700; line-height: 1.2; letter-spacing: -0.015em; margin: 0 0 8px; max-width: 30em; }
+  .dia p { margin: 0 0 8px; max-width: 36em; }
+
+  .visualmente-oculto {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+  }
+
+  @media (max-width: 760px) {
+    .principal { grid-template-columns: 1fr; }
+    .principal .imagen { grid-column: 1; grid-row: 1; margin-bottom: 20px; }
+    .principal .texto { grid-row: 2; }
+    .dia li { grid-template-columns: 4.5rem minmax(0, 1fr) 140px; gap: 0 16px; }
+  }
+  @media (max-width: 600px) {
+    .dia li { grid-template-columns: minmax(0, 1fr) 96px; }
+    .dia li .fecha { grid-column: 1 / -1; }
+    .dia li article { grid-column: 1; }
+    .dia li .imagen { grid-column: 2; grid-row: 2; margin-top: 4px; }
+    .dia li:not(.tanda) .fecha { display: none; }
+    .dia li .fecha { padding: 0 0 4px; }
+    .dia h3 { font-size: 1.25rem; }
+    .principal .resumen { font-size: 1.125rem; }
+  }
+</style>

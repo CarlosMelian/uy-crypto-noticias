@@ -1,0 +1,14 @@
+---
+// Aviso al pie de la portada y de cada nota: en español, el canal de Telegram; en inglés y portugués, el RSS.
+import { SITIO } from "../config.mjs";
+import { TEXTOS, rutaRss } from "../i18n.mjs";
+
+const { lang = "es" } = Astro.props;
+const { aviso } = TEXTOS[lang];
+const destino = aviso.enlace === "telegram" ? SITIO.telegram : rutaRss(lang);
+const externo = aviso.enlace === "telegram";
+---
+<aside class="canal">
+  <p>{aviso.texto}</p>
+  <a href={destino} target={externo ? "_blank" : undefined} rel={externo ? "noopener" : undefined}>{aviso.boton}</a>
+</aside>

@@ -1,4 +1,6 @@
-// Genera las imágenes propias de cada nota (nunca se usan fotos de las fuentes):
+// Genera las imágenes propias de cada nota (nunca se usan fotos de las fuentes), en cada idioma en que exista la nota.
+// Los nombres de abajo son los de la versión en español; las de inglés y portugués llevan -en / -pt al final
+// (<id>-en.png, <id>-grafico-pt.png…). La portada con ilustración es una sola para los tres idiomas.
 //   public/notas/<id>.png          tarjeta de marca, para la web y la vista previa de los links
 //   public/notas/<id>-grafico.png  gráfico de precio de 30 días, solo si la nota tiene `grafico: "<moneda>"`
 //   public/notas/<id>-portada.png  imagen de la nota en la portada de la web: la ilustración de ilustraciones/<id>.svg
@@ -16,6 +18,25 @@ import { DIR_NOTAS, RAIZ, leerFrontmatter } from "./lib.mjs";
 import { leerIlustracion } from "./ilustraciones.mjs";
 
 const DIR_IMG = path.join(RAIZ, "public", "notas");
+
+// Textos de las imágenes en cada idioma. `dir` es la carpeta de las notas; `sufijo`, el final del nombre del archivo.
+const IDIOMAS = {
+  es: {
+    dir: DIR_NOTAS, sufijo: "", intl: "es", dolar: "USD ", nombre: "Uy Crypto Noticias",
+    lema: "Noticias cripto explicadas para Latinoamérica", periodo: "últimos 30 días",
+    maximo: "máx.", minimo: "mín.", datos: (f) => `Datos de CoinGecko al ${f}`,
+  },
+  en: {
+    dir: path.join(RAIZ, "src", "content", "en"), sufijo: "-en", intl: "en-US", dolar: "$", nombre: "Uy Crypto News",
+    lema: "Latin American crypto news, explained", periodo: "last 30 days",
+    maximo: "high", minimo: "low", datos: (f) => `Data: CoinGecko, as of ${f}`,
+  },
+  pt: {
+    dir: path.join(RAIZ, "src", "content", "pt"), sufijo: "-pt", intl: "pt-BR", dolar: "US$ ", nombre: "Uy Crypto Notícias",
+    lema: "Notícias cripto explicadas para a América Latina", periodo: "últimos 30 dias",
+    maximo: "máx.", minimo: "mín.", datos: (f) => `Dados da CoinGecko em ${f}`,
+  },
+};
 const W = 1200;
 const H = 630;
 // Los mismos colores que la web (src/layouts/Base.astro).
@@ -99,14 +120,14 @@ const MONEDAS = {
 };
 
 /** Fondo, barra celeste y nombre del medio, como la cabecera de la web. */
-function cabecera() {
+function cabecera(nombre) {
   return `
     <rect width="${W}" height="${H}" fill="${C.papel}"/>
     <rect x="0" y="0" width="${W}" height="8" fill="${C.celeste}"/>
-    ${texto("Uy Crypto Noticias", { x: 64, y: 82, tam: 34, peso: 800, tracking: -20 })}`;
+    ${texto(nombre, { x: 64, y: 82, tam: 34, peso: 800, tracking: -20 })}`;
 }
 
-function svgTarjeta(nota) {
+function svgTarjeta(nota, idioma) {
   const etiqueta = nota.etiquetas?.[0] || "Cripto";
   const max = W - 128;
   // Titular grande en hasta 3 líneas; si no entra, más chico en hasta 4 (y si tampoco, termina en "…").
@@ -122,11 +143,11 @@ function svgTarjeta(nota) {
   const y0 = 130 + Math.round((410 - alto) / 2) + 28;
   const titular = lineas.map((l, i) => texto(l, { x: 64, y: y0 + 44 + estilo.tam * 0.8 + i * paso, ...estilo })).join("");
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}">
-    ${cabecera()}
+    ${cabecera(idioma.nombre)}
     ${texto(etiqueta, { x: 64, y: y0, tam: 28, peso: 600, color: C.azul })}
     ${titular}
     <rect x="64" y="${H - 96}" width="${W - 128}" height="1" fill="${C.linea}"/>
-    ${texto("Noticias cripto explicadas para Latinoamérica", { x: 64, y: H - 50, tam: 24, color: C.piedra })}
+    ${texto(idioma.lema, { x: 64, y: H - 50, tam: 24, color: C.piedra })}
   </svg>`;
 }
 
@@ -165,7 +186,7 @@ function fondoDe(tema) {
 
 /** Palabra de la portada: la moneda si la nota tiene gráfico; si no, la primera etiqueta que no sea
  *  genérica (así no salen varias portadas iguales que dicen "Bitcoin"). */
-const GENERICAS = new Set(["bitcoin", "ethereum", "cripto", "criptomonedas", "mercado"]);
+const GENERICAS = new Set(["bitcoin", "ethereum", "cripto", "criptomonedas", "criptomoedas", "crypto", "mercado", "market", "markets"]);
 function temaDe(nota) {
   const etiquetas = nota.etiquetas ?? [];
   if (nota.grafico) return MONEDAS[String(nota.grafico).toLowerCase()]?.nombre ?? etiquetas[0] ?? "Cripto";
@@ -196,7 +217,7 @@ function svgPortada(nota, precios) {
   </svg>`;
 }
 
-async function svgGrafico(nota, moneda) {
+async function svgGrafico(nota, moneda, idioma) {
   const precios = await preciosDe(moneda);
 
   const min = Math.min(...precios.map((d) => d.p));
@@ -212,25 +233,27 @@ async function svgGrafico(nota, moneda) {
   const linea = precios.map((d, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(d.p).toFixed(1)}`).join(" ");
   const area = `${linea} L${x(precios.length - 1)},${gy + gh} L${gx},${gy + gh} Z`;
 
-  const usd = (n) => "USD " + Math.round(n).toLocaleString("es", { useGrouping: "always" });
-  const pct = `${variacion >= 0 ? "+" : "−"}${Math.abs(variacion).toFixed(1).replace(".", ",")} %`;
-  const fecha = new Date(precios.at(-1).t).toLocaleDateString("es", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  const usd = (n) => idioma.dolar + Math.round(n).toLocaleString(idioma.intl, { useGrouping: "always" });
+  // Mismo formato que antes en español ("−22,2 %"); en inglés, "−22.2%".
+  const cifra = Math.abs(variacion).toLocaleString(idioma.intl, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const pct = `${variacion >= 0 ? "+" : "−"}${cifra}${idioma.intl.startsWith("en") ? "" : " "}%`;
+  const fecha = new Date(precios.at(-1).t).toLocaleDateString(idioma.intl, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
   const precio = { tam: 60, peso: 800, tracking: -30 };
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}">
     <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="${color}" stop-opacity="0.18"/><stop offset="1" stop-color="${color}" stop-opacity="0"/>
     </linearGradient></defs>
-    ${cabecera()}
-    ${texto(`${moneda.nombre} (${moneda.simbolo}), últimos 30 días`, { x: 64, y: 170, tam: 28, peso: 600, color: C.azul })}
+    ${cabecera(idioma.nombre)}
+    ${texto(`${moneda.nombre} (${moneda.simbolo}), ${idioma.periodo}`, { x: 64, y: 170, tam: 28, peso: 600, color: C.azul })}
     ${texto(usd(ultimo), { x: 64, y: 236, ...precio })}
     ${texto(pct, { x: 64 + ancho(usd(ultimo), precio) + 20, y: 236, tam: 40, peso: 800, color })}
-    ${texto(`máx. ${usd(max)}`, { x: W - 64, y: 200, tam: 24, color: C.piedra, alinear: "fin" })}
-    ${texto(`mín. ${usd(min)}`, { x: W - 64, y: 234, tam: 24, color: C.piedra, alinear: "fin" })}
+    ${texto(`${idioma.maximo} ${usd(max)}`, { x: W - 64, y: 200, tam: 24, color: C.piedra, alinear: "fin" })}
+    ${texto(`${idioma.minimo} ${usd(min)}`, { x: W - 64, y: 234, tam: 24, color: C.piedra, alinear: "fin" })}
     <rect x="${gx}" y="${gy + gh}" width="${gw}" height="1" fill="${C.linea}"/>
     <path d="${area}" fill="url(#g)"/>
     <path d="${linea}" fill="none" stroke="${color}" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
-    ${texto(`Datos de CoinGecko al ${fecha}`, { x: 64, y: H - 44, tam: 22, color: C.piedra })}
+    ${texto(idioma.datos(fecha), { x: 64, y: H - 44, tam: 22, color: C.piedra })}
   </svg>`;
 }
 
@@ -246,33 +269,15 @@ const rehacer = process.argv.includes("--rehacer");
 
 for (const archivo of notas) {
   const id = archivo.replace(/.md$/, "");
-  const nota = await leerFrontmatter(path.join(DIR_NOTAS, archivo));
-  const moneda = nota.grafico ? MONEDAS[String(nota.grafico).toLowerCase()] : null;
-  if (nota.grafico && !moneda) console.warn(`✗ ${id}: grafico "${nota.grafico}" no soportado (opciones: ${Object.keys(MONEDAS).join(", ")})`);
-
-  const tarjeta = path.join(DIR_IMG, `${id}.png`);
-  if (rehacer || !(await existe(tarjeta))) {
-    await sharp(Buffer.from(svgTarjeta(nota))).png().toFile(tarjeta);
-    console.log(`✓ tarjeta ${id}.png`);
-    creadas++;
-  }
-
-  const grafico = path.join(DIR_IMG, `${id}-grafico.png`);
-  if (moneda && !(await existe(grafico))) {
-    try {
-      await sharp(Buffer.from(await svgGrafico(nota, moneda))).png().toFile(grafico);
-      console.log(`✓ gráfico ${id}-grafico.png`);
-      creadas++;
-    } catch (e) {
-      console.warn(`✗ ${id}: no se pudo generar el gráfico (${e.message}); la nota sale sin gráfico`);
-    }
-  }
-
-  const portada = path.join(DIR_IMG, `${id}-portada.png`);
+  const original = await leerFrontmatter(path.join(DIR_NOTAS, archivo));
+  const moneda = original.grafico ? MONEDAS[String(original.grafico).toLowerCase()] : null;
+  if (original.grafico && !moneda) console.warn(`✗ ${id}: grafico "${original.grafico}" no soportado (opciones: ${Object.keys(MONEDAS).join(", ")})`);
   const ilustracion = await leerIlustracion(id);
+
+  // La portada con ilustración es la misma para los tres idiomas. Se dibuja siempre y se guarda solo si cambió,
+  // así una ilustración corregida reemplaza a la anterior.
   if (ilustracion) {
-    // Con ilustración, la portada sale de ella. Se dibuja siempre y se guarda solo si cambió,
-    // así una ilustración corregida reemplaza a la anterior.
+    const portada = path.join(DIR_IMG, `${id}-portada.png`);
     const png = await sharp(Buffer.from(ilustracion)).png().toBuffer();
     const anterior = await fs.readFile(portada).catch(() => null);
     if (!anterior || !anterior.equals(png)) {
@@ -280,13 +285,42 @@ for (const archivo of notas) {
       console.log(`✓ portada ${id}-portada.png (ilustración)`);
       creadas++;
     }
-  } else if (!(await existe(portada)) || (rehacer && !moneda)) {
-    // Sin ilustración, la portada tipográfica. La que lleva línea de precio queda congelada como el gráfico.
-    let precios = null;
-    if (moneda) precios = await preciosDe(moneda).catch((e) => (console.warn(`✗ ${id}: portada sin línea de precio (${e.message})`), null));
-    await sharp(Buffer.from(svgPortada(nota, precios))).png().toFile(portada);
-    console.log(`✓ portada ${id}-portada.png`);
-    creadas++;
+  }
+
+  for (const [lang, idioma] of Object.entries(IDIOMAS)) {
+    const md = path.join(idioma.dir, archivo);
+    if (!(await existe(md))) continue; // la nota todavía no está en este idioma
+    const nota = lang === "es" ? original : await leerFrontmatter(md);
+    const nombre = (base) => `${base}${idioma.sufijo}.png`;
+
+    const tarjeta = path.join(DIR_IMG, nombre(id));
+    if (rehacer || !(await existe(tarjeta))) {
+      await sharp(Buffer.from(svgTarjeta(nota, idioma))).png().toFile(tarjeta);
+      console.log(`✓ tarjeta ${nombre(id)}`);
+      creadas++;
+    }
+
+    const grafico = path.join(DIR_IMG, nombre(`${id}-grafico`));
+    if (moneda && !(await existe(grafico))) {
+      try {
+        await sharp(Buffer.from(await svgGrafico(nota, moneda, idioma))).png().toFile(grafico);
+        console.log(`✓ gráfico ${nombre(`${id}-grafico`)}`);
+        creadas++;
+      } catch (e) {
+        console.warn(`✗ ${id} (${lang}): no se pudo generar el gráfico (${e.message}); la nota sale sin gráfico`);
+      }
+    }
+
+    // Sin ilustración, la portada tipográfica, con las etiquetas de cada idioma.
+    // La que lleva línea de precio queda congelada como el gráfico.
+    const portada = path.join(DIR_IMG, nombre(`${id}-portada`));
+    if (!ilustracion && (!(await existe(portada)) || (rehacer && !moneda))) {
+      let precios = null;
+      if (moneda) precios = await preciosDe(moneda).catch((e) => (console.warn(`✗ ${id}: portada sin línea de precio (${e.message})`), null));
+      await sharp(Buffer.from(svgPortada(nota, precios))).png().toFile(portada);
+      console.log(`✓ portada ${nombre(`${id}-portada`)}`);
+      creadas++;
+    }
   }
 }
 console.log(`${creadas} imagen(es) nueva(s).`);

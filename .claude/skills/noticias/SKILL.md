@@ -5,6 +5,8 @@ description: Rutina de Uy Crypto Noticias. Lee los feeds cripto, elige las notic
 
 # Rutina de noticias
 
+La web sale en tres idiomas: español (la original, en la raíz), inglés (`/en/`, "Uy Crypto News") y portugués de Brasil (`/pt/`, "Uy Crypto Notícias"). Cada nota se escribe en español y después se adapta a los otros dos (paso 4c). Telegram es solo en español.
+
 Cada corrida publica **hasta 3 notas** (pueden ser menos, o ninguna si no hay nada que valga la pena). El push a `main` dispara GitHub Actions, que publica la web y después manda cada nota al canal de Telegram. No hay que hacer nada más.
 
 Si la corrida la dispara una tarea programada, nadie está mirando: no hagas preguntas, decide con estas reglas y deja todo dicho en el reporte final.
@@ -111,19 +113,42 @@ node scripts/ilustraciones.mjs 2026-12-02-slug-uno 2026-12-02-slug-dos
 
 El script valida las reglas y genera una vista previa en PNG; abre esa imagen y mírala. Si no se entiende la idea, si algo queda cortado o si se parece demasiado a otra de la misma corrida, corrígela. Si después de dos intentos no sale una ilustración clara, borra el archivo: la nota sale con la imagen tipográfica, que es mejor que un dibujo confuso.
 
+## 4c. Versiones en inglés y portugués
+
+Por cada nota en español, escribe las otras dos con **el mismo nombre de archivo**:
+- `src/content/en/<id>.md`: inglés, para lectores de afuera que siguen Latinoamérica (inversores, periodistas, gente de la industria).
+- `src/content/pt/<id>.md`: portugués de Brasil, para lectores brasileños.
+
+**Frontmatter:** el mismo que en español, con `titulo`, `resumen` y `etiquetas` traducidos; `fecha`, `fuentes` y `grafico` (si lo hay) idénticos. **Sin** el campo `telegram`. Para la etiqueta que sale en la imagen, la misma regla de orden del paso 4 (en inglés las genéricas son Bitcoin, Ethereum, Crypto, Markets).
+
+**Secciones**, en este orden:
+- inglés: `## What happened`, `## Why it matters for Latin America`, `## What to watch`;
+- portugués: `## O que aconteceu`, `## Por que importa para a América Latina`, `## O que observar`.
+
+Respeta esos títulos tal cual: la web resalta en dorado la segunda sección por su título.
+
+**Cómo adaptar:**
+1. Los mismos hechos, cifras, citas y fuentes que la versión en español. No agregues ningún dato que no esté en ella, aunque lo sepas: si hace falta contexto, que sea explicación, no información nueva.
+2. Adapta, no traduzcas palabra por palabra. Que se lea como escrito en ese idioma.
+3. **Inglés:** quien lee no vive en la región, así que en *Why it matters for Latin America* explica el contexto que un latinoamericano da por sabido (por qué la gente ahorra en stablecoins, qué es un control de cambios) y nombra los países. Cifras en formato inglés: "$6.2 billion", "22%", "$60,000". Ortografía estadounidense.
+4. **Portugués:** "US$ 6,2 bilhões", "corretora" por exchange, "carteira" por billetera; si encaja con la nota, menciona Brasil en el ángulo, pero sin inventar datos sobre Brasil.
+5. Las mismas reglas de siempre: condicional en el ángulo, nada de consejo de inversión, jerga explicada la primera vez.
+
+La ilustración del paso 4b es una sola para los tres idiomas. Las tarjetas y gráficos de cada idioma los genera GitHub Actions.
+
 ## 5. Registrar, validar y publicar
 
 ```bash
 node scripts/registrar.mjs 2026-12-02-slug-uno 2026-12-02-slug-dos   # los ids de las notas escritas (sin .md)
 npm run build                                                        # tiene que terminar sin errores
-git add src/content/noticias ilustraciones data
+git add src/content/noticias src/content/en src/content/pt ilustraciones data
 git commit -m "Noticias AAAA-MM-DD HH:MM UTC"
 git push
 ```
 
 `registrar.mjs` marca como vistos **todos** los candidatos evaluados, así no vuelven a aparecer; encola las notas para Telegram y borra `data/candidatos.json`. Se corre aunque no se haya escrito ninguna nota (sin ids).
 
-Si el build falla, corrige la nota (casi siempre es el frontmatter) y vuelve a correrlo. No hagas push con el build roto.
+Antes del commit, comprueba que cada id escrito existe en las tres carpetas (`src/content/noticias`, `src/content/en`, `src/content/pt`). Si el build falla, corrige la nota (casi siempre es el frontmatter) y vuelve a correrlo. No hagas push con el build roto.
 
 Si el push falla porque el remoto cambió (la Action commitea `data/pendientes-telegram.json`), corre `git pull --rebase` y vuelve a hacer push.
 
