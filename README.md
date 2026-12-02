@@ -11,6 +11,8 @@ Las notas las escribe **Claude Code con tu plan** (sin API paga), siguiendo la s
 3. **Registro** (`scripts/registrar.mjs`): marca los candidatos como vistos (`data/vistas.json`, 14 días) y encola las notas en `data/pendientes-telegram.json`.
 4. **Push a `main`**. GitHub Actions publica la web en GitHub Pages y después `scripts/publicar-telegram.mjs` manda cada nota al canal, con link a **nuestra** web y la fuente citada.
 
+**Imágenes:** antes de armar la web, `scripts/imagenes.mjs` crea una tarjeta con la marca para cada nota (la vista previa de los links). Para las notas de precio, las que llevan `grafico: "bitcoin"` en el frontmatter, crea además un gráfico de 30 días con datos de CoinGecko, que se manda como foto a Telegram. Las imágenes se guardan en `public/notas/`. Nunca se usan fotos de las fuentes.
+
 Las reglas editoriales (qué elegir, cómo escribir, el formato de la nota) están en [.claude/skills/noticias/SKILL.md](.claude/skills/noticias/SKILL.md).
 
 ## Puesta en marcha

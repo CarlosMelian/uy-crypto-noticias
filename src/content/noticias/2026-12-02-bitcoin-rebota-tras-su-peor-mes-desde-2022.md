@@ -5,6 +5,7 @@ fecha: 2026-12-02T06:45:00.000Z
 etiquetas: ["Bitcoin", "Mercado", "Fed"]
 fuentes: [{"nombre":"Bitcoin Magazine","url":"https://bitcoinmagazine.com/markets/bitcoin-price-60500-treasury-yields"},{"nombre":"The Block","url":"https://www.theblock.co/news/markets/2026-12-01-bitcoin-flirts-with-60000-after-worst-month-since-june-2022-448213"},{"nombre":"CoinDesk","url":"https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day"}]
 telegram: "📉➡️📈 Bitcoin vuelve a la zona de USD 60.000 después de su peor mes desde junio de 2022. Los ETF acumulan nueve días seguidos de salidas, y el mercado ya mira la reunión de la Fed del 9 de diciembre."
+grafico: "bitcoin"
 ---
 
 ## Qué pasó

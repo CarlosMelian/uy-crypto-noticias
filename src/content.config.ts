@@ -9,7 +9,8 @@ const noticias = defineCollection({
     resumen: z.string(),
     fecha: z.coerce.date(),
     etiquetas: z.array(z.string()).default([]),
-    imagen: z.string().optional(),
+    // moneda para el gráfico de precio (bitcoin, ethereum, solana, xrp); ver scripts/imagenes.mjs
+    grafico: z.enum(["bitcoin", "ethereum", "solana", "xrp"]).optional(),
     fuentes: z.array(z.object({ nombre: z.string(), url: z.string() })).min(1),
     telegram: z.string().optional(), // texto del aviso en el canal
 

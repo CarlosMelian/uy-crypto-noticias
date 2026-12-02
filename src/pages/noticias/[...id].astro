@@ -1,4 +1,5 @@
 ---
+import fs from "node:fs";
 import { getCollection, render } from "astro:content";
 import Base from "../../layouts/Base.astro";
 import { SITIO, ruta } from "../../config.mjs";
@@ -10,13 +11,17 @@ export async function getStaticPaths() {
 
 const { nota } = Astro.props;
 const { Content } = await render(nota);
+// Imágenes propias generadas por scripts/imagenes.mjs
+const hay = (archivo) => fs.existsSync(`public/notas/${archivo}`);
+const tarjeta = hay(`${nota.id}.png`) ? new URL(ruta(`notas/${nota.id}.png`), Astro.site).href : undefined;
+const grafico = hay(`${nota.id}-grafico.png`) ? ruta(`notas/${nota.id}-grafico.png`) : undefined;
 const formato = new Intl.DateTimeFormat("es", {
   dateStyle: "long",
   timeStyle: "short",
   timeZone: "America/Montevideo",
 });
 ---
-<Base titulo={nota.data.titulo} descripcion={nota.data.resumen} imagen={nota.data.imagen} tipo="article">
+<Base titulo={nota.data.titulo} descripcion={nota.data.resumen} imagen={tarjeta} tipo="article">
   <article class="nota">
     <a class="volver" href={ruta()}>← Todas las noticias</a>
     <div class="meta">
@@ -25,6 +30,12 @@ const formato = new Intl.DateTimeFormat("es", {
     <h1>{nota.data.titulo}</h1>
     <time class="fecha" datetime={nota.data.fecha.toISOString()}>{formato.format(nota.data.fecha)} (UY)</time>
     <p class="bajada">{nota.data.resumen}</p>
+
+    {grafico && (
+      <figure class="grafico">
+        <img src={grafico} width="1200" height="630" alt={`Gráfico de precio de ${nota.data.grafico} en los últimos 30 días`} />
+      </figure>
+    )}
 
     <div class="cuerpo"><Content /></div>
 
@@ -50,6 +61,8 @@ const formato = new Intl.DateTimeFormat("es", {
   h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; }
   .bajada { font-size: 1.15rem; color: #2b3445; margin: 16px 0 24px; }
   .cuerpo :global(h2) { font-size: 1.25rem; margin-top: 28px; }
+  .grafico { margin: 0 0 24px; }
+  .grafico img { width: 100%; height: auto; border-radius: 10px; display: block; }
   .fuentes, .cta {
     border: 1px solid var(--borde); border-radius: 10px; padding: 16px 20px; margin-top: 32px; background: #fff;
   }

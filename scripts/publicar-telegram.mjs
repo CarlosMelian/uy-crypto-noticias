@@ -47,17 +47,35 @@ async function esperarPagina(url, intentos = 12) {
   return false;
 }
 
-async function enviar(texto, url) {
-  const r = await fetch(`https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      chat_id: TELEGRAM_CHANNEL_ID,
-      text: texto,
-      parse_mode: "HTML",
-      link_preview_options: { url, prefer_large_media: true },
-    }),
-  });
+/** Ruta del gráfico de la nota si existe (lo genera scripts/imagenes.mjs). */
+async function graficoDe(id) {
+  const f = path.join(RAIZ, "public", "notas", `${id}-grafico.png`);
+  return fs.access(f).then(() => f, () => null);
+}
+
+async function enviar(texto, url, grafico) {
+  let r;
+  if (grafico) {
+    // Nota con gráfico: va como foto, con el texto como epígrafe (máx. 1024 caracteres)
+    const form = new FormData();
+    form.append("chat_id", TELEGRAM_CHANNEL_ID);
+    form.append("caption", texto);
+    form.append("parse_mode", "HTML");
+    form.append("photo", new Blob([await fs.readFile(grafico)], { type: "image/png" }), "grafico.png");
+    r = await fetch(`https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendPhoto`, { method: "POST", body: form });
+  } else {
+    // Sin gráfico: mensaje de texto; la vista previa del link muestra la tarjeta de la nota
+    r = await fetch(`https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        chat_id: TELEGRAM_CHANNEL_ID,
+        text: texto,
+        parse_mode: "HTML",
+        link_preview_options: { url, prefer_large_media: true },
+      }),
+    });
+  }
   const datos = await r.json();
   if (!datos.ok) {
     const err = new Error(`Telegram respondió ${datos.error_code}: ${datos.description}`);
@@ -86,8 +104,9 @@ async function main() {
   for (const nota of pendientes) {
     const url = `${SITE_URL}${BASE_PATH}noticias/${nota.id}/`;
     const mensaje = armarMensaje(nota, url);
+    const grafico = await graficoDe(nota.id);
     if (PRUEBA) {
-      console.log(`--- ${url}\n${mensaje}\n`);
+      console.log(`--- ${url}${grafico ? "  [con gráfico]" : ""}\n${mensaje}\n`);
       restantes.push(nota);
       continue;
     }
@@ -97,7 +116,7 @@ async function main() {
       continue;
     }
     try {
-      await enviar(mensaje, url);
+      await enviar(mensaje, url, grafico);
       console.log(`✓ Publicada en Telegram: ${nota.titulo}`);
       await esperar(3000); // no saturar el canal
     } catch (e) {
