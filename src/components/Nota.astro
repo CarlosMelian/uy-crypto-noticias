@@ -4,7 +4,7 @@ import { render } from "astro:content";
 import Base from "../layouts/Base.astro";
 import Aviso from "./Aviso.astro";
 import { ruta } from "../config.mjs";
-import { TEXTOS, rutaNota, sufijo } from "../i18n.mjs";
+import { TEXTOS, rutaInicio, rutaNota, sufijo } from "../i18n.mjs";
 
 // Página de una nota en un idioma: la usan las páginas [...id].astro de cada idioma (ver src/notas.mjs).
 const { lang = "es", nota, relacionadas, alternativas } = Astro.props;
@@ -16,13 +16,52 @@ const archivoTarjeta = imagenDe(nota.id);
 const archivoGrafico = imagenDe(`${nota.id}-grafico`);
 const tarjeta = archivoTarjeta ? new URL(ruta(`notas/${archivoTarjeta}`), Astro.site).href : undefined;
 const grafico = archivoGrafico ? ruta(`notas/${archivoGrafico}`) : undefined;
+const absoluta = (p) => new URL(p, Astro.site).href;
+const url = absoluta(rutaNota(lang, nota.id));
+const portadaNota = [`${nota.id}-portada-${lang}.png`, `${nota.id}-portada.png`].find((a) => fs.existsSync(`public/notas/${a}`));
+const fecha = nota.data.fecha.toISOString();
+
+// Datos estructurados de la nota, para que Google la trate como noticia (Top stories, Discover, Google News).
+const articulo = {
+  "@type": "NewsArticle",
+  "@id": url + "#nota",
+  mainEntityOfPage: url,
+  url,
+  headline: nota.data.titulo.length > 110 ? nota.data.titulo.slice(0, 109) + "…" : nota.data.titulo,
+  description: nota.data.resumen,
+  inLanguage: t.html,
+  datePublished: fecha,
+  dateModified: fecha,
+  image: [tarjeta, portadaNota && absoluta(ruta(`notas/${portadaNota}`)), grafico && absoluta(grafico)].filter(Boolean),
+  author: { "@id": absoluta(ruta("#organizacion")) },
+  publisher: { "@id": absoluta(ruta("#organizacion")) },
+  isPartOf: { "@id": absoluta(rutaInicio(lang) + "#sitio") },
+  articleSection: nota.data.etiquetas[0],
+  keywords: nota.data.etiquetas,
+  citation: nota.data.fuentes.map((f) => ({ "@type": "CreativeWork", name: f.nombre, url: f.url })),
+  isAccessibleForFree: true,
+  ...(lang !== "es" && alternativas?.es ? { translationOfWork: { "@id": absoluta(alternativas.es) + "#nota" } } : {}),
+};
+const migas = {
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: t.nombre, item: absoluta(rutaInicio(lang)) },
+    { "@type": "ListItem", position: 2, name: nota.data.titulo, item: url },
+  ],
+};
 const formato = new Intl.DateTimeFormat(t.intl, {
   dateStyle: "full",
   timeStyle: "short",
   timeZone: "UTC", // el navegador la pasa a la hora local (ver Base.astro)
 });
 ---
-<Base lang={lang} titulo={nota.data.titulo} descripcion={nota.data.resumen} imagen={tarjeta} tipo="article" alternativas={alternativas}>
+<Base lang={lang} titulo={nota.data.titulo} descripcion={nota.data.resumen} imagen={tarjeta} imagenAlt={nota.data.titulo} tipo="article" alternativas={alternativas} datos={[articulo, migas]}>
+  <Fragment slot="head">
+    <meta property="article:published_time" content={fecha} />
+    <meta property="article:modified_time" content={fecha} />
+    {nota.data.etiquetas[0] && <meta property="article:section" content={nota.data.etiquetas[0]} />}
+    {nota.data.etiquetas.map((e) => <meta property="article:tag" content={e} />)}
+  </Fragment>
   <article class="nota">
     <header class="encabezado">
       <p class="datos">

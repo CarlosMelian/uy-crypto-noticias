@@ -52,6 +52,9 @@ jobs:
           path: dist
       - id: deploy
         uses: actions/deploy-pages@v4
+      - name: Avisar a los buscadores (IndexNow)
+        continue-on-error: true
+        run: node scripts/indexnow.mjs "${{ steps.pages.outputs.origin }}${{ steps.pages.outputs.base_path }}"
 
   telegram:
     needs: web

@@ -9,12 +9,16 @@ interface Props {
   titulo?: string;
   descripcion?: string;
   imagen?: string;
+  imagenAlt?: string;
+  noindex?: boolean; // la página 404
+  // Datos estructurados (schema.org) propios de la página; se suman a los del sitio.
+  datos?: object[];
   tipo?: "website" | "article";
   portada?: boolean; // la portada lleva la cabecera grande
   // La misma página en cada idioma (para hreflang y el selector). Si falta un idioma, se enlaza su portada.
   alternativas?: Partial<Record<"es" | "en" | "pt", string>>;
 }
-const { lang = "es", titulo, imagen, tipo = "website", portada = false } = Astro.props;
+const { lang = "es", titulo, imagen, imagenAlt, tipo = "website", portada = false, noindex = false, datos = [] } = Astro.props;
 const t = TEXTOS[lang];
 const descripcion = Astro.props.descripcion ?? t.descripcion;
 const alternativas = Astro.props.alternativas ?? Object.fromEntries(IDIOMAS.map((l) => [l, rutaInicio(l)]));
@@ -22,6 +26,27 @@ const tituloCompleto = titulo ? `${titulo} | ${t.nombre}` : t.nombre;
 const absoluta = (p) => new URL(p, Astro.site).href;
 const canonica = absoluta(Astro.url.pathname);
 const Marca = portada ? "h1" : "p";
+
+// El medio, para Google (logo del editor, redes). Las notas lo citan como publisher por su @id.
+const organizacion = {
+  "@type": "NewsMediaOrganization",
+  "@id": absoluta(ruta("#organizacion")),
+  name: TEXTOS.es.nombre,
+  alternateName: [TEXTOS.en.nombre, TEXTOS.pt.nombre],
+  url: absoluta(ruta()),
+  logo: { "@type": "ImageObject", url: absoluta(ruta("logo.png")), width: 512, height: 512 },
+  sameAs: [SITIO.telegram, SITIO.instagram],
+};
+const sitioWeb = {
+  "@type": "WebSite",
+  "@id": absoluta(rutaInicio(lang) + "#sitio"),
+  name: t.nombre,
+  description: t.descripcion,
+  url: absoluta(rutaInicio(lang)),
+  inLanguage: t.html,
+  publisher: { "@id": organizacion["@id"] },
+};
+const grafo = JSON.stringify({ "@context": "https://schema.org", "@graph": [organizacion, sitioWeb, ...datos] }).replace(/</g, () => String.fromCharCode(92) + "u003c");
 ---
 <!doctype html>
 <html lang={t.html}>
@@ -30,13 +55,16 @@ const Marca = portada ? "h1" : "p";
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{tituloCompleto}</title>
     <meta name="description" content={descripcion} />
+    <meta name="robots" content={noindex ? "noindex, follow" : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"} />
     <meta name="google-site-verification" content="tzceLJQPbeVpI5UaAr9GsoVPl5XVXRaK1LG4po7-miY" />
     <meta name="theme-color" content="#F7F9FC" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0C1631" media="(prefers-color-scheme: dark)" />
-    <link rel="canonical" href={canonica} />
-    {Object.entries(alternativas).map(([l, url]) => <link rel="alternate" hreflang={TEXTOS[l].html} href={absoluta(url)} />)}
-    {alternativas.es && <link rel="alternate" hreflang="x-default" href={absoluta(alternativas.es)} />}
+    {!noindex && <link rel="canonical" href={canonica} />}
+    {!noindex && Object.entries(alternativas).map(([l, url]) => <link rel="alternate" hreflang={TEXTOS[l].html} href={absoluta(url)} />)}
+    {!noindex && alternativas.es && <link rel="alternate" hreflang="x-default" href={absoluta(alternativas.es)} />}
     <link rel="icon" type="image/svg+xml" href={ruta("favicon.svg")} />
+    <link rel="icon" type="image/png" sizes="48x48" href={ruta("favicon-48.png")} />
+    <link rel="apple-touch-icon" href={ruta("apple-touch-icon.png")} />
     <link rel="alternate" type="application/rss+xml" title={t.nombre} href={rutaRss(lang)} />
     <link rel="sitemap" href={ruta("sitemap-index.xml")} />
     <meta property="og:site_name" content={t.nombre} />
@@ -47,7 +75,15 @@ const Marca = portada ? "h1" : "p";
     <meta property="og:locale" content={t.og} />
     {IDIOMAS.filter((l) => l !== lang && alternativas[l]).map((l) => <meta property="og:locale:alternate" content={TEXTOS[l].og} />)}
     {imagen && <meta property="og:image" content={imagen} />}
+    {imagen && <meta property="og:image:width" content="1200" />}
+    {imagen && <meta property="og:image:height" content="630" />}
+    {imagen && <meta property="og:image:alt" content={imagenAlt ?? titulo ?? t.nombre} />}
     <meta name="twitter:card" content={imagen ? "summary_large_image" : "summary"} />
+    <meta name="twitter:title" content={titulo ?? t.nombre} />
+    <meta name="twitter:description" content={descripcion} />
+    {imagen && <meta name="twitter:image" content={imagen} />}
+    <slot name="head" />
+    <script type="application/ld+json" set:html={grafo} />
   </head>
   <body>
     <a class="saltar" href="#contenido">{t.saltar}</a>
