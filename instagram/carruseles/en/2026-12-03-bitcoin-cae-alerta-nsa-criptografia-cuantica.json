@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin falls to $52,000 after an NSA warning on cryptography" },
+    { "tipo": "pasó", "texto": "Bitcoin fell about 10% in 24 hours to its lowest level since August 2024. More than $1.4 billion in leveraged positions were liquidated." },
+    { "tipo": "pasó", "texto": "The trigger: the NSA urged a faster move to quantum-resistant cryptography. Eight big tech companies backed it. Agencies say there is no immediate threat." },
+    { "tipo": "dato", "cifra": "$1.4B", "pie": "In leveraged positions liquidated in 24 hours, about 90% of them bets on higher prices." },
+    { "tipo": "importa", "texto": "For people who hold bitcoin as a store of value, it could be a reminder that prices react to headlines. If signatures change, exchanges and wallets in the region might need to update." },
+    { "tipo": "mirar", "texto": "Whether the AI findings are revealed, what Bitcoin developers discuss and what the Fed says at its next meeting." }
+  ],
+  "caption": "Bitcoin fell about 10% to around $52,000 after an NSA warning on cryptography and quantum computing. There is no public evidence that Bitcoin is at risk.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Bitcoin", "#NSA", "#crypto", "#quantum"]
+}

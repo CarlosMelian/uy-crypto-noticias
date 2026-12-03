@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "2026-12-03-bitcoin-cae-alerta-nsa-criptografia-cuantica",
+    "titulo": "Bitcoin cae a USD 52.000 tras una alerta de la NSA sobre criptografía",
+    "texto": "📉 Bitcoin cayó cerca de 10% hasta unos USD 52.000, su nivel más bajo desde 2024, tras una alerta de la NSA sobre criptografía y computación cuántica. Se liquidaron más de USD 1.400 millones en posiciones apalancadas. Las agencias aclaran que no hay una amenaza inmediata.",
+    "fuente": {
+      "nombre": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk"
+    }
+  },
+  {
+    "id": "2026-12-03-cuba-activos-virtuales-inversion-extranjera",
+    "titulo": "Cuba propone aceptar activos virtuales como aporte de inversión extranjera",
+    "texto": "🇨🇺 Cuba propone aceptar activos virtuales como aporte a la inversión extranjera, pero solo a través de proveedores licenciados o instituciones autorizadas por el Banco Central. El proyecto de ley está en consulta y aún debe pasar por el Parlamento.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/comunidad/adopcion/cuba-propone-aceptar-criptoactivos-aporte-inversion/"
+    }
+  }
+]

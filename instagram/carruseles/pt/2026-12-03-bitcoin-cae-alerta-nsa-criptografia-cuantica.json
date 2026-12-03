@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin cai a US$ 52 mil após alerta da NSA sobre criptografia" },
+    { "tipo": "pasó", "texto": "O bitcoin caiu cerca de 10% em 24 horas, ao menor nível desde agosto de 2024. Mais de US$ 1,4 bilhão em posições alavancadas foram liquidadas." },
+    { "tipo": "pasó", "texto": "O gatilho: a NSA pediu uma migração mais rápida para criptografia resistente à computação quântica. Oito grandes empresas de tecnologia apoiaram. As agências dizem que não há ameaça imediata." },
+    { "tipo": "dato", "cifra": "US$ 1,4 bi", "pie": "Em posições alavancadas liquidadas em 24 horas, cerca de 90% apostas de alta." },
+    { "tipo": "importa", "texto": "Para quem usa bitcoin como reserva de valor, poderia ser um lembrete de que o preço reage a manchetes. Se as assinaturas mudarem, corretoras e carteiras da região poderiam ter de se atualizar." },
+    { "tipo": "mirar", "texto": "Se as descobertas das IAs forem reveladas, o que os desenvolvedores do Bitcoin discutem e o que o Fed dirá na próxima reunião." }
+  ],
+  "caption": "O bitcoin caiu cerca de 10%, para perto de US$ 52 mil, após um alerta da NSA sobre criptografia e computação quântica. Não há evidência pública de que o Bitcoin esteja em risco.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#Bitcoin", "#NSA", "#criptomoedas", "#quantica"]
+}
