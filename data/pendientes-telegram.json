@@ -16,5 +16,32 @@
       "nombre": "CriptoNoticias",
       "url": "https://www.criptonoticias.com/comunidad/adopcion/cuba-propone-aceptar-criptoactivos-aporte-inversion/"
     }
+  },
+  {
+    "id": "2026-12-03-strategy-liquidez-caja-bonos-2027",
+    "titulo": "Strategy cae 16% con el bitcoin, pero dice tener caja para sus bonos de 2027",
+    "texto": "📉 Las acciones de Strategy cayeron 16% antes de la apertura, a unos USD 70, con el bitcoin en USD 52.000. La empresa tiene cerca de USD 4.500 millones de liquidez frente a USD 1.010 millones en bonos convertibles que podrían exigirle recompra en septiembre de 2027.",
+    "fuente": {
+      "nombre": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027"
+    }
+  },
+  {
+    "id": "2026-12-03-arbitrum-votacion-devolver-eth-binance",
+    "titulo": "Arbitrum vota devolver a Binance unos USD 22 millones congelados tras el hackeo",
+    "texto": "🔓 ArbitrumDAO alcanzó el mínimo de votos para devolver a Binance 8.425 ETH y casi 74,6 millones de ARB, unos USD 22 millones, congelados tras el hackeo de octubre. Binance dice que usará los fondos para cubrir pérdidas y reponer su fondo SAFU.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/comunidad/arbitrum-encamina-devolver-8000-eth/"
+    }
+  },
+  {
+    "id": "2026-12-03-polygon-pagos-transfronterizos-base",
+    "titulo": "Polygon lleva su plataforma de pagos al exterior a la red Base de Coinbase",
+    "texto": "💸 Polygon Labs extendió su plataforma de pagos Open Money Stack a Base, la red de Coinbase. Una empresa podrá pagar en USDC o enviar moneda local a cuentas bancarias con una sola integración. Base tiene casi USD 5.000 millones en stablecoins.",
+    "fuente": {
+      "nombre": "Decrypt",
+      "url": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base"
+    }
   }
 ]
