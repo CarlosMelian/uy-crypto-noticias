@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Strategy", "titulo": "Strategy falls 16% with bitcoin, but says it has the cash for its 2027 bonds" },
+    { "tipo": "pasó", "texto": "Shares of Strategy, the largest company holding bitcoin on its balance sheet, fell 16% in premarket trading to about $70, a level last seen in February 2024. They tracked bitcoin, which fell 13% to about $52,000." },
+    { "tipo": "pasó", "texto": "It holds 852,500 bitcoin and about $4.5 billion in liquidity. Its convertible debt totals $1.01 billion: on Sept. 15, 2027, bondholders can require the company to repurchase those notes." },
+    { "tipo": "dato", "cifra": "$2.4B", "pie": "What it would cost to repurchase all the bonds and pay a year of interest and dividends, per CoinDesk." },
+    { "tipo": "importa", "texto": "For people following bitcoin from countries with high inflation or capital controls, Strategy could work as a thermometer of market confidence. It could also be a reminder that crypto-linked stocks swing harder than bitcoin itself." },
+    { "tipo": "mirar", "texto": "Whether bitcoin recovers its realized price and how the stock moves relative to the bonds' conversion price. The key date: Sept. 15, 2027." }
+  ],
+  "caption": "Strategy's shares fell 16% with bitcoin, to February 2024 levels. The company has about $4.5 billion in liquidity against $1.01 billion in convertible bonds.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Strategy", "#MSTR", "#Bitcoin", "#stocks"]
+}

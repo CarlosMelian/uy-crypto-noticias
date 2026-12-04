@@ -88,6 +88,14 @@ for (const cuenta of CUENTAS) {
   anotar({ accion: "publicado", id: siguiente.id, mediaId: r.mediaId });
 }
 
+// Cuántos carruseles vigentes le quedan a cada cuenta: con menos de los que faltan publicar, alguna franja va a quedar vacía.
+for (const cuenta of CUENTAS) {
+  const r = resumen.cuentas[`@${cuenta.usuario}`];
+  if (!r) continue;
+  r.quedan = cola[cuenta.usuario].pendientes.filter((p) => ahora - new Date(p.fechaNota) <= VIGENCIA_HORAS * 3600e3 && !(p.id === r.id && r.accion !== "esperar" && r.accion !== "error")).length;
+  if (r.quedan === 0) r.aviso = "la cola quedó vacía: la próxima franja no tiene qué publicar hasta que la rutina encole otro carrusel";
+}
+
 if (cambio) await escribirCola(cola);
 console.log(JSON.stringify(resumen, null, 2));
 if (error) process.exit(1);

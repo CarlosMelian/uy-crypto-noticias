@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Strategy", "titulo": "Strategy cae 16% con el bitcoin, pero dice tener caja para sus bonos de 2027" },
+    { "tipo": "pasó", "texto": "Las acciones de Strategy, la mayor empresa con bitcoin en su balance, cayeron 16% antes de la apertura, a cerca de USD 70: su nivel más bajo desde febrero de 2024. Acompañaron al bitcoin, que bajó 13% hasta unos USD 52.000." },
+    { "tipo": "pasó", "texto": "Tiene 852.500 bitcoins y cerca de USD 4.500 millones de liquidez. Su deuda convertible suma USD 1.010 millones: el 15 de septiembre de 2027 los tenedores podrán exigirle que recompre esos bonos." },
+    { "tipo": "dato", "cifra": "USD 2.400 M", "pie": "Lo que costaría recomprar todos los bonos y pagar un año de intereses y dividendos, según CoinDesk." },
+    { "tipo": "importa", "texto": "Para quien sigue el bitcoin desde países con inflación o control de capitales, Strategy podría ser un termómetro de la confianza del mercado. También podría recordar que las acciones ligadas a cripto se mueven con más fuerza que el propio bitcoin." },
+    { "tipo": "mirar", "texto": "Si el bitcoin recupera su precio realizado y cómo se mueve la acción frente al precio de conversión de los bonos. La fecha clave: 15 de septiembre de 2027." }
+  ],
+  "caption": "Las acciones de Strategy cayeron 16% con el bitcoin, a niveles de febrero de 2024. La empresa tiene unos USD 4.500 millones de liquidez frente a USD 1.010 millones en bonos convertibles.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Strategy", "#MSTR", "#Bitcoin", "#acciones"]
+}

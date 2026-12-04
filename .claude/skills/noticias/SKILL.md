@@ -140,6 +140,8 @@ La ilustración del paso 4b es una sola para los tres idiomas. Las tarjetas y gr
 
 Cada cuenta publica **dos carruseles por día**: a las 10:00 y a las 19:00 (UTC−3), en cada franja el de mayor `prioridad` que esté en su cola. Los que tengan más de 36 h se descartan solos. Por eso, en cada corrida haz **un carrusel**: el de la nota más importante de esta corrida. Siempre sobre una nota publicada en la web.
 
+**Que no quede una franja vacía.** Mira en `instagram/cola.json` cuántos `pendientes` tiene @uycryptonoticias con `fechaNota` de menos de 30 h (los de 36 h se descartan antes de salir). Si son menos de 2 —porque esta corrida no escribió notas o porque su nota no daba para carrusel—, haz uno con la nota más importante de las últimas 24 h que todavía no tenga carrusel (`instagram/carruseles/es/<id>.json`), aunque sea de una corrida anterior. Nunca hagas carrusel de una nota que no está en la web.
+
 - `prioridad`: 3 = la noticia del día (algo que mueve a la región o al mercado); 2 = buena nota; 1 = de relleno. Si en la cola ya hay dos o más carruseles vigentes con prioridad igual o mayor que el que harías (mira `instagram/cola.json`), no hagas otro.
 - Escribe los tres en la misma corrida, uno por idioma (cada cuenta toma el de su idioma), con el mismo nombre que la nota: `instagram/carruseles/es/<id>.json`, `…/en/<id>.json`, `…/pt/<id>.json`. Cada uno sale **de la nota de su idioma**.
 
