@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin cai abaixo de US$ 50.000 pela primeira vez desde 2024" },
+    { "tipo": "pasó", "texto": "O bitcoin chegou a cotar perto de US$ 49.300 nesta sexta-feira. Acumula queda de cerca de 17% na semana." },
+    { "tipo": "pasó", "texto": "A venda começou após um alerta de agências dos EUA sobre criptografia, e a queda das ações de IA e um dado fraco de emprego aumentaram a pressão." },
+    { "tipo": "dato", "cifra": "-17%", "pie": "Queda aproximada do bitcoin na semana, mais de 60% abaixo do recorde." },
+    { "tipo": "importa", "texto": "Para quem poupa em bitcoin como proteção contra a inflação, uma queda assim poderia lembrar que o valor em dólar oscila muito e não tem a estabilidade que muitos procuram." },
+    { "tipo": "mirar", "texto": "A reunião do Fed de 8 e 9 de dezembro e se o bitcoin volta a superar US$ 50.000." }
+  ],
+  "caption": "O bitcoin caiu abaixo de US$ 50.000 pela primeira vez desde 2024 e acumula queda de cerca de 17% na semana.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#Bitcoin", "#cripto", "#mercado", "#Fed"]
+}

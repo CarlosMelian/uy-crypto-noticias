@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin cae por debajo de USD 50.000 por primera vez desde 2024" },
+    { "tipo": "pasó", "texto": "El bitcoin llegó a cotizar cerca de USD 49.300 este viernes. Acumula una caída de alrededor de 17% en la semana." },
+    { "tipo": "pasó", "texto": "La venta empezó tras un aviso de agencias de EE. UU. sobre criptografía y se sumaron la caída de acciones de IA y un dato de empleo débil." },
+    { "tipo": "dato", "cifra": "-17%", "pie": "Caída aproximada del bitcoin en la semana, a más de 60% de su récord." },
+    { "tipo": "importa", "texto": "Para quien ahorra en bitcoin frente a la inflación local, una caída así podría recordar que su valor en dólares cambia mucho y que no tiene la estabilidad que muchos buscan." },
+    { "tipo": "mirar", "texto": "La reunión de la Fed del 8 y 9 de diciembre y si el bitcoin vuelve a superar los USD 50.000." }
+  ],
+  "caption": "El bitcoin cayó por debajo de USD 50.000 por primera vez desde 2024 y acumula una baja de cerca de 17% en la semana.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Bitcoin", "#criptomonedas", "#mercado", "#Fed"]
+}

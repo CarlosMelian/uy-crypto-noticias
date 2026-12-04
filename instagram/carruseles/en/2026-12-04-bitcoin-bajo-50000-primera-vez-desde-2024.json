@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin falls below $50,000 for the first time since 2024" },
+    { "tipo": "pasó", "texto": "Bitcoin traded as low as about $49,300 on Friday. It is down around 17% this week." },
+    { "tipo": "pasó", "texto": "The selling began after a U.S. agencies' warning on cryptography, then AI stocks fell and a weak jobs report added pressure." },
+    { "tipo": "dato", "cifra": "-17%", "pie": "Approximate weekly drop in bitcoin, more than 60% below its record." },
+    { "tipo": "importa", "texto": "For people saving in bitcoin as a hedge against local inflation, a drop like this could show its dollar value swings widely and lacks the stability many look for." },
+    { "tipo": "mirar", "texto": "The Fed meeting on Dec. 8-9 and whether bitcoin climbs back above $50,000." }
+  ],
+  "caption": "Bitcoin fell below $50,000 for the first time since 2024 and is down about 17% this week.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Bitcoin", "#crypto", "#markets", "#Fed"]
+}

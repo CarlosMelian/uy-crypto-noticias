@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "2026-12-04-bitcoin-bajo-50000-primera-vez-desde-2024",
+    "titulo": "Bitcoin cae por debajo de USD 50.000 por primera vez desde 2024",
+    "texto": "🔻 El bitcoin cayó por debajo de USD 50.000 por primera vez desde 2024 y acumula una baja de cerca de 17% en la semana. Pesan las dudas sobre criptografía y la venta de acciones tecnológicas.",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-below-50000"
+    }
+  },
+  {
+    "id": "2026-12-04-standard-chartered-recorta-bitcoin-60000",
+    "titulo": "Standard Chartered recorta a la mitad sus metas de bitcoin por riesgos de IA y cuántica",
+    "texto": "🏦 Standard Chartered recortó a la mitad sus metas de precio del bitcoin hasta 2030: ahora espera USD 60.000 a fin de 2026. Dice que el riesgo está en las billeteras con claves expuestas, no en la cadena de bloques.",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/standard-chartered-bitcoin-forecast-60000"
+    }
+  }
+]
