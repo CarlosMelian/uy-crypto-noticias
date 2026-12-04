@@ -11,10 +11,10 @@ export const RUTA_COLA = path.join(RAIZ, "instagram", "cola.json");
 export const DOMINIO = "uycryptonews.com";
 export const SITIO = `https://${DOMINIO}`;
 
-// Hora de publicación: 19:00 en UTC−3 (Cono Sur; tarde en el resto de la región). Una por día y por cuenta.
+// Horas de publicación en UTC−3 (Cono Sur): una franja a la mañana y otra a la tarde. Una publicación por franja y por cuenta.
 // "Etc/GMT+3" es UTC−3 fijo, sin horario de verano (el signo de las zonas Etc/ va al revés).
 export const ZONA = "Etc/GMT+3";
-export const HORA = 19;
+export const HORAS = [10, 19];
 
 // Un carrusel es una noticia: si no salió en 36 horas, ya no se publica.
 export const VIGENCIA_HORAS = 36;

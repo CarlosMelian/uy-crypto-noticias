@@ -1,18 +1,19 @@
 // El publicador de Instagram. Lo corre GitHub Actions varias veces por la noche (.github/workflows/instagram.yml).
 //   node scripts/instagram/publicar.mjs              publica lo que toque en cada cuenta
 //   node scripts/instagram/publicar.mjs --simulacro  muestra qué publicaría, sin publicar ni tocar la cola
-//   node scripts/instagram/publicar.mjs --ya         publica sin esperar a las 19:00 (sigue siendo una por día)
+//   node scripts/instagram/publicar.mjs --ya         publica sin esperar a la hora de la franja (respeta el máximo diario)
 //
 // Reglas, por cuenta:
 //   · Cada cuenta publica en su idioma (ver CUENTAS en cuentas.mjs).
-//   · Una publicación por día, a partir de las 19:00 (UTC−3). Decide por "¿ya publiqué hoy?" y no por la hora
-//     exacta: se lo puede correr de más sin duplicar nada, y una corrida perdida la recupera la siguiente.
+//   · Dos publicaciones por día: una desde las 10:00 y otra desde las 19:00 (UTC−3; HORAS en cuentas.mjs).
+//     Decide por "¿cuántas llevo hoy y cuántas franjas ya empezaron?" y no por la hora exacta: se lo puede
+//     correr de más sin duplicar nada, y una corrida perdida la recupera la siguiente.
 //   · Sale el carrusel de mayor prioridad y, a igual prioridad, el de la nota más nueva.
 //   · Un carrusel cuya nota tiene más de 36 horas se descarta: ya no es noticia.
 //   · Si las imágenes todavía no están en la web (el deploy no terminó), espera a la corrida siguiente.
 //   · Sin credenciales, simula: registra en el resumen qué habría publicado y no toca la cola.
 // La publicación la hace solo este script: publicar a mano desincroniza la cola y duplica posts.
-import { CUENTAS, HORA, VIGENCIA_HORAS, ahoraLocal } from "./cuentas.mjs";
+import { CUENTAS, HORAS, VIGENCIA_HORAS, ahoraLocal } from "./cuentas.mjs";
 import { leerCola, escribirCola } from "./cola.mjs";
 import { credenciales, publicarCarrusel, renovarToken } from "./api.mjs";
 
@@ -43,12 +44,14 @@ for (const cuenta of CUENTAS) {
   }
   if (!simulacro) q.pendientes = vigentes;
 
-  if (q.publicados.some((p) => p.fecha === fecha)) {
-    anotar({ accion: "nada", motivo: "ya publicó hoy" });
+  const hechas = q.publicados.filter((p) => p.fecha === fecha).length;
+  if (hechas >= HORAS.length) {
+    anotar({ accion: "nada", motivo: `ya hizo las ${HORAS.length} publicaciones de hoy` });
     continue;
   }
-  if (hora < HORA && !simulacro && !ya) {
-    anotar({ accion: "nada", motivo: `todavía no son las ${HORA}:00 (UTC−3)` });
+  const franjas = ya ? HORAS.length : HORAS.filter((h) => hora >= h).length;
+  if (hechas >= franjas && !simulacro) {
+    anotar({ accion: "nada", motivo: `la próxima franja es a las ${HORAS[hechas]}:00 (UTC−3)` });
     continue;
   }
   const siguiente = [...vigentes].sort((a, b) => b.prioridad - a.prioridad || new Date(b.fechaNota) - new Date(a.fechaNota))[0];

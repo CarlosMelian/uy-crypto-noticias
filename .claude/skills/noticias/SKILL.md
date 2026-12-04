@@ -5,7 +5,7 @@ description: Rutina de Uy Crypto Noticias. Lee los feeds cripto, elige las notic
 
 # Rutina de noticias
 
-La web sale en tres idiomas: español (la original, en la raíz), inglés (`/en/`, "Uy Crypto News") y portugués de Brasil (`/pt/`, "Uy Crypto Notícias"). Cada nota se escribe en español y después se adapta a los otros dos (paso 4c). Telegram es solo en español. En Instagram hay tres cuentas, cada una en su idioma: @uycryptonoticias (español), @uycryptonews (inglés) y @uycryptonewsbr (portugués); @uycryptomonedas es otro proyecto y no se toca. Cada una publica un carrusel por día, a las 19:00 (UTC−3), con la noticia más importante (paso 4d).
+La web sale en tres idiomas: español (la original, en la raíz), inglés (`/en/`, "Uy Crypto News") y portugués de Brasil (`/pt/`, "Uy Crypto Notícias"). Cada nota se escribe en español y después se adapta a los otros dos (paso 4c). Telegram es solo en español. En Instagram hay tres cuentas, cada una en su idioma: @uycryptonoticias (español), @uycryptonews (inglés) y @uycryptonewsbr (portugués); @uycryptomonedas es otro proyecto y no se toca. Cada una publica dos carruseles por día, a las 10:00 y a las 19:00 (UTC−3), con las noticias más importantes (paso 4d).
 
 Cada corrida publica **hasta 3 notas** (pueden ser menos, o ninguna si no hay nada que valga la pena). El push a `main` dispara GitHub Actions, que publica la web y después manda cada nota al canal de Telegram. No hay que hacer nada más.
 
@@ -138,9 +138,9 @@ La ilustración del paso 4b es una sola para los tres idiomas. Las tarjetas y gr
 
 ## 4d. Carrusel de Instagram
 
-Cada cuenta publica **un solo carrusel por día**: el de mayor `prioridad` que esté en su cola a las 19:00 (UTC−3). Los que tengan más de 36 h se descartan solos. Por eso, en cada corrida haz **como mucho un carrusel**: el de la nota más importante de esta corrida, y solo si vale la pena.
+Cada cuenta publica **dos carruseles por día**: a las 10:00 y a las 19:00 (UTC−3), en cada franja el de mayor `prioridad` que esté en su cola. Los que tengan más de 36 h se descartan solos. Por eso, en cada corrida haz **un carrusel**: el de la nota más importante de esta corrida. Siempre sobre una nota publicada en la web.
 
-- `prioridad`: 3 = la noticia del día (algo que mueve a la región o al mercado); 2 = buena nota; 1 = de relleno. Si en la cola de hoy ya hay un carrusel con prioridad igual o mayor que el que harías (mira `instagram/cola.json`), no hagas otro.
+- `prioridad`: 3 = la noticia del día (algo que mueve a la región o al mercado); 2 = buena nota; 1 = de relleno. Si en la cola ya hay dos o más carruseles vigentes con prioridad igual o mayor que el que harías (mira `instagram/cola.json`), no hagas otro.
 - Escribe los tres en la misma corrida, uno por idioma (cada cuenta toma el de su idioma), con el mismo nombre que la nota: `instagram/carruseles/es/<id>.json`, `…/en/<id>.json`, `…/pt/<id>.json`. Cada uno sale **de la nota de su idioma**.
 
 ```json

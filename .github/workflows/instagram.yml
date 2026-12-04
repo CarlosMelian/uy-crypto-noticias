@@ -1,12 +1,13 @@
 name: Instagram
 
-# Publica un carrusel por día en cada cuenta, en su idioma: @uycryptonoticias (español),
+# Publica dos carruseles por día en cada cuenta, en su idioma: @uycryptonoticias (español),
 # @uycryptonews (inglés) y @uycryptonewsbr (portugués)
-# a partir de las 19:00 en UTC−3 (22:00 UTC). Corre cuatro veces por la noche: el publicador decide por
-# "¿ya publiqué hoy?", así que correrlo de más nunca duplica un post y una corrida perdida la recupera la siguiente.
+# una desde las 10:00 y otra desde las 19:00 en UTC−3. Corre varias veces en cada franja: el publicador decide por
+# "¿cuántas llevo hoy?", así que correrlo de más nunca duplica un post y una corrida perdida la recupera la siguiente.
 # Ver scripts/instagram/publicar.mjs.
 on:
   schedule:
+    - cron: "7 13,14 * * *" # 10:07 y 11:07 en UTC−3
     - cron: "7 22,23,0,1 * * *" # 19:07, 20:07, 21:07 y 22:07 en UTC−3
   workflow_dispatch:
     inputs:
@@ -15,7 +16,7 @@ on:
         type: boolean
         default: false
       ya:
-        description: "Publicar ya, sin esperar a las 19:00 (sigue siendo una por día y por cuenta)"
+        description: "Publicar ya, sin esperar a la franja (máximo dos por día y por cuenta)"
         type: boolean
         default: false
 
