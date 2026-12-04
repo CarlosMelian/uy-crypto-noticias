@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "ETFs", "titulo": "Bitcoin ETFs shed $716 million in a record 'capitulation' day" },
+    { "tipo": "pasó", "texto": "U.S. bitcoin ETFs had net outflows of $715.6 million on Thursday. BlackRock's IBIT led with $420.4 million." },
+    { "tipo": "pasó", "texto": "Volume topped $10 billion. Glassnode called it bitcoin's largest capitulation day and estimated realized losses at $4 billion." },
+    { "tipo": "dato", "cifra": "$4 billion", "pie": "Realized losses by bitcoin holders in one day, per Glassnode." },
+    { "tipo": "importa", "texto": "For people buying bitcoin as a hedge against local inflation, a day like this could show how fast the price moves and how big funds can amplify drops." },
+    { "tipo": "mirar", "texto": "Whether ETF outflows continue or ease, and whether bitcoin holds $50,000." }
+  ],
+  "caption": "U.S. bitcoin ETFs lost $716 million in one day, with over $10 billion in volume as bitcoin touched $50,000.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Bitcoin", "#ETF", "#BlackRock", "#crypto"]
+}

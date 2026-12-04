@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "ETF", "titulo": "Los ETF de bitcoin pierden USD 716 millones en un día de «capitulación» récord" },
+    { "tipo": "pasó", "texto": "Los ETF de bitcoin de EE. UU. tuvieron salidas netas por USD 715,6 millones el jueves. IBIT, de BlackRock, encabezó con USD 420,4 millones." },
+    { "tipo": "pasó", "texto": "El volumen superó los USD 10.000 millones. Glassnode lo llamó el mayor día de capitulación de bitcoin y estimó en USD 4.000 millones las pérdidas realizadas." },
+    { "tipo": "dato", "cifra": "USD 4.000 M", "pie": "Pérdidas realizadas por los tenedores de bitcoin en un día, según Glassnode." },
+    { "tipo": "importa", "texto": "Para quien compra bitcoin como reserva frente a la inflación local, un día así podría mostrar lo rápido que se mueve el precio y cómo los grandes fondos pueden acelerar las caídas." },
+    { "tipo": "mirar", "texto": "Si las salidas de los ETF siguen o se frenan, y si el bitcoin sostiene los USD 50.000." }
+  ],
+  "caption": "Los ETF de bitcoin de EE. UU. perdieron USD 716 millones en un día, con un volumen de más de USD 10.000 millones y el bitcoin tocando USD 50.000.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Bitcoin", "#ETF", "#BlackRock", "#criptomonedas"]
+}
