@@ -1,6 +1,7 @@
 // El publicador de Instagram. Lo corre GitHub Actions varias veces por la noche (.github/workflows/instagram.yml).
 //   node scripts/instagram/publicar.mjs              publica lo que toque en cada cuenta
 //   node scripts/instagram/publicar.mjs --simulacro  muestra qué publicaría, sin publicar ni tocar la cola
+//   node scripts/instagram/publicar.mjs --ya         publica sin esperar a las 19:00 (sigue siendo una por día)
 //
 // Reglas, por cuenta:
 //   · Cada cuenta publica en su idioma (ver CUENTAS en cuentas.mjs).
@@ -16,6 +17,7 @@ import { leerCola, escribirCola } from "./cola.mjs";
 import { credenciales, publicarCarrusel, renovarToken } from "./api.mjs";
 
 const simulacro = process.argv.includes("--simulacro");
+const ya = process.argv.includes("--ya");
 const ahora = new Date();
 const { fecha, hora } = ahoraLocal(ahora);
 const cola = await leerCola();
@@ -45,7 +47,7 @@ for (const cuenta of CUENTAS) {
     anotar({ accion: "nada", motivo: "ya publicó hoy" });
     continue;
   }
-  if (hora < HORA && !simulacro) {
+  if (hora < HORA && !simulacro && !ya) {
     anotar({ accion: "nada", motivo: `todavía no son las ${HORA}:00 (UTC−3)` });
     continue;
   }
