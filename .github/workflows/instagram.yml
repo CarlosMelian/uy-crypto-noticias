@@ -7,8 +7,10 @@ name: Instagram
 # Ver scripts/instagram/publicar.mjs.
 on:
   schedule:
-    - cron: "7 13,14 * * *" # 10:07 y 11:07 en UTC−3
-    - cron: "7 22,23,0,1 * * *" # 19:07, 20:07, 21:07 y 22:07 en UTC−3
+    # Cada media hora de 10:00 a 23:30 (UTC−3). GitHub a veces atrasa horas o directamente salta corridas
+    # programadas (el 2026-12-04/05 se saltó franjas enteras): muchas corridas dan margen, y no duplican nada.
+    - cron: "7,37 13-23 * * *" # 10:07 a 20:37 en UTC−3
+    - cron: "7,37 0-2 * * *" # 21:07 a 23:37 en UTC−3
   workflow_dispatch:
     inputs:
       simulacro:
