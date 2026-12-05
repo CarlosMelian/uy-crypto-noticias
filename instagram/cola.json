@@ -2,23 +2,6 @@
   "uycryptonoticias": {
     "pendientes": [
       {
-        "id": "2026-12-03-strategy-liquidez-caja-bonos-2027",
-        "lang": "es",
-        "prioridad": 2,
-        "fechaNota": "2026-12-03T21:20:00.000Z",
-        "encolado": "2026-12-04T08:24:13.121Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-03-strategy-liquidez-caja-bonos-2027/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-03-strategy-liquidez-caja-bonos-2027/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-03-strategy-liquidez-caja-bonos-2027/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-03-strategy-liquidez-caja-bonos-2027/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-03-strategy-liquidez-caja-bonos-2027/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-03-strategy-liquidez-caja-bonos-2027/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-03-strategy-liquidez-caja-bonos-2027/07.jpg"
-        ],
-        "caption": "Las acciones de Strategy cayeron 16% con el bitcoin, a niveles de febrero de 2024. La empresa tiene unos USD 4.500 millones de liquidez frente a USD 1.010 millones en bonos convertibles.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Strategy #MSTR #Bitcoin #acciones"
-      },
-      {
         "id": "2026-12-04-etf-bitcoin-salidas-716-millones-capitulacion",
         "lang": "es",
         "prioridad": 3,
@@ -51,23 +34,6 @@
           "https://uycryptonews.com/instagram/es/2026-12-04-bitcoin-bajo-50000-primera-vez-desde-2024/07.jpg"
         ],
         "caption": "El bitcoin cayó por debajo de USD 50.000 por primera vez desde 2024 y acumula una baja de cerca de 17% en la semana.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Bitcoin #criptomonedas #mercado #Fed"
-      },
-      {
-        "id": "2026-12-05-bitcoin-flash-crash-42000",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-05T12:10:00.000Z",
-        "encolado": "2026-12-05T12:07:58.234Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-05-bitcoin-flash-crash-42000/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-05-bitcoin-flash-crash-42000/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-05-bitcoin-flash-crash-42000/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-05-bitcoin-flash-crash-42000/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-05-bitcoin-flash-crash-42000/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-05-bitcoin-flash-crash-42000/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-05-bitcoin-flash-crash-42000/07.jpg"
-        ],
-        "caption": "El bitcoin cayó cerca de 13% en unos 35 minutos el viernes y llegó a rondar los USD 42.000, con más de USD 3.600 millones en posiciones liquidadas en 24 horas.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Bitcoin #criptomonedas #mercado #liquidaciones"
       }
     ],
     "publicados": [
@@ -76,6 +42,12 @@
         "fecha": "2026-12-04",
         "mediaId": "18121263130972381",
         "publicadoEn": "2026-12-04T08:14:38.405Z"
+      },
+      {
+        "id": "2026-12-05-bitcoin-flash-crash-42000",
+        "fecha": "2026-12-05",
+        "mediaId": "18203481859381324",
+        "publicadoEn": "2026-12-05T16:11:49.164Z"
       }
     ],
     "descartados": [
@@ -83,28 +55,16 @@
         "id": "2026-12-02-binance-rendimientos-pesos-reales",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-04"
+      },
+      {
+        "id": "2026-12-03-strategy-liquidez-caja-bonos-2027",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-05"
       }
     ]
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-03-strategy-liquidez-caja-bonos-2027",
-        "lang": "en",
-        "prioridad": 2,
-        "fechaNota": "2026-12-03T21:20:00.000Z",
-        "encolado": "2026-12-04T08:24:13.124Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-03-strategy-liquidez-caja-bonos-2027/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-03-strategy-liquidez-caja-bonos-2027/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-03-strategy-liquidez-caja-bonos-2027/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-03-strategy-liquidez-caja-bonos-2027/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-03-strategy-liquidez-caja-bonos-2027/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-03-strategy-liquidez-caja-bonos-2027/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-03-strategy-liquidez-caja-bonos-2027/07.jpg"
-        ],
-        "caption": "Strategy's shares fell 16% with bitcoin, to February 2024 levels. The company has about $4.5 billion in liquidity against $1.01 billion in convertible bonds.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Strategy #MSTR #Bitcoin #stocks"
-      },
       {
         "id": "2026-12-04-etf-bitcoin-salidas-716-millones-capitulacion",
         "lang": "en",
@@ -168,28 +128,16 @@
         "id": "2026-12-03-bitcoin-cae-alerta-nsa-criptografia-cuantica",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-05"
+      },
+      {
+        "id": "2026-12-03-strategy-liquidez-caja-bonos-2027",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-05"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-03-strategy-liquidez-caja-bonos-2027",
-        "lang": "pt",
-        "prioridad": 2,
-        "fechaNota": "2026-12-03T21:20:00.000Z",
-        "encolado": "2026-12-04T08:24:13.125Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-03-strategy-liquidez-caja-bonos-2027/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-03-strategy-liquidez-caja-bonos-2027/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-03-strategy-liquidez-caja-bonos-2027/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-03-strategy-liquidez-caja-bonos-2027/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-03-strategy-liquidez-caja-bonos-2027/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-03-strategy-liquidez-caja-bonos-2027/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-03-strategy-liquidez-caja-bonos-2027/07.jpg"
-        ],
-        "caption": "As ações da Strategy caíram 16% com o bitcoin, a níveis de fevereiro de 2024. A empresa tem cerca de US$ 4,5 bilhões em liquidez frente a US$ 1,01 bilhão em títulos conversíveis.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Strategy #MSTR #Bitcoin #ações"
-      },
       {
         "id": "2026-12-04-etf-bitcoin-salidas-716-millones-capitulacion",
         "lang": "pt",
@@ -251,6 +199,11 @@
       },
       {
         "id": "2026-12-03-bitcoin-cae-alerta-nsa-criptografia-cuantica",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-05"
+      },
+      {
+        "id": "2026-12-03-strategy-liquidez-caja-bonos-2027",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-05"
       }
