@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin plunges 13% in 35 minutes and touches $42,000" },
+    { "tipo": "pasó", "texto": "On Friday evening it went from about $48,100 to around $42,000, its lowest in nearly three years. It then bounced back above $46,000." },
+    { "tipo": "pasó", "texto": "A liquidation is the forced closing of a leveraged position. Each forced sale pushes the price down and can trigger the next one." },
+    { "tipo": "dato", "cifra": "$3.6B", "pie": "In crypto positions liquidated in 24 hours, about $2.36 billion of it in a single hour." },
+    { "tipo": "importa", "texto": "For people in Latin America saving in bitcoin, a move like this could show its price swings far more than a local currency in minutes. Leveraged traders could have been liquidated." },
+    { "tipo": "mirar", "texto": "Whether bitcoin holds Friday's lows and whether the fears about cryptography are confirmed or put to rest." }
+  ],
+  "caption": "Bitcoin fell about 13% in roughly 35 minutes on Friday and touched around $42,000, with more than $3.6 billion in positions liquidated in 24 hours.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Bitcoin", "#crypto", "#markets", "#liquidations"]
+}

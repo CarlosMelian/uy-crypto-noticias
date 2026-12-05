@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin se desploma 13% en 35 minutos y toca USD 42.000" },
+    { "tipo": "pasó", "texto": "El viernes por la tarde pasó de unos USD 48.100 a rondar los USD 42.000, su nivel más bajo en casi tres años. Luego rebotó sobre USD 46.000." },
+    { "tipo": "pasó", "texto": "Una liquidación es el cierre forzado de una posición apalancada. Cada venta forzada empuja el precio y puede disparar la siguiente." },
+    { "tipo": "dato", "cifra": "USD 3.600 M", "pie": "En posiciones cripto liquidadas en 24 horas, unos USD 2.360 millones en una sola hora." },
+    { "tipo": "importa", "texto": "Quien ahorra en bitcoin podría ver que su precio se mueve mucho más que una moneda local en minutos. Quien opera con apalancamiento podría haber sido liquidado." },
+    { "tipo": "mirar", "texto": "Si el bitcoin sostiene los mínimos del viernes y si se confirman o se desmienten los temores sobre la criptografía." }
+  ],
+  "caption": "El bitcoin cayó cerca de 13% en unos 35 minutos el viernes y llegó a rondar los USD 42.000, con más de USD 3.600 millones en posiciones liquidadas en 24 horas.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Bitcoin", "#criptomonedas", "#mercado", "#liquidaciones"]
+}

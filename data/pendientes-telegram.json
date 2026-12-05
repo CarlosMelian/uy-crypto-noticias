@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "2026-12-05-bitcoin-flash-crash-42000",
+    "titulo": "Bitcoin se desploma 13% en 35 minutos y toca USD 42.000, su nivel más bajo en casi tres años",
+    "texto": "📉 Bitcoin se desplomó cerca de 13% en unos 35 minutos el viernes y llegó a USD 42.000, su nivel más bajo en casi tres años. Más de USD 3.600 millones en posiciones apalancadas fueron liquidadas en 24 horas, y el índice de miedo y codicia marcó mínimos.",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-flash-crash-42000"
+    }
+  },
+  {
+    "id": "2026-12-05-trump-media-llamada-margen-bitcoin",
+    "titulo": "Trump Media envía USD 25 millones por una llamada de margen en su préstamo con bitcoin",
+    "texto": "⚠️ Trump Media habría transferido USD 25 millones para cubrir una llamada de margen de Blockchain.com sobre su préstamo de USD 200 millones con bitcoin como garantía, según Reuters. El préstamo se firmó días antes de la caída del bitcoin.",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan"
+    }
+  }
+]
