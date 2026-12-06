@@ -19,23 +19,6 @@
         "caption": "El banco central de Irán restringió los retiros bancarios en línea de ocho exchanges de cripto hasta el martes 8 de diciembre, con el rial en 3,032 millones por dólar.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Irán #stablecoins #USDT #criptomonedas #exchanges"
       },
       {
-        "id": "2026-12-06-bitcoin-rebota-47000-tras-minimo-40880",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-06T21:10:00.000Z",
-        "encolado": "2026-12-06T21:08:07.860Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-06-bitcoin-rebota-47000-tras-minimo-40880/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-06-bitcoin-rebota-47000-tras-minimo-40880/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-06-bitcoin-rebota-47000-tras-minimo-40880/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-06-bitcoin-rebota-47000-tras-minimo-40880/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-06-bitcoin-rebota-47000-tras-minimo-40880/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-06-bitcoin-rebota-47000-tras-minimo-40880/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-06-bitcoin-rebota-47000-tras-minimo-40880/07.jpg"
-        ],
-        "caption": "Bitcoin rebotó hasta cerca de USD 47.250 un día después de tocar USD 40.880, su nivel más bajo desde enero de 2024.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Bitcoin #criptomonedas #BTC #mercado"
-      },
-      {
         "id": "2026-12-06-ethereum-bn254-tornado-cash-retiros",
         "lang": "es",
         "prioridad": 2,
@@ -71,6 +54,12 @@
         "fecha": "2026-12-05",
         "mediaId": "18228509005355982",
         "publicadoEn": "2026-12-05T22:49:50.662Z"
+      },
+      {
+        "id": "2026-12-06-bitcoin-rebota-47000-tras-minimo-40880",
+        "fecha": "2026-12-06",
+        "mediaId": "17958812535328827",
+        "publicadoEn": "2026-12-06T21:16:03.199Z"
       }
     ],
     "descartados": [
@@ -93,23 +82,6 @@
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-04-bitcoin-bajo-50000-primera-vez-desde-2024",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-04T21:00:00.000Z",
-        "encolado": "2026-12-04T21:07:38.044Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-04-bitcoin-bajo-50000-primera-vez-desde-2024/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-04-bitcoin-bajo-50000-primera-vez-desde-2024/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-04-bitcoin-bajo-50000-primera-vez-desde-2024/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-04-bitcoin-bajo-50000-primera-vez-desde-2024/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-04-bitcoin-bajo-50000-primera-vez-desde-2024/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-04-bitcoin-bajo-50000-primera-vez-desde-2024/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-04-bitcoin-bajo-50000-primera-vez-desde-2024/07.jpg"
-        ],
-        "caption": "Bitcoin fell below $50,000 for the first time since 2024 and is down about 17% this week.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Bitcoin #crypto #markets #Fed"
-      },
       {
         "id": "2026-12-05-bitcoin-flash-crash-42000",
         "lang": "en",
@@ -200,28 +172,16 @@
         "id": "2026-12-04-etf-bitcoin-salidas-716-millones-capitulacion",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-06"
+      },
+      {
+        "id": "2026-12-04-bitcoin-bajo-50000-primera-vez-desde-2024",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-06"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-04-bitcoin-bajo-50000-primera-vez-desde-2024",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-04T21:00:00.000Z",
-        "encolado": "2026-12-04T21:07:38.045Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-04-bitcoin-bajo-50000-primera-vez-desde-2024/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-04-bitcoin-bajo-50000-primera-vez-desde-2024/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-04-bitcoin-bajo-50000-primera-vez-desde-2024/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-04-bitcoin-bajo-50000-primera-vez-desde-2024/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-04-bitcoin-bajo-50000-primera-vez-desde-2024/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-04-bitcoin-bajo-50000-primera-vez-desde-2024/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-04-bitcoin-bajo-50000-primera-vez-desde-2024/07.jpg"
-        ],
-        "caption": "O bitcoin caiu abaixo de US$ 50.000 pela primeira vez desde 2024 e acumula queda de cerca de 17% na semana.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Bitcoin #cripto #mercado #Fed"
-      },
       {
         "id": "2026-12-05-bitcoin-flash-crash-42000",
         "lang": "pt",
@@ -310,6 +270,11 @@
       },
       {
         "id": "2026-12-04-etf-bitcoin-salidas-716-millones-capitulacion",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-06"
+      },
+      {
+        "id": "2026-12-04-bitcoin-bajo-50000-primera-vez-desde-2024",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-06"
       }
