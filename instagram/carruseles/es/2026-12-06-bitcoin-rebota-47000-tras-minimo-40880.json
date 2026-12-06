@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin rebota sobre USD 47.000 un día después de rozar los USD 40.000" },
+    { "tipo": "pasó", "texto": "Subió hasta unos USD 47.250 este domingo y cortó una caída de cuatro días de casi 30%. El sábado había tocado cerca de USD 40.880, su nivel más bajo desde enero de 2024." },
+    { "tipo": "pasó", "texto": "Los compradores volvieron tras un comunicado de Anthropic y OpenAI: las debilidades que hallaron en parte de la criptografía de internet \"no son una amenaza inmediata\"." },
+    { "tipo": "dato", "cifra": "USD 636 M", "pie": "Liquidaciones de préstamos respaldados en bitcoin en siete días, el mayor registro desde 2020." },
+    { "tipo": "importa", "texto": "Un rebote de un día podría no cambiar el cuadro de fondo: el precio sigue lejos del récord de octubre de 2025. Quien usa crédito cripto para obtener dólares podría notar cuán rápido se disparan las liquidaciones." },
+    { "tipo": "mirar", "texto": "La decisión de la Fed del miércoles, con un alza de 0,25 puntos esperada, y los flujos de los ETF del lunes." }
+  ],
+  "caption": "Bitcoin rebotó hasta cerca de USD 47.250 un día después de tocar USD 40.880, su nivel más bajo desde enero de 2024.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Bitcoin", "#criptomonedas", "#BTC", "#mercado"]
+}

@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin rebounds above $47,000 a day after flirting with $40,000" },
+    { "tipo": "pasó", "texto": "It rose as high as about $47,250 on Sunday, halting a four-day slide of nearly 30%. On Saturday it had touched about $40,880, its weakest since January 2024." },
+    { "tipo": "pasó", "texto": "Buyers returned after Anthropic and OpenAI said weaknesses their AI models found in some internet cryptography \"aren't an immediate threat to the public.\"" },
+    { "tipo": "dato", "cifra": "$636M", "pie": "Liquidations of bitcoin-backed loans in seven days, the largest since 2020." },
+    { "tipo": "importa", "texto": "A one-day bounce might not change the bigger picture: the price is still far from October 2025's record. Those using crypto loans to get dollars may notice how fast liquidations multiply." },
+    { "tipo": "mirar", "texto": "The Fed's decision on Wednesday, with a quarter-point hike expected, and Monday's ETF flows." }
+  ],
+  "caption": "Bitcoin rebounded to about $47,250 a day after touching $40,880, its weakest level since January 2024.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Bitcoin", "#crypto", "#BTC", "#LatinAmerica"]
+}

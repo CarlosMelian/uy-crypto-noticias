@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Ethereum", "titulo": "La Fundación Ethereum dice que BN254, la criptografía de Tornado Cash, ya no es segura" },
+    { "tipo": "pasó", "texto": "BN254 \"debe tratarse ahora como insegura, incluso frente a atacantes clásicos, no cuánticos\", según los investigadores Justin Drake y Antonio Sanso." },
+    { "tipo": "pasó", "texto": "Piden a los usuarios de Tornado Cash retirar sus fondos con calma en las próximas semanas. Quien tiene ETH en una billetera común no debe hacer nada." },
+    { "tipo": "dato", "cifra": "306.483 ETH", "pie": "En los cuatro pools de Tornado Cash, cerca de USD 444 millones, según The Block." },
+    { "tipo": "importa", "texto": "La mayoría de los usuarios de la región mantiene su ETH en exchanges o billeteras comunes, no afectadas. Podrían aparecer estafas que se hagan pasar por servicios de rescate." },
+    { "tipo": "mirar", "texto": "Si Railgun y Privacy Pools publican actualizaciones y cuánto sale de Tornado Cash." }
+  ],
+  "caption": "La Fundación Ethereum advirtió que BN254, la curva que usan Tornado Cash y otras herramientas de privacidad, ya no es segura, y pidió retirar fondos con calma.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Ethereum", "#TornadoCash", "#criptografía", "#ETH"]
+}
