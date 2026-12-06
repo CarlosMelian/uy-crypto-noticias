@@ -1,6 +1,24 @@
 {
   "uycryptonoticias": {
-    "pendientes": [],
+    "pendientes": [
+      {
+        "id": "2026-12-05-iran-limita-retiros-exchanges-cripto",
+        "lang": "es",
+        "prioridad": 2,
+        "fechaNota": "2026-12-05T21:20:00.000Z",
+        "encolado": "2026-12-06T12:06:50.010Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/es/2026-12-05-iran-limita-retiros-exchanges-cripto/01.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-05-iran-limita-retiros-exchanges-cripto/02.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-05-iran-limita-retiros-exchanges-cripto/03.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-05-iran-limita-retiros-exchanges-cripto/04.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-05-iran-limita-retiros-exchanges-cripto/05.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-05-iran-limita-retiros-exchanges-cripto/06.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-05-iran-limita-retiros-exchanges-cripto/07.jpg"
+        ],
+        "caption": "El banco central de Irán restringió los retiros bancarios en línea de ocho exchanges de cripto hasta el martes 8 de diciembre, con el rial en 3,032 millones por dólar.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Irán #stablecoins #USDT #criptomonedas #exchanges"
+      }
+    ],
     "publicados": [
       {
         "id": "2026-12-03-bitcoin-cae-alerta-nsa-criptografia-cuantica",
@@ -74,6 +92,23 @@
           "https://uycryptonews.com/instagram/en/2026-12-05-bitcoin-flash-crash-42000/07.jpg"
         ],
         "caption": "Bitcoin fell about 13% in roughly 35 minutes on Friday and touched around $42,000, with more than $3.6 billion in positions liquidated in 24 hours.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Bitcoin #crypto #markets #liquidations"
+      },
+      {
+        "id": "2026-12-05-iran-limita-retiros-exchanges-cripto",
+        "lang": "en",
+        "prioridad": 2,
+        "fechaNota": "2026-12-05T21:20:00.000Z",
+        "encolado": "2026-12-06T12:06:50.012Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/en/2026-12-05-iran-limita-retiros-exchanges-cripto/01.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-05-iran-limita-retiros-exchanges-cripto/02.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-05-iran-limita-retiros-exchanges-cripto/03.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-05-iran-limita-retiros-exchanges-cripto/04.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-05-iran-limita-retiros-exchanges-cripto/05.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-05-iran-limita-retiros-exchanges-cripto/06.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-05-iran-limita-retiros-exchanges-cripto/07.jpg"
+        ],
+        "caption": "Iran's central bank restricted online bank withdrawals at eight crypto exchanges until Tuesday, December 8, with the rial at 3.032 million per dollar.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Iran #stablecoins #USDT #crypto #exchanges"
       }
     ],
     "publicados": [],
@@ -135,6 +170,23 @@
           "https://uycryptonews.com/instagram/pt/2026-12-05-bitcoin-flash-crash-42000/07.jpg"
         ],
         "caption": "O bitcoin caiu cerca de 13% em aproximadamente 35 minutos na sexta e chegou perto de US$ 42.000, com mais de US$ 3,6 bilhões em posições liquidadas em 24 horas.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Bitcoin #criptomoedas #mercado #liquidacoes"
+      },
+      {
+        "id": "2026-12-05-iran-limita-retiros-exchanges-cripto",
+        "lang": "pt",
+        "prioridad": 2,
+        "fechaNota": "2026-12-05T21:20:00.000Z",
+        "encolado": "2026-12-06T12:06:50.012Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/pt/2026-12-05-iran-limita-retiros-exchanges-cripto/01.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-05-iran-limita-retiros-exchanges-cripto/02.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-05-iran-limita-retiros-exchanges-cripto/03.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-05-iran-limita-retiros-exchanges-cripto/04.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-05-iran-limita-retiros-exchanges-cripto/05.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-05-iran-limita-retiros-exchanges-cripto/06.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-05-iran-limita-retiros-exchanges-cripto/07.jpg"
+        ],
+        "caption": "O banco central do Irã restringiu os saques bancários online de oito corretoras de cripto até terça, 8 de dezembro, com o rial a 3,032 milhões por dólar.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Irã #stablecoins #USDT #criptomoedas #corretoras"
       }
     ],
     "publicados": [],

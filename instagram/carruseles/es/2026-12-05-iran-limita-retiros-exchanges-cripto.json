@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Irán", "titulo": "Irán restringe los retiros bancarios de ocho exchanges de cripto" },
+    { "tipo": "pasó", "texto": "El banco central limita los retiros en línea de ocho plataformas desde el sábado 5 hasta el mediodía del martes 8. Citó violaciones regulatorias, sin precisar cuáles." },
+    { "tipo": "pasó", "texto": "AbanTether dijo que los depósitos y retiros en rials seguirían disponibles, aunque con posibles demoras. El dólar cotizó a 3,032 millones de rials el viernes." },
+    { "tipo": "dato", "cifra": "74,5%", "pie": "Inflación anual de Irán el mes pasado, frente a 88,7% en octubre." },
+    { "tipo": "importa", "texto": "Quien vive con inflación alta y controles cambiarios podría reconocerlo: las stablecoins sirven de refugio, pero su paso a moneda local depende de bancos y reguladores." },
+    { "tipo": "mirar", "texto": "Si las restricciones siguen más allá del martes y si el banco central explica el motivo." }
+  ],
+  "caption": "El banco central de Irán restringió los retiros bancarios en línea de ocho exchanges de cripto hasta el martes 8 de diciembre, con el rial en 3,032 millones por dólar.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Irán", "#stablecoins", "#USDT", "#criptomonedas", "#exchanges"]
+}

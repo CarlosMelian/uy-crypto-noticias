@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Iran", "titulo": "Iran restricts bank withdrawals at eight crypto exchanges" },
+    { "tipo": "pasó", "texto": "The central bank is limiting online withdrawals at eight platforms from Saturday the 5th until noon Tuesday the 8th. It cited regulatory violations without saying which." },
+    { "tipo": "pasó", "texto": "AbanTether said rial deposits and withdrawals would stay available, with possible delays. The dollar traded at 3.032 million rials on Friday." },
+    { "tipo": "dato", "cifra": "74.5%", "pie": "Iran's annual inflation last month, down from 88.7% in October." },
+    { "tipo": "importa", "texto": "Anyone living with high inflation and currency controls may recognize this: stablecoins work as a refuge, but cashing out to local currency depends on banks and regulators." },
+    { "tipo": "mirar", "texto": "Whether the restrictions last beyond Tuesday and whether the central bank explains why." }
+  ],
+  "caption": "Iran's central bank restricted online bank withdrawals at eight crypto exchanges until Tuesday, December 8, with the rial at 3.032 million per dollar.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Iran", "#stablecoins", "#USDT", "#crypto", "#exchanges"]
+}
