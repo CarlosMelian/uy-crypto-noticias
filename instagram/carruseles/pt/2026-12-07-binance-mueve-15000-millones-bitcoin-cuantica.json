@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Binance", "titulo": "Binance move cerca de US$ 15 bilhões em bitcoin para endereços mais seguros" },
+    { "tipo": "pasó", "texto": "A Binance transferiu cerca de 340.525 BTC para oito novos endereços cuja chave pública nunca apareceu na rede, segundo a Galaxy Research." },
+    { "tipo": "pasó", "texto": "A corretora diz que é uma medida preventiva contra o risco quântico e que depósitos, saques e saldos não são afetados." },
+    { "tipo": "dato", "cifra": "US$ 15 bi", "pie": "Bitcoin movido pela Binance para novos endereços." },
+    { "tipo": "importa", "texto": "Para quem guarda economias em uma corretora, poderia ser um sinal de que o risco quântico já é tratado como tema de segurança atual. Qualquer pedido de chaves em nome da Binance seria golpe." },
+    { "tipo": "mirar", "texto": "A Binance atualizará sua prova de reservas ao final e os desenvolvedores do Bitcoin prometem propostas para janeiro." }
+  ],
+  "caption": "A Binance moveu cerca de 340.525 BTC (perto de US$ 15 bilhões) para oito novos endereços como medida preventiva contra o risco quântico, segundo a Galaxy Research.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#Binance", "#Bitcoin", "#segurança", "#criptomoedas"]
+}

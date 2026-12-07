@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Binance", "titulo": "Binance moves about $15 billion in bitcoin to safer addresses" },
+    { "tipo": "pasó", "texto": "Binance moved about 340,525 BTC into eight new addresses whose public keys have never appeared on-chain, according to Galaxy Research." },
+    { "tipo": "pasó", "texto": "The exchange calls it a precaution against quantum risk and says deposits, withdrawals and balances are unaffected." },
+    { "tipo": "dato", "cifra": "$15B", "pie": "Bitcoin moved by Binance to new addresses." },
+    { "tipo": "importa", "texto": "For anyone keeping savings on an exchange, it might signal that quantum risk is now treated as a present security issue. Any request for keys in Binance's name would be a scam." },
+    { "tipo": "mirar", "texto": "Binance will update its proof of reserves when done, and Bitcoin developers promise proposals by January." }
+  ],
+  "caption": "Binance moved about 340,525 BTC (close to $15 billion) into eight new addresses as a precaution against quantum risk, according to Galaxy Research.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Binance", "#Bitcoin", "#security", "#crypto"]
+}
