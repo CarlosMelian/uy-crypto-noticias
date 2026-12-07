@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "ETF", "titulo": "Los ETF de bitcoin cierran su segunda peor semana: salen USD 1.800 millones" },
+    { "tipo": "pasó", "texto": "Los ETF de bitcoin al contado de EE. UU. tuvieron salidas netas por USD 1.800 millones, solo detrás de la última semana de febrero de 2025 (USD 2.600 millones)." },
+    { "tipo": "pasó", "texto": "IBIT, de BlackRock, concentró USD 1.540 millones. Los ETF de ether suman diez semanas seguidas de salidas." },
+    { "tipo": "dato", "cifra": "USD 1.800 M", "pie": "Salidas netas semanales de los ETF de bitcoin al contado." },
+    { "tipo": "importa", "texto": "Para quien usa bitcoin como reserva frente a la inflación o la devaluación, una racha de salidas como esta podría indicar un período de mayor volatilidad." },
+    { "tipo": "mirar", "texto": "Si las salidas continúan la próxima semana o se estabilizan tras el rebote del fin de semana." }
+  ],
+  "caption": "Los ETF de bitcoin al contado de EE. UU. perdieron USD 1.800 millones en la semana, la segunda peor salida desde que existen.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#ETF", "#Bitcoin", "#BlackRock", "#criptomonedas"]
+}

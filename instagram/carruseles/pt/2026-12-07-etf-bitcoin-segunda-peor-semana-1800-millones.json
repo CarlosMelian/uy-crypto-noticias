@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "ETFs", "titulo": "ETFs de bitcoin fecham a segunda pior semana: saem US$ 1,8 bilhão" },
+    { "tipo": "pasó", "texto": "Os ETFs de bitcoin à vista dos EUA tiveram saídas líquidas de US$ 1,8 bilhão, atrás só da última semana de fevereiro de 2025 (US$ 2,6 bilhões)." },
+    { "tipo": "pasó", "texto": "O IBIT, da BlackRock, concentrou US$ 1,54 bilhão. Os ETFs de ether somam dez semanas seguidas de saídas." },
+    { "tipo": "dato", "cifra": "US$ 1,8 bi", "pie": "Saídas líquidas semanais dos ETFs de bitcoin à vista." },
+    { "tipo": "importa", "texto": "Para quem na região usa o bitcoin como proteção contra a inflação ou a desvalorização, uma sequência de saídas como esta poderia indicar maior volatilidade." },
+    { "tipo": "mirar", "texto": "Se as saídas continuam na próxima semana ou se estabilizam após o rebote do fim de semana." }
+  ],
+  "caption": "Os ETFs de bitcoin à vista dos EUA perderam US$ 1,8 bilhão na semana, a segunda maior saída já registrada.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#ETFBitcoin", "#Bitcoin", "#BlackRock", "#criptomoedas"]
+}

@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "ETFs", "titulo": "Bitcoin ETFs close their second-worst week: $1.8 billion flows out" },
+    { "tipo": "pasó", "texto": "U.S. spot bitcoin ETFs saw net outflows of $1.8 billion, behind only the last week of February 2025 ($2.6 billion)." },
+    { "tipo": "pasó", "texto": "BlackRock's IBIT accounted for $1.54 billion. Ether ETFs have now posted ten straight weeks of outflows." },
+    { "tipo": "dato", "cifra": "$1.8 B", "pie": "Weekly net outflows from spot bitcoin ETFs." },
+    { "tipo": "importa", "texto": "For people in Latin America who use bitcoin as a hedge against inflation or devaluation, a streak of outflows like this could point to higher price volatility." },
+    { "tipo": "mirar", "texto": "Whether outflows continue next week or stabilize after the weekend rebound." }
+  ],
+  "caption": "U.S. spot bitcoin ETFs lost $1.8 billion last week, the second-largest weekly outflow on record.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#BitcoinETF", "#Bitcoin", "#BlackRock", "#crypto"]
+}
