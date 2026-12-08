@@ -83,40 +83,6 @@
   "uycryptonews": {
     "pendientes": [
       {
-        "id": "2026-12-06-bitcoin-rebota-47000-tras-minimo-40880",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-06T21:10:00.000Z",
-        "encolado": "2026-12-06T21:08:07.862Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-06-bitcoin-rebota-47000-tras-minimo-40880/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-06-bitcoin-rebota-47000-tras-minimo-40880/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-06-bitcoin-rebota-47000-tras-minimo-40880/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-06-bitcoin-rebota-47000-tras-minimo-40880/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-06-bitcoin-rebota-47000-tras-minimo-40880/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-06-bitcoin-rebota-47000-tras-minimo-40880/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-06-bitcoin-rebota-47000-tras-minimo-40880/07.jpg"
-        ],
-        "caption": "Bitcoin rebounded to about $47,250 a day after touching $40,880, its weakest level since January 2024.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Bitcoin #crypto #BTC #LatinAmerica"
-      },
-      {
-        "id": "2026-12-06-ethereum-bn254-tornado-cash-retiros",
-        "lang": "en",
-        "prioridad": 2,
-        "fechaNota": "2026-12-06T21:15:00.000Z",
-        "encolado": "2026-12-06T21:08:07.931Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-06-ethereum-bn254-tornado-cash-retiros/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-06-ethereum-bn254-tornado-cash-retiros/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-06-ethereum-bn254-tornado-cash-retiros/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-06-ethereum-bn254-tornado-cash-retiros/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-06-ethereum-bn254-tornado-cash-retiros/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-06-ethereum-bn254-tornado-cash-retiros/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-06-ethereum-bn254-tornado-cash-retiros/07.jpg"
-        ],
-        "caption": "The Ethereum Foundation warned that BN254, the curve used by Tornado Cash and other privacy tools, is no longer secure, and urged calm withdrawals.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Ethereum #TornadoCash #cryptography #ETH"
-      },
-      {
         "id": "2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones",
         "lang": "en",
         "prioridad": 2,
@@ -187,45 +153,21 @@
         "id": "2026-12-05-iran-limita-retiros-exchanges-cripto",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-07"
+      },
+      {
+        "id": "2026-12-06-bitcoin-rebota-47000-tras-minimo-40880",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-08"
+      },
+      {
+        "id": "2026-12-06-ethereum-bn254-tornado-cash-retiros",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-08"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-06-bitcoin-rebota-47000-tras-minimo-40880",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-06T21:10:00.000Z",
-        "encolado": "2026-12-06T21:08:07.863Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-06-bitcoin-rebota-47000-tras-minimo-40880/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-06-bitcoin-rebota-47000-tras-minimo-40880/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-06-bitcoin-rebota-47000-tras-minimo-40880/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-06-bitcoin-rebota-47000-tras-minimo-40880/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-06-bitcoin-rebota-47000-tras-minimo-40880/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-06-bitcoin-rebota-47000-tras-minimo-40880/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-06-bitcoin-rebota-47000-tras-minimo-40880/07.jpg"
-        ],
-        "caption": "O bitcoin subiu até cerca de US$ 47.250 um dia depois de tocar US$ 40.880, o menor nível desde janeiro de 2024.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Bitcoin #criptomoedas #BTC #mercado"
-      },
-      {
-        "id": "2026-12-06-ethereum-bn254-tornado-cash-retiros",
-        "lang": "pt",
-        "prioridad": 2,
-        "fechaNota": "2026-12-06T21:15:00.000Z",
-        "encolado": "2026-12-06T21:08:07.932Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-06-ethereum-bn254-tornado-cash-retiros/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-06-ethereum-bn254-tornado-cash-retiros/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-06-ethereum-bn254-tornado-cash-retiros/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-06-ethereum-bn254-tornado-cash-retiros/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-06-ethereum-bn254-tornado-cash-retiros/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-06-ethereum-bn254-tornado-cash-retiros/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-06-ethereum-bn254-tornado-cash-retiros/07.jpg"
-        ],
-        "caption": "A Fundação Ethereum alertou que a BN254, curva usada pela Tornado Cash e outras ferramentas de privacidade, já não é segura, e pediu saques com calma.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Ethereum #TornadoCash #criptografia #ETH"
-      },
       {
         "id": "2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones",
         "lang": "pt",
@@ -297,6 +239,16 @@
         "id": "2026-12-05-iran-limita-retiros-exchanges-cripto",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-07"
+      },
+      {
+        "id": "2026-12-06-bitcoin-rebota-47000-tras-minimo-40880",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-08"
+      },
+      {
+        "id": "2026-12-06-ethereum-bn254-tornado-cash-retiros",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-08"
       }
     ]
   }
