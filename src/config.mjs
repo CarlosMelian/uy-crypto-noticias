@@ -5,9 +5,9 @@ export const SITIO = {
     "Noticias de criptomonedas explicadas para Latinoamérica: qué pasó y por qué te importa.",
   idioma: "es",
   telegram: "https://t.me/uycryptonoticias", // cambiar por el link real del canal
-  // Instagram: una cuenta por idioma (ver scripts/instagram/cuentas.mjs). Se enlazan cuando existan.
+  // Instagram en español (las cuentas en/pt están en standby: se enlazan cuando existan).
   // @uycryptomonedas es un proyecto independiente: no se enlaza desde acá.
-  instagram: null,
+  instagram: "https://www.instagram.com/uycryptonoticias/",
 };
 
 /** Arma una URL interna respetando el base path (GitHub Pages sin dominio propio). */
