@@ -1,0 +1,12 @@
+---
+// Páginas fijas en en: Acerca de, Política editorial, Contacto y Archivo (slugs en src/i18n.mjs).
+import Pagina from "../../components/Pagina.astro";
+import Archivo from "../../components/Archivo.astro";
+import { TEXTOS } from "../../i18n.mjs";
+
+export function getStaticPaths() {
+  return Object.entries(TEXTOS.en.paginas).map(([clave, { slug }]) => ({ params: { pagina: slug }, props: { clave } }));
+}
+const { clave } = Astro.props;
+---
+{clave === "archivo" ? <Archivo lang="en" /> : <Pagina lang="en" clave={clave} />}

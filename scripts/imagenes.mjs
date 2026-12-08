@@ -3,6 +3,7 @@
 // (<id>-en.png, <id>-grafico-pt.png…). La portada con ilustración es una sola para los tres idiomas.
 //   public/notas/<id>.png          tarjeta de marca, para la web y la vista previa de los links
 //   public/notas/<id>-grafico.png  gráfico de precio de 30 días, solo si la nota tiene `grafico: "<moneda>"`
+//   public/marca.png               tarjeta de marca para compartir la portada y las páginas fijas (marca-en.png, marca-pt.png)
 //   public/notas/<id>-portada.png  imagen de la nota en la portada de la web: la ilustración de ilustraciones/<id>.svg
 //                                  (ver scripts/ilustraciones.mjs) o, si no hay, el tema en grande (y la línea de precio si hay gráfico)
 // Solo crea las que faltan: una imagen ya generada no cambia más (las que llevan precio quedan "congeladas" al día de la nota).
@@ -25,16 +26,19 @@ const IDIOMAS = {
     dir: DIR_NOTAS, sufijo: "", intl: "es", dolar: "USD ", nombre: "Uy Crypto Noticias",
     lema: "Noticias cripto explicadas para Latinoamérica", periodo: "últimos 30 días",
     maximo: "máx.", minimo: "mín.", datos: (f) => `Datos de CoinGecko al ${f}`,
+    marca: { etiquetas: ["Qué pasó y por qué te importa"], titulo: "Noticias de bitcoin y criptomonedas para Latinoamérica" },
   },
   en: {
     dir: path.join(RAIZ, "src", "content", "en"), sufijo: "-en", intl: "en-US", dolar: "$", nombre: "Uy Crypto News",
     lema: "Latin American crypto news, explained", periodo: "last 30 days",
     maximo: "high", minimo: "low", datos: (f) => `Data: CoinGecko, as of ${f}`,
+    marca: { etiquetas: ["What happened and why it matters"], titulo: "Bitcoin and crypto news from Latin America" },
   },
   pt: {
     dir: path.join(RAIZ, "src", "content", "pt"), sufijo: "-pt", intl: "pt-BR", dolar: "US$ ", nombre: "Uy Crypto Notícias",
     lema: "Notícias cripto explicadas para a América Latina", periodo: "últimos 30 dias",
     maximo: "máx.", minimo: "mín.", datos: (f) => `Dados da CoinGecko em ${f}`,
+    marca: { etiquetas: ["O que aconteceu e por que importa"], titulo: "Notícias de bitcoin e criptomoedas na América Latina" },
   },
 };
 const W = 1200;
@@ -321,6 +325,15 @@ for (const archivo of notas) {
       console.log(`✓ portada ${nombre(`${id}-portada`)}`);
       creadas++;
     }
+  }
+}
+// La tarjeta de marca de cada idioma (portada y páginas fijas, al compartir el link).
+for (const idioma of Object.values(IDIOMAS)) {
+  const marca = path.join(RAIZ, "public", `marca${idioma.sufijo}.png`);
+  if (rehacer || !(await existe(marca))) {
+    await sharp(Buffer.from(svgTarjeta(idioma.marca, idioma))).png().toFile(marca);
+    console.log(`✓ marca marca${idioma.sufijo}.png`);
+    creadas++;
   }
 }
 console.log(`${creadas} imagen(es) nueva(s).`);

@@ -1,0 +1,49 @@
+---
+// Archivo de un idioma: todas las notas, agrupadas por mes. La portada muestra solo las últimas.
+import { getCollection } from "astro:content";
+import Base from "../layouts/Base.astro";
+import { IDIOMAS, TEXTOS, rutaNota, rutaPagina } from "../i18n.mjs";
+
+const { lang = "es" } = Astro.props;
+const t = TEXTOS[lang];
+const notas = (await getCollection(t.coleccion)).sort((a, b) => b.data.fecha.getTime() - a.data.fecha.getTime());
+const mes = new Intl.DateTimeFormat(t.intl, { month: "long", year: "numeric", timeZone: "UTC" });
+const dia = new Intl.DateTimeFormat(t.intl, { day: "numeric", month: "short", timeZone: "UTC" });
+const meses = [];
+for (const nota of notas) {
+  const nombre = mes.format(nota.data.fecha);
+  if (meses.at(-1)?.nombre !== nombre) meses.push({ nombre: nombre.charAt(0).toUpperCase() + nombre.slice(1), notas: [] });
+  meses.at(-1).notas.push(nota);
+}
+const titulo = t.paginas.archivo.nombre;
+const alternativas = Object.fromEntries(IDIOMAS.map((l) => [l, rutaPagina(l, "archivo")]));
+---
+<Base lang={lang} titulo={titulo} descripcion={`${titulo}: ${t.descripcion}`} alternativas={alternativas}>
+  <section class="archivo">
+    <h1>{titulo}</h1>
+    {meses.map((m) => (
+      <section>
+        <h2>{m.nombre}</h2>
+        <ol>
+          {m.notas.map((n) => (
+            <li>
+              <time class="fecha" datetime={n.data.fecha.toISOString()}>{dia.format(n.data.fecha)}</time>
+              <a href={rutaNota(lang, n.id)}>{n.data.titulo}</a>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))}
+  </section>
+</Base>
+
+<style>
+  .archivo { max-width: 680px; }
+  h1 { font-size: clamp(2rem, 5.4vw, 3.1rem); font-weight: 800; line-height: 1.05; letter-spacing: -0.03em; margin: 0 0 12px; }
+  h2 { font-size: 1.2rem; font-weight: 700; margin: 36px 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--linea); }
+  ol { list-style: none; margin: 0; padding: 0; }
+  li { display: grid; grid-template-columns: 5.5em 1fr; gap: 12px; padding: 8px 0; }
+  li a { font-family: var(--titulares); font-weight: 600; color: var(--tinta); text-decoration: none; line-height: 1.3; }
+  li a:hover { color: var(--azul); text-decoration: underline; }
+  .fecha { padding-top: 2px; }
+</style>

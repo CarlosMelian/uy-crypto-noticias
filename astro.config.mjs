@@ -21,6 +21,14 @@ for (const [lang, carpeta] of Object.entries(CARPETAS)) {
     notas[id].idiomas.add(lang);
   }
 }
+// Páginas fijas: el mismo slug que en src/i18n.mjs (TEXTOS[lang].paginas), por idioma.
+const PAGINAS = [
+  { es: "acerca", en: "about", pt: "sobre" },
+  { es: "politica-editorial", en: "editorial-policy", pt: "politica-editorial" },
+  { es: "contacto", en: "contact", pt: "contato" },
+  { es: "archivo", en: "archive", pt: "arquivo" },
+];
+const urlPagina = (lang, slug) => new URL(lang === "es" ? `/${slug}/` : `/${lang}/${slug}/`, site).href;
 const ultima = Object.values(notas).reduce((max, n) => (n.fecha > max ? n.fecha : max), new Date(0));
 
 function serializar(item) {
@@ -35,6 +43,9 @@ function serializar(item) {
     item.lastmod = ultima.toISOString();
     item.links = Object.entries(HREFLANG).map(([l, h]) => ({ lang: h, url: new URL(l === "es" ? "/" : `/${l}/`, site).href }));
   }
+  const fija = camino.match(/^\/(?:(en|pt)\/)?([^/]+)\/?$/);
+  const pagina = fija && PAGINAS.find((p) => p[fija[1] ?? "es"] === fija[2]);
+  if (pagina) item.links = Object.entries(HREFLANG).map(([l, h]) => ({ lang: h, url: urlPagina(l, pagina[l]) }));
   return item;
 }
 

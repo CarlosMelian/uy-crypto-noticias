@@ -10,6 +10,8 @@ const esquema = z.object({
   titulo: z.string(),
   resumen: z.string(),
   fecha: z.coerce.date(),
+  // Si la nota se corrige o se amplía después de publicada: la fecha de ese cambio (dateModified para Google).
+  actualizada: z.coerce.date().optional(),
   etiquetas: z.array(z.string()).default([]),
   // moneda para el gráfico de precio (bitcoin, ethereum, solana, xrp); ver scripts/imagenes.mjs
   grafico: z.enum(["bitcoin", "ethereum", "solana", "xrp"]).optional(),

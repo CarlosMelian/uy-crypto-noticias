@@ -6,6 +6,15 @@ export const IDIOMAS = ["es", "en", "pt"];
 
 export const TEXTOS = {
   es: {
+    tituloPortada: "Uy Crypto Noticias: bitcoin y criptomonedas en Latinoamérica",
+    actualizada: "Actualizada",
+    todas: "Ver todas las notas",
+    paginas: {
+      acerca: { slug: "acerca", nombre: "Acerca de" },
+      editorial: { slug: "politica-editorial", nombre: "Política editorial" },
+      contacto: { slug: "contacto", nombre: "Contacto" },
+      archivo: { slug: "archivo", nombre: "Archivo" },
+    },
     html: "es",
     og: "es_LA",
     intl: "es",
@@ -26,6 +35,15 @@ export const TEXTOS = {
     aviso: { texto: "Recibe cada noticia en Telegram apenas sale, y los resúmenes en Instagram.", boton: "Unirme al canal", enlace: "telegram", instagram: "Seguir en Instagram" },
   },
   en: {
+    tituloPortada: "Uy Crypto News: bitcoin and crypto news from Latin America",
+    actualizada: "Updated",
+    todas: "See all stories",
+    paginas: {
+      acerca: { slug: "about", nombre: "About" },
+      editorial: { slug: "editorial-policy", nombre: "Editorial policy" },
+      contacto: { slug: "contact", nombre: "Contact" },
+      archivo: { slug: "archive", nombre: "Archive" },
+    },
     html: "en",
     og: "en_US",
     intl: "en",
@@ -46,6 +64,15 @@ export const TEXTOS = {
     aviso: { texto: "Get every story as soon as it's out, by RSS.", boton: "Subscribe by RSS", enlace: "rss" },
   },
   pt: {
+    tituloPortada: "Uy Crypto Notícias: bitcoin e criptomoedas na América Latina",
+    actualizada: "Atualizada",
+    todas: "Ver todas as notícias",
+    paginas: {
+      acerca: { slug: "sobre", nombre: "Sobre" },
+      editorial: { slug: "politica-editorial", nombre: "Política editorial" },
+      contacto: { slug: "contato", nombre: "Contato" },
+      archivo: { slug: "arquivo", nombre: "Arquivo" },
+    },
     html: "pt-BR",
     og: "pt_BR",
     intl: "pt-BR",
@@ -76,6 +103,12 @@ export function rutaInicio(lang) {
 export function rutaNota(lang, id) {
   const prefijo = lang === "es" ? "" : `${lang}/`;
   return ruta(`${prefijo}${TEXTOS[lang].carpeta}/${id}/`);
+}
+
+/** URL de una página fija (acerca, editorial, contacto, archivo) en un idioma. */
+export function rutaPagina(lang, clave) {
+  const prefijo = lang === "es" ? "" : `${lang}/`;
+  return ruta(`${prefijo}${TEXTOS[lang].paginas[clave].slug}/`);
 }
 
 /** URL del RSS de un idioma. */

@@ -6,7 +6,9 @@ export const SITIO = {
   idioma: "es",
   telegram: "https://t.me/uycryptonoticias", // cambiar por el link real del canal
   // Instagram en español (las cuentas en/pt están en standby: se enlazan cuando existan).
-  // @uycryptomonedas es un proyecto independiente: no se enlaza desde acá.
+  // La empresa detrás del medio: se nombra en Acerca de y Contacto (src/paginas.mjs). La cuenta de Instagram
+  // @uycryptomonedas sigue siendo aparte: la rutina no publica ahí.
+  empresa: { nombre: "UyCryptomonedas", url: "https://uycryptomonedas.com/" },
   instagram: "https://www.instagram.com/uycryptonoticias/",
 };
 

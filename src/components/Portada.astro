@@ -4,14 +4,17 @@ import { getCollection } from "astro:content";
 import Base from "../layouts/Base.astro";
 import Aviso from "./Aviso.astro";
 import { ruta } from "../config.mjs";
-import { TEXTOS, rutaNota } from "../i18n.mjs";
+import { TEXTOS, rutaNota, rutaPagina } from "../i18n.mjs";
 
 // Portada de un idioma: la usan src/pages/index.astro, src/pages/en/index.astro y src/pages/pt/index.astro.
 const { lang = "es" } = Astro.props;
 const t = TEXTOS[lang];
-const notas = (await getCollection(t.coleccion)).sort(
+// Solo las últimas: el resto está en el archivo (src/components/Archivo.astro).
+const MAXIMO = 30;
+const todas = (await getCollection(t.coleccion)).sort(
   (a, b) => b.data.fecha.getTime() - a.data.fecha.getTime(),
 );
+const notas = todas.slice(0, MAXIMO);
 const zona = "UTC"; // el navegador las pasa a la hora local (ver Base.astro)
 const dia = new Intl.DateTimeFormat(t.intl, { weekday: "long", day: "numeric", month: "long", timeZone: zona });
 const hora = new Intl.DateTimeFormat(t.intl, { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: zona });
@@ -88,10 +91,15 @@ for (const nota of resto) {
     </section>
   ))}
 
+  {todas.length > MAXIMO && (
+    <p class="todas"><a href={rutaPagina(lang, "archivo")}>{t.todas} →</a></p>
+  )}
+
   <Aviso lang={lang} />
 </Base>
 
 <style>
+  .todas { margin: 40px 0 0; font-family: var(--titulares); font-weight: 700; font-size: 1.05rem; }
   .vacio { font-size: 1.15rem; max-width: 34em; }
 
   .principal {

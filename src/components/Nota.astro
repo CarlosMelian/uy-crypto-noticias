@@ -4,7 +4,7 @@ import { render } from "astro:content";
 import Base from "../layouts/Base.astro";
 import Aviso from "./Aviso.astro";
 import { ruta } from "../config.mjs";
-import { TEXTOS, rutaInicio, rutaNota, sufijo } from "../i18n.mjs";
+import { TEXTOS, rutaInicio, rutaNota, rutaPagina, sufijo } from "../i18n.mjs";
 
 // Página de una nota en un idioma: la usan las páginas [...id].astro de cada idioma (ver src/notas.mjs).
 const { lang = "es", nota, relacionadas, alternativas } = Astro.props;
@@ -20,6 +20,8 @@ const absoluta = (p) => new URL(p, Astro.site).href;
 const url = absoluta(rutaNota(lang, nota.id));
 const portadaNota = [`${nota.id}-portada-${lang}.png`, `${nota.id}-portada.png`].find((a) => fs.existsSync(`public/notas/${a}`));
 const fecha = nota.data.fecha.toISOString();
+const actualizada = nota.data.actualizada && nota.data.actualizada > nota.data.fecha ? nota.data.actualizada : undefined;
+const modificada = (actualizada ?? nota.data.fecha).toISOString();
 
 // Datos estructurados de la nota, para que Google la trate como noticia (Top stories, Discover, Google News).
 const articulo = {
@@ -31,9 +33,9 @@ const articulo = {
   description: nota.data.resumen,
   inLanguage: t.html,
   datePublished: fecha,
-  dateModified: fecha,
+  dateModified: modificada,
   image: [tarjeta, portadaNota && absoluta(ruta(`notas/${portadaNota}`)), grafico && absoluta(grafico)].filter(Boolean),
-  author: { "@id": absoluta(ruta("#organizacion")) },
+  author: { "@type": "Organization", name: TEXTOS.es.nombre, url: absoluta(rutaPagina(lang, "acerca")) },
   publisher: { "@id": absoluta(ruta("#organizacion")) },
   isPartOf: { "@id": absoluta(rutaInicio(lang) + "#sitio") },
   articleSection: nota.data.etiquetas[0],
@@ -58,7 +60,7 @@ const formato = new Intl.DateTimeFormat(t.intl, {
 <Base lang={lang} titulo={nota.data.titulo} descripcion={nota.data.resumen} imagen={tarjeta} imagenAlt={nota.data.titulo} tipo="article" alternativas={alternativas} datos={[articulo, migas]}>
   <Fragment slot="head">
     <meta property="article:published_time" content={fecha} />
-    <meta property="article:modified_time" content={fecha} />
+    <meta property="article:modified_time" content={modificada} />
     {nota.data.etiquetas[0] && <meta property="article:section" content={nota.data.etiquetas[0]} />}
     {nota.data.etiquetas.map((e) => <meta property="article:tag" content={e} />)}
   </Fragment>
@@ -70,6 +72,9 @@ const formato = new Intl.DateTimeFormat(t.intl, {
       <h1>{nota.data.titulo}</h1>
       <p class="bajada">{nota.data.resumen}</p>
       <time class="fecha" datetime={nota.data.fecha.toISOString()} data-formato="completa">{formato.format(nota.data.fecha)} UTC</time>
+      {actualizada && (
+        <p class="fecha actualizada">{t.actualizada}: <time datetime={modificada} data-formato="completa">{formato.format(actualizada)} UTC</time></p>
+      )}
     </header>
 
     {grafico && (
@@ -118,6 +123,7 @@ const formato = new Intl.DateTimeFormat(t.intl, {
     margin: 0 0 20px;
   }
   .bajada { font-size: 1.3rem; line-height: 1.5; margin: 0 0 18px; }
+  .actualizada { margin: 4px 0 0; }
   .encabezado { padding-bottom: 24px; border-bottom: 1px solid var(--linea); margin-bottom: 32px; }
 
   .grafico { margin: 0 0 32px; }

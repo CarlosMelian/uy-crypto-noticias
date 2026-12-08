@@ -76,6 +76,7 @@ telegram: "Texto para el canal: 2 a 4 líneas, 1 o 2 emojis como mucho. Sin link
 
 - `grafico` (opcional, va después de `telegram`): `grafico: "bitcoin"`. Ponlo **solo** cuando la noticia trata sobre el precio de esa moneda (una suba o caída fuerte, un piso, un récord); así la nota sale con un gráfico de 30 días en la web y en Telegram. Valores posibles: `"bitcoin"`, `"ethereum"`, `"solana"`, `"xrp"`. En las demás notas no lo pongas. La tarjeta y el gráfico los genera GitHub Actions; tú solo dibujas la ilustración (paso 4b).
 - `fecha`: la hora actual en UTC, en formato ISO.
+- `actualizada` (opcional, va después de `fecha`): si una nota ya publicada se corrige o se amplía con un dato de fondo, agrega la hora UTC del cambio (`actualizada: 2026-12-08T14:00:00.000Z`) en los tres idiomas. La nota muestra "Actualizada" y Google ve la fecha. Una errata menor no lo necesita.
 - `etiquetas`: de 1 a 4, solo temas, países o entidades que aparecen en la nota. Si la noticia es de un país, el país va como etiqueta. El orden importa: si la nota se queda sin ilustración, la primera etiqueta que no sea genérica (Bitcoin, Ethereum, Cripto, Criptomonedas, Mercado) es la palabra que sale en grande en su imagen de portada, así que pon primero la más específica y corta ("Argentina", "Binance", "Stablecoins").
 - `fuentes`: el `nombre` tal como figura en el candidato y la `url` exacta del candidato.
 - Cuerpo: de 250 a 450 palabras. La sección *Qué mirar ahora* es opcional. No pongas la lista de fuentes en el cuerpo: la web la agrega sola.
