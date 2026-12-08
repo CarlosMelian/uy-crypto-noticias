@@ -1,0 +1,38 @@
+{
+  "prioridad": 3,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Fed",
+      "titulo": "The Fed decides tomorrow, with a rate hike already priced in"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "The Fed will announce its rate decision on Wednesday, December 9. Markets expect a 0.25-point hike, from 3.75%–4.00% to 4.00%–4.25%."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "CME FedWatch gave that hike a 94.9% probability as of December 7. Bitcoin hovers near $47,000 after nearing $40,800."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "94.9%",
+      "pie": "Probability of a hike, per CME FedWatch."
+    },
+    {
+      "tipo": "importa",
+      "texto": "Higher U.S. rates could strengthen the dollar against Latin American currencies and make dollar deposits more attractive than risk assets like bitcoin."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Kevin Warsh's press conference and the Fed's new rate projections."
+    }
+  ],
+  "caption": "The Fed announces its rate decision tomorrow and markets treat a 0.25-point hike as nearly certain. Bitcoin hovers near $47,000.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": [
+    "#Fed",
+    "#Bitcoin",
+    "#interestrates",
+    "#crypto"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "prioridad": 3,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Fed",
+      "titulo": "Fed decide amanhã com alta de juros já precificada"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "O Fed anuncia na quarta-feira, 9 de dezembro, sua decisão sobre os juros. O mercado espera alta de 0,25 ponto, de 3,75%–4,00% para 4,00%–4,25%."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Segundo o CME FedWatch, essa alta tinha 94,9% de probabilidade em 7 de dezembro. O bitcoin ronda US$ 47 mil após chegar perto de US$ 40.800."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "94,9%",
+      "pie": "Probabilidade de alta, segundo o CME FedWatch."
+    },
+    {
+      "tipo": "importa",
+      "texto": "Juros mais altos nos EUA poderiam fortalecer o dólar frente às moedas da região e tornar depósitos em dólar mais atraentes que ativos de risco como o bitcoin."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "A coletiva de Kevin Warsh e as novas projeções de juros do Fed."
+    }
+  ],
+  "caption": "O Fed anuncia amanhã sua decisão sobre os juros e o mercado trata como quase certa uma alta de 0,25 ponto. O bitcoin ronda US$ 47 mil.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": [
+    "#Fed",
+    "#Bitcoin",
+    "#juros",
+    "#cripto"
+  ]
+}

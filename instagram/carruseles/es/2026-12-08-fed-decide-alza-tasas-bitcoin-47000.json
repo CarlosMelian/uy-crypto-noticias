@@ -1,0 +1,38 @@
+{
+  "prioridad": 3,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Fed",
+      "titulo": "La Fed decide mañana y el mercado ya descuenta una suba de tasas"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "La Fed anunciará el miércoles 9 de diciembre su decisión de tasas. El mercado espera una suba de 0,25 puntos, de 3,75%–4,00% a 4,00%–4,25%."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Según CME FedWatch, esa suba tenía 94,9% de probabilidad al 7 de diciembre. Bitcoin ronda los USD 47.000 tras rozar los USD 40.800."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "94,9%",
+      "pie": "Probabilidad de suba de tasas según CME FedWatch."
+    },
+    {
+      "tipo": "importa",
+      "texto": "Tasas más altas en EE. UU. podrían fortalecer al dólar frente a las monedas de la región y hacer más atractivos los depósitos en dólares frente a activos de riesgo como bitcoin."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "La conferencia de prensa de Kevin Warsh y las nuevas proyecciones de tasas de la Fed."
+    }
+  ],
+  "caption": "La Fed anuncia mañana su decisión de tasas y el mercado da casi por hecha una suba de 0,25 puntos. Bitcoin ronda los USD 47.000.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": [
+    "#Fed",
+    "#Bitcoin",
+    "#tasas",
+    "#criptomonedas"
+  ]
+}
