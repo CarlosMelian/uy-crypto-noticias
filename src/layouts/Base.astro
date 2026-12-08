@@ -228,6 +228,9 @@ const grafo = JSON.stringify({ "@context": "https://schema.org", "@graph": [orga
   }
   .canal a:hover { background: #f7f9fc; }
   .canal a:focus-visible { outline-color: #f7f9fc; }
+  .canal .botones { display: flex; flex-wrap: wrap; gap: 12px; }
+  .canal a.secundario { background: transparent; color: #f7f9fc; box-shadow: inset 0 0 0 2px var(--celeste); }
+  .canal a.secundario:hover { background: #f7f9fc; color: #0f1f45; box-shadow: none; }
 
   @media (max-width: 600px) {
     .cabecera.grande .ancho { grid-template-columns: 1fr; }

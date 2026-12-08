@@ -23,7 +23,7 @@ export const TEXTOS = {
     fuentes: "Fuentes",
     sigue: "Sigue leyendo",
     grafico: (moneda) => `Gráfico de precio de ${moneda} en los últimos 30 días`,
-    aviso: { texto: "Recibe cada noticia en Telegram apenas sale.", boton: "Unirme al canal", enlace: "telegram" },
+    aviso: { texto: "Recibe cada noticia en Telegram apenas sale, y los resúmenes en Instagram.", boton: "Unirme al canal", enlace: "telegram", instagram: "Seguir en Instagram" },
   },
   en: {
     html: "en",

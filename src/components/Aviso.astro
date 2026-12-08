@@ -1,5 +1,5 @@
 ---
-// Aviso al pie de la portada y de cada nota: en español, el canal de Telegram; en inglés y portugués, el RSS.
+// Aviso al pie de la portada y de cada nota: en español, el canal de Telegram y el Instagram; en inglés y portugués, el RSS.
 import { SITIO } from "../config.mjs";
 import { TEXTOS, rutaRss } from "../i18n.mjs";
 
@@ -10,5 +10,8 @@ const externo = aviso.enlace === "telegram";
 ---
 <aside class="canal">
   <p>{aviso.texto}</p>
-  <a href={destino} target={externo ? "_blank" : undefined} rel={externo ? "noopener" : undefined}>{aviso.boton}</a>
+  <div class="botones">
+    <a href={destino} target={externo ? "_blank" : undefined} rel={externo ? "noopener" : undefined}>{aviso.boton}</a>
+    {aviso.instagram && SITIO.instagram && <a class="secundario" href={SITIO.instagram} target="_blank" rel="noopener">{aviso.instagram}</a>}
+  </div>
 </aside>
