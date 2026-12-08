@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Ripio", "titulo": "Ripio lança o wFIAT: tokens atrelados a seis moedas latino-americanas" },
+    { "tipo": "pasó", "texto": "A Ripio apresentou o wFIAT, uma suíte de tokens atrelados ao peso argentino, ao real, ao peso mexicano, ao colombiano, ao chileno e ao sol peruano." },
+    { "tipo": "pasó", "texto": "Cada token tem paridade de um para um com sua moeda. A ideia é pagar e trocar moedas on-chain sem passar antes pelo dólar." },
+    { "tipo": "dato", "cifra": "22.600", "pie": "Detentores informados pela Ripio em março de 2026, sem airdrops nem incentivos." },
+    { "tipo": "importa", "texto": "Para quem recebe ou paga em moeda local, poderia evitar a dupla conversão em dólares. A utilidade dependerá de haver liquidez suficiente." },
+    { "tipo": "mirar", "texto": "A liquidez dos pools de câmbio e as atestações de reservas de cada token." }
+  ],
+  "caption": "A Ripio apresentou o wFIAT, uma suíte de tokens atrelados a seis moedas da região, como alternativa às stablecoins em dólar.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#Ripio", "#stablecoins", "#AméricaLatina", "#cripto", "#blockchain"]
+}

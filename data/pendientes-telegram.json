@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "2026-12-08-ripio-wfiat-seis-monedas-latam",
+    "titulo": "Ripio lanza wFIAT: tokens ligados a seis monedas latinoamericanas",
+    "texto": "Ripio presentó wFIAT, una suite de tokens ligados a seis monedas de la región: pesos argentino, mexicano, colombiano y chileno, real brasileño y sol peruano. La idea es pagar y cambiar divisas on-chain sin pasar por el dólar. 🌎",
+    "fuente": {
+      "nombre": "DiarioBitcoin",
+      "url": "https://www.diariobitcoin.com/blockchain/ripio-lleva-seis-monedas-latinoamericanas-a-la-blockchain-con-su-suite-wfiat/"
+    }
+  },
+  {
+    "id": "2026-12-08-eeuu-regla-401k-cripto-trabajo",
+    "titulo": "EE. UU. finaliza la regla que abre los planes 401(k) a bitcoin y otros activos alternativos",
+    "texto": "El Departamento de Trabajo de EE. UU. aprobó la regla final que da respaldo legal a los planes de jubilación 401(k) que incluyan cripto entre sus opciones. No menciona bitcoin por nombre, pero lo trata como un activo alternativo más. 🇺🇸",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto"
+    }
+  },
+  {
+    "id": "2026-12-08-sec-propone-custodia-cripto-brokers",
+    "titulo": "La SEC propone que los corredores de bolsa custodien bitcoin junto a las acciones",
+    "texto": "La SEC propuso reglas para que los corredores de bolsa registrados puedan custodiar bitcoin y otras criptomonedas que no son valores, junto a acciones. Las stablecoins que cumplan la ley GENIUS tendrían un descuento de capital de apenas 2%. 🏦",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/sec-proposes-rules-letting-broker-dealers"
+    }
+  }
+]

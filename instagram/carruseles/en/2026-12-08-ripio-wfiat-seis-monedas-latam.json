@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Ripio", "titulo": "Ripio launches wFIAT: tokens pegged to six Latin American currencies" },
+    { "tipo": "pasó", "texto": "Ripio unveiled wFIAT, a suite of tokens pegged to the Argentine peso, Brazilian real, Mexican peso, Colombian peso, Chilean peso and Peruvian sol." },
+    { "tipo": "pasó", "texto": "Each token is presented as pegged one to one to its currency. The idea is to pay and swap currencies on-chain without going through the dollar first." },
+    { "tipo": "dato", "cifra": "22,600", "pie": "Holders reported by Ripio in March 2026, with no airdrops or incentives." },
+    { "tipo": "importa", "texto": "For people paid or paying in local currency, it could avoid a double conversion into dollars. Its usefulness would depend on enough liquidity." },
+    { "tipo": "mirar", "texto": "Liquidity in the swap pools and each token's reserve attestations." }
+  ],
+  "caption": "Ripio unveiled wFIAT, a suite of tokens pegged to six regional currencies, as an alternative to dollar stablecoins.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Ripio", "#stablecoins", "#LatinAmerica", "#crypto", "#blockchain"]
+}
