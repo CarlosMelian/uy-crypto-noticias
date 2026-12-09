@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "GameStop", "titulo": "GameStop sells all its bitcoin: 3,858 BTC for $328.7 million" },
+    { "tipo": "pasó", "texto": "GameStop sold all of its bitcoin in the quarter ended Oct. 31, according to its 10-Q filing with the SEC. The average was about $85,200 per coin." },
+    { "tipo": "pasó", "texto": "It had bought 4,710 BTC for $500 million in May 2025, at about $106,157 per coin. The sale price came in about 20% below that cost." },
+    { "tipo": "dato", "cifra": "$328.7M", "pie": "What it got for selling about 3,858 BTC." },
+    { "tipo": "importa", "texto": "For people who use bitcoin as a store of value, a well-known company's exit could be read as a sign that corporate reserves are not a guaranteed long-term bet." },
+    { "tipo": "mirar", "texto": "The next quarterly filing will show whether GameStop buys bitcoin again or stays out." }
+  ],
+  "caption": "GameStop sold the 3,858 BTC it had left for $328.7 million, according to its quarterly filing. The document does not explain why.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#GameStop", "#Bitcoin", "#crypto", "#LatAm"]
+}

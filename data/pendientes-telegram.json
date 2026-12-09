@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "2026-12-09-gamestop-vende-todo-su-bitcoin",
+    "titulo": "GameStop vende todo su bitcoin: 3.858 BTC por USD 328,7 millones",
+    "texto": "🎮 GameStop vendió todo su bitcoin: unos 3.858 BTC por USD 328,7 millones, según su informe trimestral. Había comprado 4.710 BTC por USD 500 millones en 2025. El documento no explica por qué vendió.",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin"
+    }
+  },
+  {
+    "id": "2026-12-09-etf-bitcoin-mayor-entrada-diaria-418-millones",
+    "titulo": "Los ETF de bitcoin reciben USD 418 millones, su mayor entrada diaria desde el 21 de octubre",
+    "texto": "📈 Los ETF de bitcoin al contado de EE. UU. captaron USD 418 millones el martes, su mayor entrada diaria desde el 21 de octubre. Fidelity puso USD 298 millones y BlackRock, USD 136 millones.",
+    "fuente": {
+      "nombre": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566"
+    }
+  },
+  {
+    "id": "2026-12-09-hackeo-latitude-sh-validadores-solana-ethereum",
+    "titulo": "Hackean cinco servidores de Latitude.sh, proveedor de validadores de Solana y Ethereum",
+    "texto": "🚨 Megaport confirmó que atacantes comprometieron cinco servidores físicos de Latitude.sh, que da infraestructura a validadores de Solana y Ethereum. Varios usuarios reportan robos de cripto. Recomienda cambiar credenciales.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/seguridad-bitcoin/validadores-solana-ethereum-alerta-hackeo-proveedor-megaport-latitude/"
+    }
+  }
+]
