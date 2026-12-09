@@ -34,23 +34,6 @@
           "https://uycryptonews.com/instagram/es/2026-12-08-fed-decide-alza-tasas-bitcoin-47000/07.jpg"
         ],
         "caption": "La Fed anuncia mañana su decisión de tasas y el mercado da casi por hecha una suba de 0,25 puntos. Bitcoin ronda los USD 47.000.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Fed #Bitcoin #tasas #criptomonedas"
-      },
-      {
-        "id": "2026-12-08-ripio-wfiat-seis-monedas-latam",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-08T19:10:00.000Z",
-        "encolado": "2026-12-08T21:10:26.158Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-08-ripio-wfiat-seis-monedas-latam/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-08-ripio-wfiat-seis-monedas-latam/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-08-ripio-wfiat-seis-monedas-latam/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-08-ripio-wfiat-seis-monedas-latam/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-08-ripio-wfiat-seis-monedas-latam/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-08-ripio-wfiat-seis-monedas-latam/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-08-ripio-wfiat-seis-monedas-latam/07.jpg"
-        ],
-        "caption": "Ripio presentó wFIAT, una suite de tokens ligados a seis monedas de la región, como alternativa a las stablecoins en dólares.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Ripio #stablecoins #Latinoamérica #criptomonedas #blockchain"
       }
     ],
     "publicados": [
@@ -89,6 +72,12 @@
         "fecha": "2026-12-07",
         "mediaId": "18214960480367245",
         "publicadoEn": "2026-12-08T02:56:09.183Z"
+      },
+      {
+        "id": "2026-12-08-ripio-wfiat-seis-monedas-latam",
+        "fecha": "2026-12-08",
+        "mediaId": "18082585313724635",
+        "publicadoEn": "2026-12-09T00:02:21.534Z"
       }
     ],
     "descartados": [
