@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#DCE6F5"/>
+<rect x="150" y="100" width="340" height="600" rx="40" fill="#0F1F45"/>
+<rect x="185" y="160" width="270" height="480" fill="#F7F9FC"/>
+<rect x="205" y="200" width="230" height="70" fill="#568BDE"/>
+<rect x="205" y="300" width="230" height="70" fill="#2A55A8"/>
+<rect x="205" y="400" width="230" height="70" fill="#568BDE"/>
+<circle cx="320" cy="545" r="30" fill="#E8A900" stroke="#C98F00" stroke-width="8"/>
+<polygon points="490,300 640,360 640,440 490,500" fill="#F7F9FC" opacity="0.6"/>
+<ellipse cx="860" cy="400" rx="260" ry="150" fill="#F7F9FC"/>
+<circle cx="860" cy="400" r="105" fill="#2A55A8"/>
+<circle cx="860" cy="400" r="48" fill="#0F1F45"/>
+<path d="M600 400 L720 400" stroke="#0F1F45" stroke-width="14" fill="none"/>
+</svg>

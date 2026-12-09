@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Fed", "titulo": "La Fed sube las tasas a 4%-4,25% y proyecta más alzas en 2027" },
+    { "tipo": "pasó", "texto": "La Reserva Federal subió la tasa 0,25 puntos, a un rango de 4% a 4,25%. Es el segundo aumento de 2026 y la votación fue unánime." },
+    { "tipo": "pasó", "texto": "La mayoría de los funcionarios anticipa entre dos y tres alzas más en 2027. Bitcoin bajó de USD 50.000 en los diez minutos posteriores al anuncio." },
+    { "tipo": "dato", "cifra": "4,6%", "pie": "Tasa mediana que proyecta la Fed para fines de 2027, frente a 4,1% en septiembre." },
+    { "tipo": "importa", "texto": "Tasas más altas en EE. UU. suelen fortalecer al dólar y encarecer el crédito en dólares, algo que podría sentirse en países de la región con deuda externa o monedas débiles." },
+    { "tipo": "mirar", "texto": "El jueves se publica el índice de precios al consumidor de noviembre en EE. UU." }
+  ],
+  "caption": "La Fed subió su tasa a 4%-4,25% y la mayoría de sus funcionarios proyecta dos o tres alzas más en 2027. Bitcoin cayó bajo USD 50.000 tras el anuncio.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Fed", "#Bitcoin", "#tasasdeinteres", "#criptomonedas", "#EEUU"]
+}

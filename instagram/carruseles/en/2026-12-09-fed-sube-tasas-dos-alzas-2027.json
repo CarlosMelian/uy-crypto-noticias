@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Fed", "titulo": "Fed raises rates to 4%-4.25% and projects more hikes in 2027" },
+    { "tipo": "pasó", "texto": "The Federal Reserve raised its rate by 0.25 points to a range of 4% to 4.25%. It is the second hike of 2026, and the vote was unanimous." },
+    { "tipo": "pasó", "texto": "Most officials expect two to three more hikes in 2027. Bitcoin fell below $50,000 within ten minutes of the announcement." },
+    { "tipo": "dato", "cifra": "4.6%", "pie": "Median rate the Fed projects for the end of 2027, up from 4.1% in September." },
+    { "tipo": "importa", "texto": "Higher U.S. rates tend to strengthen the dollar and make dollar credit more expensive, something that could be felt in Latin American countries with external debt or weak currencies." },
+    { "tipo": "mirar", "texto": "U.S. consumer price index data for November comes out on Thursday." }
+  ],
+  "caption": "The Fed raised its rate to 4%-4.25% and most officials project two or three more hikes in 2027. Bitcoin fell below $50,000 after the announcement.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Fed", "#Bitcoin", "#interestrates", "#crypto", "#LatAm"]
+}

@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Fed", "titulo": "Fed sobe os juros para 4%-4,25% e projeta mais altas em 2027" },
+    { "tipo": "pasó", "texto": "O Federal Reserve elevou a taxa em 0,25 ponto, para a faixa de 4% a 4,25%. É o segundo aumento de 2026 e a votação foi unânime." },
+    { "tipo": "pasó", "texto": "A maioria dos dirigentes prevê de duas a três altas a mais em 2027. O bitcoin caiu abaixo de US$ 50 mil em dez minutos após o anúncio." },
+    { "tipo": "dato", "cifra": "4,6%", "pie": "Taxa mediana que o Fed projeta para o fim de 2027, ante 4,1% em setembro." },
+    { "tipo": "importa", "texto": "Juros mais altos nos EUA costumam fortalecer o dólar e encarecer o crédito em dólares, o que poderia ser sentido em países da região com dívida externa ou moedas fracas." },
+    { "tipo": "mirar", "texto": "Na quinta-feira sai o índice de preços ao consumidor de novembro nos EUA." }
+  ],
+  "caption": "O Fed elevou os juros para 4%-4,25% e a maioria dos dirigentes projeta mais duas ou três altas em 2027. O bitcoin caiu abaixo de US$ 50 mil após o anúncio.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#Fed", "#Bitcoin", "#juros", "#criptomoedas", "#EUA"]
+}
