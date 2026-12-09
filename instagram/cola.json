@@ -2,23 +2,6 @@
   "uycryptonoticias": {
     "pendientes": [
       {
-        "id": "2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones",
-        "lang": "es",
-        "prioridad": 2,
-        "fechaNota": "2026-12-07T12:35:00.000Z",
-        "encolado": "2026-12-07T12:09:55.440Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones/07.jpg"
-        ],
-        "caption": "Los ETF de bitcoin al contado de EE. UU. perdieron USD 1.800 millones en la semana, la segunda peor salida desde que existen.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#ETF #Bitcoin #BlackRock #criptomonedas"
-      },
-      {
         "id": "2026-12-08-fed-decide-alza-tasas-bitcoin-47000",
         "lang": "es",
         "prioridad": 3,
@@ -100,45 +83,16 @@
         "id": "2026-12-05-iran-limita-retiros-exchanges-cripto",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-07"
+      },
+      {
+        "id": "2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-09"
       }
     ]
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones",
-        "lang": "en",
-        "prioridad": 2,
-        "fechaNota": "2026-12-07T12:35:00.000Z",
-        "encolado": "2026-12-07T12:09:55.443Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones/07.jpg"
-        ],
-        "caption": "U.S. spot bitcoin ETFs lost $1.8 billion last week, the second-largest weekly outflow on record.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#BitcoinETF #Bitcoin #BlackRock #crypto"
-      },
-      {
-        "id": "2026-12-07-binance-mueve-15000-millones-bitcoin-cuantica",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-07T21:20:00.000Z",
-        "encolado": "2026-12-07T21:14:28.440Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-07-binance-mueve-15000-millones-bitcoin-cuantica/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-07-binance-mueve-15000-millones-bitcoin-cuantica/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-07-binance-mueve-15000-millones-bitcoin-cuantica/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-07-binance-mueve-15000-millones-bitcoin-cuantica/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-07-binance-mueve-15000-millones-bitcoin-cuantica/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-07-binance-mueve-15000-millones-bitcoin-cuantica/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-07-binance-mueve-15000-millones-bitcoin-cuantica/07.jpg"
-        ],
-        "caption": "Binance moved about 340,525 BTC (close to $15 billion) into eight new addresses as a precaution against quantum risk, according to Galaxy Research.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Binance #Bitcoin #security #crypto"
-      },
       {
         "id": "2026-12-08-fed-decide-alza-tasas-bitcoin-47000",
         "lang": "en",
@@ -220,45 +174,21 @@
         "id": "2026-12-06-ethereum-bn254-tornado-cash-retiros",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-08"
+      },
+      {
+        "id": "2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-09"
+      },
+      {
+        "id": "2026-12-07-binance-mueve-15000-millones-bitcoin-cuantica",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-09"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones",
-        "lang": "pt",
-        "prioridad": 2,
-        "fechaNota": "2026-12-07T12:35:00.000Z",
-        "encolado": "2026-12-07T12:09:55.444Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones/07.jpg"
-        ],
-        "caption": "Os ETFs de bitcoin à vista dos EUA perderam US$ 1,8 bilhão na semana, a segunda maior saída já registrada.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#ETFBitcoin #Bitcoin #BlackRock #criptomoedas"
-      },
-      {
-        "id": "2026-12-07-binance-mueve-15000-millones-bitcoin-cuantica",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-07T21:20:00.000Z",
-        "encolado": "2026-12-07T21:14:28.441Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-07-binance-mueve-15000-millones-bitcoin-cuantica/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-07-binance-mueve-15000-millones-bitcoin-cuantica/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-07-binance-mueve-15000-millones-bitcoin-cuantica/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-07-binance-mueve-15000-millones-bitcoin-cuantica/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-07-binance-mueve-15000-millones-bitcoin-cuantica/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-07-binance-mueve-15000-millones-bitcoin-cuantica/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-07-binance-mueve-15000-millones-bitcoin-cuantica/07.jpg"
-        ],
-        "caption": "A Binance moveu cerca de 340.525 BTC (perto de US$ 15 bilhões) para oito novos endereços como medida preventiva contra o risco quântico, segundo a Galaxy Research.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Binance #Bitcoin #segurança #criptomoedas"
-      },
       {
         "id": "2026-12-08-fed-decide-alza-tasas-bitcoin-47000",
         "lang": "pt",
@@ -340,6 +270,16 @@
         "id": "2026-12-06-ethereum-bn254-tornado-cash-retiros",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-08"
+      },
+      {
+        "id": "2026-12-07-etf-bitcoin-segunda-peor-semana-1800-millones",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-09"
+      },
+      {
+        "id": "2026-12-07-binance-mueve-15000-millones-bitcoin-cuantica",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-09"
       }
     ]
   }
