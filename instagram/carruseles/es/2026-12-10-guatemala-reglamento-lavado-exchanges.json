@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Guatemala", "titulo": "Guatemala somete a los exchanges cripto a su ley antilavado" },
+    { "tipo": "pasó", "texto": "El 9 de diciembre el presidente firmó el reglamento del Decreto 15-2026, la ley contra el lavado de dinero y el financiamiento del terrorismo." },
+    { "tipo": "pasó", "texto": "El reglamento fija la supervisión estatal de varios sectores, entre ellos los exchanges de bitcoin y criptomonedas, que deberán clasificar a sus clientes según su riesgo." },
+    { "tipo": "dato", "cifra": "147 votos", "pie": "A favor en el Congreso, que aprobó la ley el 2 de junio de 2026." },
+    { "tipo": "importa", "texto": "Quien use un exchange desde Guatemala podría enfrentar más controles de identidad, según su perfil de riesgo. Para las plataformas, podría significar nuevos costos de cumplimiento." },
+    { "tipo": "mirar", "texto": "Falta ver el texto completo del reglamento y los criterios de riesgo que aplicarán los exchanges." }
+  ],
+  "caption": "Guatemala firmó el reglamento de su ley antilavado, que incorpora a los exchanges de bitcoin y criptomonedas. Deberán clasificar a sus clientes según su nivel de riesgo.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Guatemala", "#regulacion", "#exchanges", "#criptomonedas", "#GAFILAT"]
+}

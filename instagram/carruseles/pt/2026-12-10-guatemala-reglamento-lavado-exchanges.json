@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Guatemala", "titulo": "Guatemala submete as corretoras de cripto à sua lei antilavagem" },
+    { "tipo": "pasó", "texto": "Em 9 de dezembro o presidente assinou o regulamento do Decreto 15-2026, a lei contra a lavagem de dinheiro e o financiamento do terrorismo." },
+    { "tipo": "pasó", "texto": "O regulamento define a supervisão estatal de vários setores, entre eles as corretoras de bitcoin e criptomoedas, que deverão classificar seus clientes por risco." },
+    { "tipo": "dato", "cifra": "147 votos", "pie": "A favor no Congresso, que aprovou a lei em 2 de junho de 2026." },
+    { "tipo": "importa", "texto": "Quem usa uma corretora a partir da Guatemala poderia enfrentar mais controles de identidade, conforme seu perfil de risco. Para as plataformas, poderia significar novos custos de conformidade." },
+    { "tipo": "mirar", "texto": "Falta ver o texto completo do regulamento e os critérios de risco que as corretoras aplicarão." }
+  ],
+  "caption": "A Guatemala assinou o regulamento de sua lei antilavagem, que incorpora as corretoras de bitcoin e criptomoedas. Elas deverão classificar os clientes por nível de risco.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#Guatemala", "#regulacao", "#corretoras", "#criptomoedas", "#GAFILAT"]
+}

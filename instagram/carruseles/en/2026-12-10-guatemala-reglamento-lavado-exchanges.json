@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Guatemala", "titulo": "Guatemala brings crypto exchanges under its anti-money-laundering law" },
+    { "tipo": "pasó", "texto": "On Dec. 9 the president signed the regulation of Decree 15-2026, the law against money laundering and terrorist financing." },
+    { "tipo": "pasó", "texto": "The regulation sets state supervision of several sectors, including bitcoin and crypto exchanges, which must classify their customers by risk." },
+    { "tipo": "dato", "cifra": "147 votes", "pie": "In favor in Congress, which approved the law on June 2, 2026." },
+    { "tipo": "importa", "texto": "People using an exchange from Guatemala could face more identity checks, depending on their risk profile. For platforms, it could mean new compliance costs." },
+    { "tipo": "mirar", "texto": "The full text of the regulation and the risk criteria exchanges will apply are still to be seen." }
+  ],
+  "caption": "Guatemala signed the regulation of its anti-money-laundering law, which brings bitcoin and crypto exchanges into its scope. They must classify customers by risk level.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Guatemala", "#regulation", "#exchanges", "#crypto", "#GAFILAT"]
+}
