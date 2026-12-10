@@ -19,23 +19,6 @@
         "caption": "GameStop vendió los 3.858 BTC que le quedaban por USD 328,7 millones, según su informe trimestral. El documento no explica el motivo.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#GameStop #Bitcoin #criptomonedas #EEUU"
       },
       {
-        "id": "2026-12-09-fed-sube-tasas-dos-alzas-2027",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-09T21:10:00.000Z",
-        "encolado": "2026-12-09T21:10:10.352Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-09-fed-sube-tasas-dos-alzas-2027/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-09-fed-sube-tasas-dos-alzas-2027/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-09-fed-sube-tasas-dos-alzas-2027/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-09-fed-sube-tasas-dos-alzas-2027/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-09-fed-sube-tasas-dos-alzas-2027/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-09-fed-sube-tasas-dos-alzas-2027/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-09-fed-sube-tasas-dos-alzas-2027/07.jpg"
-        ],
-        "caption": "La Fed subió su tasa a 4%-4,25% y la mayoría de sus funcionarios proyecta dos o tres alzas más en 2027. Bitcoin cayó bajo USD 50.000 tras el anuncio.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Fed #Bitcoin #tasasdeinteres #criptomonedas #EEUU"
-      },
-      {
         "id": "2026-12-10-guatemala-reglamento-lavado-exchanges",
         "lang": "es",
         "prioridad": 2,
@@ -95,6 +78,12 @@
         "fecha": "2026-12-08",
         "mediaId": "18082585313724635",
         "publicadoEn": "2026-12-09T00:02:21.534Z"
+      },
+      {
+        "id": "2026-12-09-fed-sube-tasas-dos-alzas-2027",
+        "fecha": "2026-12-10",
+        "mediaId": "17891778729624971",
+        "publicadoEn": "2026-12-10T14:17:50.816Z"
       }
     ],
     "descartados": [
@@ -132,23 +121,6 @@
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-08-ripio-wfiat-seis-monedas-latam",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-08T19:10:00.000Z",
-        "encolado": "2026-12-08T21:10:26.160Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-08-ripio-wfiat-seis-monedas-latam/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-08-ripio-wfiat-seis-monedas-latam/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-08-ripio-wfiat-seis-monedas-latam/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-08-ripio-wfiat-seis-monedas-latam/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-08-ripio-wfiat-seis-monedas-latam/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-08-ripio-wfiat-seis-monedas-latam/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-08-ripio-wfiat-seis-monedas-latam/07.jpg"
-        ],
-        "caption": "Ripio unveiled wFIAT, a suite of tokens pegged to six regional currencies, as an alternative to dollar stablecoins.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Ripio #stablecoins #LatinAmerica #crypto #blockchain"
-      },
       {
         "id": "2026-12-09-gamestop-vende-todo-su-bitcoin",
         "lang": "en",
@@ -262,28 +234,16 @@
         "id": "2026-12-08-fed-decide-alza-tasas-bitcoin-47000",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-10"
+      },
+      {
+        "id": "2026-12-08-ripio-wfiat-seis-monedas-latam",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-10"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-08-ripio-wfiat-seis-monedas-latam",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-08T19:10:00.000Z",
-        "encolado": "2026-12-08T21:10:26.161Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-08-ripio-wfiat-seis-monedas-latam/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-08-ripio-wfiat-seis-monedas-latam/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-08-ripio-wfiat-seis-monedas-latam/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-08-ripio-wfiat-seis-monedas-latam/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-08-ripio-wfiat-seis-monedas-latam/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-08-ripio-wfiat-seis-monedas-latam/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-08-ripio-wfiat-seis-monedas-latam/07.jpg"
-        ],
-        "caption": "A Ripio apresentou o wFIAT, uma suíte de tokens atrelados a seis moedas da região, como alternativa às stablecoins em dólar.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Ripio #stablecoins #AméricaLatina #cripto #blockchain"
-      },
       {
         "id": "2026-12-09-gamestop-vende-todo-su-bitcoin",
         "lang": "pt",
@@ -395,6 +355,11 @@
       },
       {
         "id": "2026-12-08-fed-decide-alza-tasas-bitcoin-47000",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-10"
+      },
+      {
+        "id": "2026-12-08-ripio-wfiat-seis-monedas-latam",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-10"
       }
