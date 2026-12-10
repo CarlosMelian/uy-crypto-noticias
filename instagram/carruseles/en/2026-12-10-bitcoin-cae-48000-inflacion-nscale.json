@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin falls below $48,000 after U.S. inflation data and a pause at an AI data center" },
+    { "tipo": "pasó", "texto": "Bitcoin hit a low of $47,462 on Thursday and gave back Wednesday's rebound above $50,000, just before the Fed raised rates to 4%-4.25%." },
+    { "tipo": "pasó", "texto": "Nscale paused a data center that is part of a $45 billion contract with Anthropic, and November inflation came in at 3.7% a year, as expected." },
+    { "tipo": "dato", "cifra": "$177.1M", "pie": "Inflows to spot bitcoin ETFs on Wednesday, their third straight day of inflows." },
+    { "tipo": "importa", "texto": "For people in Latin America who save in bitcoin, this volatility could be a reminder that it is not a stable shield against local inflation. If the Fed keeps hiking, the dollar could strengthen." },
+    { "tipo": "mirar", "texto": "Whether bitcoin holds or loses $48,000, and whether ETFs keep taking in money, with December still in the red." }
+  ],
+  "caption": "Bitcoin fell below $48,000 and hit a low of $47,462 after U.S. inflation data and a pause at an AI data center. Spot ETFs posted a third straight day of inflows.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Bitcoin", "#inflation", "#Fed", "#crypto"]
+}

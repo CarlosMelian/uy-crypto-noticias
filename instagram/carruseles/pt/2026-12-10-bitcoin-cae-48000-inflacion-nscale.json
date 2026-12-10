@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin cai abaixo de US$ 48 mil após a inflação nos EUA e a pausa em um data center de IA" },
+    { "tipo": "pasó", "texto": "O bitcoin chegou à mínima de US$ 47.462 nesta quinta e devolveu o repique acima de US$ 50 mil de quarta, pouco antes de o Fed subir os juros para 4%-4,25%." },
+    { "tipo": "pasó", "texto": "A Nscale pausou um data center parte de um contrato de US$ 45 bilhões com a Anthropic, e a inflação de novembro foi de 3,7% ao ano, como esperado." },
+    { "tipo": "dato", "cifra": "US$ 177,1 mi", "pie": "Entradas nos ETFs de bitcoin à vista na quarta, o terceiro dia seguido de entradas." },
+    { "tipo": "importa", "texto": "Para quem poupa em bitcoin, essa volatilidade poderia lembrar que ele não é um abrigo estável contra a inflação local. Se o Fed continuar subindo os juros, o dólar poderia se fortalecer." },
+    { "tipo": "mirar", "texto": "Se o bitcoin segura ou perde os US$ 48 mil e se os ETFs continuam recebendo dinheiro, com dezembro ainda no vermelho." }
+  ],
+  "caption": "O bitcoin caiu abaixo de US$ 48 mil e chegou à mínima de US$ 47.462 após a inflação nos EUA e a pausa em um data center de IA. Os ETFs à vista tiveram o terceiro dia de entradas.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#Bitcoin", "#inflação", "#Fed", "#criptomoedas"]
+}

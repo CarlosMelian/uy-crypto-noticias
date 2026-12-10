@@ -7,5 +7,32 @@
       "nombre": "CriptoNoticias",
       "url": "https://www.criptonoticias.com/comunidad/adopcion/airtm-activa-pagos-qr-usdc-venezuela-bloqueo/"
     }
+  },
+  {
+    "id": "2026-12-10-bitcoin-cae-48000-inflacion-nscale",
+    "titulo": "Bitcoin cae bajo USD 48.000 tras la inflación en EE. UU. y la pausa de un centro de datos de IA",
+    "texto": "📉 Bitcoin cayó este jueves bajo USD 48.000 y tocó un mínimo de USD 47.462, con la inflación de EE. UU. en 3,7% anual y la Fed apuntando a más alzas de tasas en 2027. Los ETF al contado, sin embargo, sumaron un tercer día de entradas.",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/bitcoin-price-falls-below-48000"
+    }
+  },
+  {
+    "id": "2026-12-10-coinbase-bitcoin-resistente-cuantica-enero",
+    "titulo": "Coinbase apunta al 19 de enero para que todo el bitcoin que custodia resista ataques cuánticos",
+    "texto": "🔐 Coinbase dice que el 100% del bitcoin que custodia será resistente a ataques cuánticos para el 19 de enero de 2027. Los clientes no deben hacer nada, pero habrá grandes movimientos onchain desde billeteras conocidas del exchange.",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/coinbase-targets-jan-19-to-make-all"
+    }
+  },
+  {
+    "id": "2026-12-10-maxine-waters-comision-servicios-financieros",
+    "titulo": "Maxine Waters, crítica de las cripto, presidirá el comité financiero de la Cámara de EE. UU.",
+    "texto": "🏛️ La demócrata Maxine Waters, crítica de la industria cripto, será la presidenta del Comité de Servicios Financieros de la Cámara de EE. UU. Su prioridad: investigar los negocios cripto de Trump antes que nuevas leyes del sector.",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/maxine-waters-wins-house-financial-service"
+    }
   }
 ]

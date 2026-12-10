@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin cae bajo USD 48.000 tras la inflación en EE. UU. y una pausa en la IA" },
+    { "tipo": "pasó", "texto": "Bitcoin tocó un mínimo de USD 47.462 este jueves y devolvió el rebote sobre USD 50.000 del miércoles, justo antes de que la Fed subiera la tasa a 4%-4,25%." },
+    { "tipo": "pasó", "texto": "Nscale pausó un centro de datos parte de un contrato de USD 45.000 millones con Anthropic, y la inflación de noviembre fue de 3,7% anual, como se esperaba." },
+    { "tipo": "dato", "cifra": "USD 177,1 M", "pie": "Entradas a los ETF de bitcoin al contado el miércoles, su tercer día seguido de entradas." },
+    { "tipo": "importa", "texto": "Para quien ahorra en bitcoin, esta volatilidad podría recordar que no es un resguardo estable frente a la inflación local. Si la Fed sigue subiendo tasas, el dólar podría fortalecerse." },
+    { "tipo": "mirar", "texto": "Si bitcoin sostiene o pierde los USD 48.000 y si los ETF siguen recibiendo dinero, con diciembre aún en negativo." }
+  ],
+  "caption": "Bitcoin cayó bajo USD 48.000 y tocó un mínimo de USD 47.462 tras el dato de inflación de EE. UU. y la pausa de un centro de datos de IA. Los ETF al contado sumaron un tercer día de entradas.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Bitcoin", "#inflación", "#Fed", "#criptomonedas"]
+}
