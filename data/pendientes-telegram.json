@@ -7,23 +7,5 @@
       "nombre": "CriptoNoticias",
       "url": "https://www.criptonoticias.com/comunidad/adopcion/airtm-activa-pagos-qr-usdc-venezuela-bloqueo/"
     }
-  },
-  {
-    "id": "2026-12-10-guatemala-reglamento-lavado-exchanges",
-    "titulo": "Guatemala firma el reglamento que somete a los exchanges cripto a la ley antilavado",
-    "texto": "🇬🇹 Guatemala firmó el reglamento de su ley contra el lavado de dinero, que incorpora a los exchanges de bitcoin y criptomonedas. Las plataformas deberán clasificar a sus clientes según su nivel de riesgo.",
-    "fuente": {
-      "nombre": "CriptoNoticias",
-      "url": "https://www.criptonoticias.com/regulacion/guatemala-vigilancia-usuarios-exchanges-bitcoin-criptomonedas/"
-    }
-  },
-  {
-    "id": "2026-12-10-lummis-ley-hold-etf-bifurcaciones",
-    "titulo": "Lummis propone que los ETF de bitcoin conserven por 180 días los activos de una bifurcación",
-    "texto": "🏛️ La senadora estadounidense Cynthia Lummis presentó la ley HOLD: los ETF de un solo activo cripto tendrían que conservar por 180 días los activos que surjan de una bifurcación de la red y explicar de antemano sus reglas.",
-    "fuente": {
-      "nombre": "Bitcoin Magazine",
-      "url": "https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold"
-    }
   }
 ]
