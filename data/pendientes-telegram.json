@@ -7,5 +7,32 @@
       "nombre": "Decrypt",
       "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
     }
+  },
+  {
+    "id": "2026-12-11-bitcoin-46000-td-cowen-recorta-meta",
+    "titulo": "Bitcoin cae bajo USD 46.000 y TD Cowen recorta su meta de 2027 a USD 104.000",
+    "texto": "📉 Bitcoin cayó bajo USD 46.000 y TD Cowen recortó 34,6% su meta para fines de 2027, a USD 104.038. El banco ata la recuperación a avances en seguridad frente a la computación cuántica.",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target"
+    }
+  },
+  {
+    "id": "2026-12-11-tarjetas-cripto-1000-millones-certik",
+    "titulo": "Los pagos con tarjetas cripto superan por primera vez los USD 1.000 millones en 30 días",
+    "texto": "💳 Los pagos con tarjetas cripto superaron por primera vez los USD 1.000 millones en 30 días, según CertiK. La mayor parte se liquida con stablecoins, tokens ligados al dólar.",
+    "fuente": {
+      "nombre": "DiarioBitcoin",
+      "url": "https://www.diariobitcoin.com/bancos-y-pagos-verticales/tarjetas-cripto-superan-los-usd-1-000-millones-en-pagos-mensuales-segun-certik/"
+    }
+  },
+  {
+    "id": "2026-12-11-goldman-retira-etf-bitcoin-ingresos",
+    "titulo": "Goldman Sachs retira su ETF de bitcoin con ingresos por opciones antes del lanzamiento",
+    "texto": "🏦 Goldman Sachs retiró ante la SEC su ETF de bitcoin con ingresos por opciones, antes de lanzarlo. Ya gestiona un fondo similar tras comprar NEOS.",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin"
+    }
   }
 ]

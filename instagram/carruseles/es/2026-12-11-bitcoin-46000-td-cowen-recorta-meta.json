@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin cae bajo USD 46.000 y TD Cowen recorta su meta de 2027" },
+    { "tipo": "pasó", "texto": "Bitcoin tocó USD 45.617 este viernes, tras el peor día de las acciones de EE. UU. desde noviembre y la suba de tasas de la Fed." },
+    { "tipo": "pasó", "texto": "TD Cowen bajó su meta para fines de 2027 de USD 159.159 a USD 104.038 y la ató a avances en seguridad frente a la computación cuántica." },
+    { "tipo": "dato", "cifra": "-34,6%", "pie": "Recorte de TD Cowen a su previsión de bitcoin para fines de 2027." },
+    { "tipo": "importa", "texto": "Para quien ahorra en bitcoin con una moneda local débil, una caída así podría pesar más: las pérdidas en dólares se suman a la volatilidad cambiaria." },
+    { "tipo": "mirar", "texto": "El cierre semanal del domingo: sería la décima semana seguida a la baja si queda bajo USD 46.400." }
+  ],
+  "caption": "Bitcoin cayó bajo USD 46.000 y TD Cowen recortó 34,6% su meta para fines de 2027, a USD 104.038.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Bitcoin", "#TDCowen", "#criptomonedas", "#mercado", "#LatAm"]
+}

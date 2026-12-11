@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin falls below $46,000 as TD Cowen cuts its 2027 target" },
+    { "tipo": "pasó", "texto": "Bitcoin touched $45,617 on Friday, after U.S. stocks' worst day since November and the Fed's rate hike." },
+    { "tipo": "pasó", "texto": "TD Cowen cut its end-2027 target from $159,159 to $104,038 and tied a recovery to progress on quantum-resistant security." },
+    { "tipo": "dato", "cifra": "-34.6%", "pie": "TD Cowen's cut to its end-2027 bitcoin forecast." },
+    { "tipo": "importa", "texto": "For people saving in bitcoin with a weak local currency, a drop like this could hurt more: dollar losses stack on top of exchange-rate volatility." },
+    { "tipo": "mirar", "texto": "Sunday's weekly close: it would be a tenth straight weekly loss if it lands below $46,400." }
+  ],
+  "caption": "Bitcoin fell below $46,000 and TD Cowen cut its end-2027 target by 34.6%, to $104,038.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Bitcoin", "#TDCowen", "#crypto", "#markets", "#LatAm"]
+}
