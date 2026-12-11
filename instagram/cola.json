@@ -34,23 +34,6 @@
           "https://uycryptonews.com/instagram/es/2026-12-10-bitcoin-cae-48000-inflacion-nscale/07.jpg"
         ],
         "caption": "Bitcoin cayó bajo USD 48.000 y tocó un mínimo de USD 47.462 tras el dato de inflación de EE. UU. y la pausa de un centro de datos de IA. Los ETF al contado sumaron un tercer día de entradas.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Bitcoin #inflación #Fed #criptomonedas"
-      },
-      {
-        "id": "2026-12-11-ledger-taproot-falla-app-bitcoin",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-11T12:10:00.000Z",
-        "encolado": "2026-12-11T12:10:47.665Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-11-ledger-taproot-falla-app-bitcoin/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-11-ledger-taproot-falla-app-bitcoin/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-11-ledger-taproot-falla-app-bitcoin/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-11-ledger-taproot-falla-app-bitcoin/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-11-ledger-taproot-falla-app-bitcoin/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-11-ledger-taproot-falla-app-bitcoin/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-11-ledger-taproot-falla-app-bitcoin/07.jpg"
-        ],
-        "caption": "Ledger confirmó una falla en versiones antiguas de su app de bitcoin que podría exponer la clave de direcciones Taproot. La versión 2.6.0 la corrige.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Ledger #Bitcoin #Taproot #seguridad #criptomonedas"
       }
     ],
     "publicados": [
@@ -101,6 +84,12 @@
         "fecha": "2026-12-10",
         "mediaId": "17891778729624971",
         "publicadoEn": "2026-12-10T14:17:50.816Z"
+      },
+      {
+        "id": "2026-12-11-ledger-taproot-falla-app-bitcoin",
+        "fecha": "2026-12-11",
+        "mediaId": "18347500081258855",
+        "publicadoEn": "2026-12-11T14:54:03.366Z"
       }
     ],
     "descartados": [
@@ -143,23 +132,6 @@
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-09-fed-sube-tasas-dos-alzas-2027",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-09T21:10:00.000Z",
-        "encolado": "2026-12-09T21:10:10.354Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-09-fed-sube-tasas-dos-alzas-2027/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-09-fed-sube-tasas-dos-alzas-2027/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-09-fed-sube-tasas-dos-alzas-2027/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-09-fed-sube-tasas-dos-alzas-2027/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-09-fed-sube-tasas-dos-alzas-2027/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-09-fed-sube-tasas-dos-alzas-2027/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-09-fed-sube-tasas-dos-alzas-2027/07.jpg"
-        ],
-        "caption": "The Fed raised its rate to 4%-4.25% and most officials project two or three more hikes in 2027. Bitcoin fell below $50,000 after the announcement.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Fed #Bitcoin #interestrates #crypto #LatAm"
-      },
       {
         "id": "2026-12-10-guatemala-reglamento-lavado-exchanges",
         "lang": "en",
@@ -283,28 +255,16 @@
         "id": "2026-12-09-gamestop-vende-todo-su-bitcoin",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-11"
+      },
+      {
+        "id": "2026-12-09-fed-sube-tasas-dos-alzas-2027",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-11"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-09-fed-sube-tasas-dos-alzas-2027",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-09T21:10:00.000Z",
-        "encolado": "2026-12-09T21:10:10.354Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-09-fed-sube-tasas-dos-alzas-2027/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-09-fed-sube-tasas-dos-alzas-2027/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-09-fed-sube-tasas-dos-alzas-2027/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-09-fed-sube-tasas-dos-alzas-2027/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-09-fed-sube-tasas-dos-alzas-2027/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-09-fed-sube-tasas-dos-alzas-2027/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-09-fed-sube-tasas-dos-alzas-2027/07.jpg"
-        ],
-        "caption": "O Fed elevou os juros para 4%-4,25% e a maioria dos dirigentes projeta mais duas ou três altas em 2027. O bitcoin caiu abaixo de US$ 50 mil após o anúncio.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Fed #Bitcoin #juros #criptomoedas #EUA"
-      },
       {
         "id": "2026-12-10-guatemala-reglamento-lavado-exchanges",
         "lang": "pt",
@@ -426,6 +386,11 @@
       },
       {
         "id": "2026-12-09-gamestop-vende-todo-su-bitcoin",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-11"
+      },
+      {
+        "id": "2026-12-09-fed-sube-tasas-dos-alzas-2027",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-11"
       }
