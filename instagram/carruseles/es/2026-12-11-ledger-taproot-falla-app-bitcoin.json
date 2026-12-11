@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Ledger", "titulo": "Ledger confirma una falla que expone claves de direcciones Taproot" },
+    { "tipo": "pasó", "texto": "Versiones antiguas de la app de bitcoin de Ledger permitirían comprometer la clave privada de direcciones Taproot (bc1p), según el desarrollador Robert Clarke." },
+    { "tipo": "pasó", "texto": "Galaxy detectó 22 direcciones Taproot vaciadas entre el 1 y el 10 de diciembre. La versión 2.6.0 de la app, del 12 de noviembre, corrige el problema." },
+    { "tipo": "dato", "cifra": "1.211 BTC", "pie": "Exposición estimada por Galaxy, en unas 52.000 direcciones. No es una cifra de pérdidas." },
+    { "tipo": "importa", "texto": "Quien guarda bitcoin en una Ledger para cuidar sus ahorros y usa una versión antigua con direcciones Taproot podría estar en el grupo de riesgo. Revisar la versión de la app podría ser una tarea pendiente." },
+    { "tipo": "mirar", "texto": "Ledger recomienda actualizar a la 2.6.0 antes de mover fondos y pasarlos a una nueva frase semilla o a una dirección bc1q." }
+  ],
+  "caption": "Ledger confirmó una falla en versiones antiguas de su app de bitcoin que podría exponer la clave de direcciones Taproot. La versión 2.6.0 la corrige.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Ledger", "#Bitcoin", "#Taproot", "#seguridad", "#criptomonedas"]
+}

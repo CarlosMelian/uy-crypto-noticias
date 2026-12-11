@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "2026-12-11-ledger-taproot-falla-app-bitcoin",
+    "titulo": "Ledger confirma una falla en su app de bitcoin que expone claves de direcciones Taproot",
+    "texto": "🔐 Ledger confirmó una falla en versiones antiguas de su app de bitcoin: las direcciones Taproot (bc1p) que ya enviaron muchos pagos podrían exponer su clave privada. Galaxy estima unos 1.211 BTC en riesgo. La corrección llegó con la versión 2.6.0.",
+    "fuente": {
+      "nombre": "Decrypt",
+      "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
+    }
+  },
+  {
+    "id": "2026-12-11-venezuela-deroga-iva-adicional-cripto",
+    "titulo": "Venezuela avanza para derogar el IVA adicional a los pagos con criptomonedas",
+    "texto": "🇻🇪 La Asamblea Nacional de Venezuela aprobó en primera discusión una reforma de la Ley del IVA que elimina el recargo de hasta 25 % para compras pagadas con cripto o divisas. Ese recargo, vigente en la ley desde 2020, nunca se aplicó.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/regulacion/venezuela-derogar-iva-adicional-pagos-criptomonedas/"
+    }
+  },
+  {
+    "id": "2026-12-11-fdic-aprueba-regla-final-ley-genius",
+    "titulo": "La FDIC aprueba la regla final de la ley GENIUS para stablecoins de pago",
+    "texto": "🏦 La FDIC de EE. UU. aprobó la regla final que aplica la ley GENIUS a las stablecoins de pago: respaldo 1:1, rescate en dos días hábiles y capital mínimo de USD 5 millones. Entra en vigor el 18 de enero de 2027.",
+    "fuente": {
+      "nombre": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693"
+    }
+  }
+]

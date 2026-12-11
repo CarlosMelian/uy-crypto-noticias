@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Ledger", "titulo": "Ledger confirms a flaw that exposes keys of Taproot addresses" },
+    { "tipo": "pasó", "texto": "Older versions of Ledger's bitcoin app could let attackers compromise the private key of Taproot (bc1p) addresses, according to developer Robert Clarke." },
+    { "tipo": "pasó", "texto": "Galaxy found 22 Taproot addresses drained between Dec. 1 and 10. App version 2.6.0, released Nov. 12, fixes the problem." },
+    { "tipo": "dato", "cifra": "1,211 BTC", "pie": "Exposure estimated by Galaxy, across about 52,000 addresses. Not a loss total." },
+    { "tipo": "importa", "texto": "Latin Americans who keep bitcoin savings on a Ledger and run an old version with Taproot addresses could be in the at-risk group. Checking the app version might be a pending task." },
+    { "tipo": "mirar", "texto": "Ledger recommends updating to 2.6.0 before moving funds, then moving them to a new seed phrase or a bc1q address." }
+  ],
+  "caption": "Ledger confirmed a flaw in older versions of its bitcoin app that could expose the keys of Taproot addresses. Version 2.6.0 fixes it.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Ledger", "#Bitcoin", "#Taproot", "#security", "#crypto"]
+}
