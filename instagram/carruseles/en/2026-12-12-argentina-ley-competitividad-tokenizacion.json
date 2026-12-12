@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Argentina", "titulo": "Argentina proposes issuing stocks and bonds on blockchain and accepting crypto as collateral" },
+    { "tipo": "pasó", "texto": "On Dec. 4, the government sent Congress the Financial Competitiveness bill. It is not law yet." },
+    { "tipo": "pasó", "texto": "Stocks and bonds could be issued and traded on blockchain without having to go through Caja de Valores. Cryptocurrencies could also serve as loan collateral." },
+    { "tipo": "dato", "cifra": "Article 35", "pie": "A judge could require a defaulting borrower's private keys. The clause has sparked debate." },
+    { "tipo": "importa", "texto": "Borrowing without selling your bitcoin could be appealing, but a court order reaching private keys could expose more funds than were pledged." },
+    { "tipo": "mirar", "texto": "Watch whether Congress changes Article 35 and when it takes up the bill." }
+  ],
+  "caption": "Argentina proposes that stocks and bonds be issued on blockchain without going through Caja de Valores, and that crypto serve as loan collateral. A clause on private keys has sparked debate.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Argentina", "#tokenization", "#bitcoin", "#regulation", "#blockchain"]
+}

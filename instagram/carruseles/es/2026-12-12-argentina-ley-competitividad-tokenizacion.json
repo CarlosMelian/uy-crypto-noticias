@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Argentina", "titulo": "Argentina propone emitir acciones y bonos en blockchain y aceptar cripto como garantía" },
+    { "tipo": "pasó", "texto": "El Gobierno envió al Congreso, el 4 de diciembre, el proyecto de Ley de Competitividad Financiera. Todavía no es ley." },
+    { "tipo": "pasó", "texto": "Acciones y bonos podrían emitirse y negociarse en blockchain sin pasar obligatoriamente por Caja de Valores. Y las criptomonedas podrían servir de garantía de préstamos." },
+    { "tipo": "dato", "cifra": "Artículo 35", "pie": "Un juez podría exigir al deudor sus claves privadas si incumple. La cláusula genera debate." },
+    { "tipo": "importa", "texto": "Pedir un préstamo sin vender tus bitcoin podría ser atractivo, pero una orden judicial sobre las claves podría exponer más fondos de los puestos en garantía." },
+    { "tipo": "mirar", "texto": "Falta ver si el Congreso cambia el artículo 35 y cuándo trata el proyecto." }
+  ],
+  "caption": "Argentina propone que acciones y bonos nazcan en blockchain sin pasar por Caja de Valores, y que las criptomonedas sirvan de garantía de préstamos. Una cláusula sobre claves privadas genera debate.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Argentina", "#tokenizacion", "#bitcoin", "#regulacion", "#blockchain"]
+}
