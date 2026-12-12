@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "2026-12-12-hylo-solana-exploit-5-millones",
+    "titulo": "Hackean Hylo, protocolo de Solana: el atacante se lleva unos USD 5,19 millones",
+    "texto": "🚨 Hylo, un protocolo DeFi de Solana, sufrió un ataque el 11 de diciembre: el atacante se llevó unos USD 5,19 millones en 12 segundos. Quienes tenían fondos en su Earn Pool cargaron con las pérdidas y su token cayó cerca de 78%.",
+    "fuente": {
+      "nombre": "The Block",
+      "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
+    }
+  },
+  {
+    "id": "2026-12-12-etf-bitcoin-cortan-racha-salidas",
+    "titulo": "Los ETF de bitcoin cortan seis semanas de salidas con USD 570,9 millones de entrada",
+    "texto": "📈 Los ETF de bitcoin de EE. UU. captaron USD 570,9 millones en la semana y cortaron seis semanas seguidas de retiros, que sumaron USD 7.780 millones. Pero el jueves y el viernes volvieron las salidas.",
+    "fuente": {
+      "nombre": "DiarioBitcoin",
+      "url": "https://www.diariobitcoin.com/altcoins/etf-de-bitcoin-rompen-seis-semanas-de-salidas-con-entradas-por-usd-5709-millones/"
+    }
+  },
+  {
+    "id": "2026-12-12-venezuela-detenidos-usdt-extorsion",
+    "titulo": "Cinco detenidos en Venezuela por usar USDT para mover dinero de extorsiones",
+    "texto": "🇻🇪 Cinco personas fueron detenidas en Aragua, Venezuela, por presunta vinculación con extorsión y tráfico de municiones. Según las autoridades, dos de ellas usaban USDT para enviar el dinero a cabecillas de bandas.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/sucesos/cinco-detenidos-venezuela-usar-usdt-lavar-dinero-extorsiones/"
+    }
+  }
+]
