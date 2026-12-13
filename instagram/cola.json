@@ -2,40 +2,6 @@
   "uycryptonoticias": {
     "pendientes": [
       {
-        "id": "2026-12-11-bitcoin-46000-td-cowen-recorta-meta",
-        "lang": "es",
-        "prioridad": 2,
-        "fechaNota": "2026-12-11T21:15:00.000Z",
-        "encolado": "2026-12-11T21:10:18.299Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-11-bitcoin-46000-td-cowen-recorta-meta/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-11-bitcoin-46000-td-cowen-recorta-meta/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-11-bitcoin-46000-td-cowen-recorta-meta/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-11-bitcoin-46000-td-cowen-recorta-meta/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-11-bitcoin-46000-td-cowen-recorta-meta/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-11-bitcoin-46000-td-cowen-recorta-meta/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-11-bitcoin-46000-td-cowen-recorta-meta/07.jpg"
-        ],
-        "caption": "Bitcoin cayó bajo USD 46.000 y TD Cowen recortó 34,6% su meta para fines de 2027, a USD 104.038.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Bitcoin #TDCowen #criptomonedas #mercado #LatAm"
-      },
-      {
-        "id": "2026-12-12-hylo-solana-exploit-5-millones",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-12T21:10:00.000Z",
-        "encolado": "2026-12-12T21:10:18.284Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-12-hylo-solana-exploit-5-millones/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-12-hylo-solana-exploit-5-millones/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-12-hylo-solana-exploit-5-millones/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-12-hylo-solana-exploit-5-millones/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-12-hylo-solana-exploit-5-millones/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-12-hylo-solana-exploit-5-millones/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-12-hylo-solana-exploit-5-millones/07.jpg"
-        ],
-        "caption": "Hylo, un protocolo DeFi de Solana, sufrió un ataque que dejó al atacante unos USD 5,19 millones. El Earn Pool perdió cerca de 78% de sus fondos.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Solana #DeFi #hackeo #stablecoins #criptomonedas"
-      },
-      {
         "id": "2026-12-13-ruffing-firmas-poscuanticas-bitcoin",
         "lang": "es",
         "prioridad": 2,
@@ -113,6 +79,12 @@
         "fecha": "2026-12-12",
         "mediaId": "18122233544087018",
         "publicadoEn": "2026-12-12T14:41:16.458Z"
+      },
+      {
+        "id": "2026-12-12-hylo-solana-exploit-5-millones",
+        "fecha": "2026-12-13",
+        "mediaId": "18134454569488199",
+        "publicadoEn": "2026-12-13T13:12:27.310Z"
       }
     ],
     "descartados": [
@@ -160,28 +132,16 @@
         "id": "2026-12-10-bitcoin-cae-48000-inflacion-nscale",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-12"
+      },
+      {
+        "id": "2026-12-11-bitcoin-46000-td-cowen-recorta-meta",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-13"
       }
     ]
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-11-bitcoin-46000-td-cowen-recorta-meta",
-        "lang": "en",
-        "prioridad": 2,
-        "fechaNota": "2026-12-11T21:15:00.000Z",
-        "encolado": "2026-12-11T21:10:18.301Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-11-bitcoin-46000-td-cowen-recorta-meta/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-11-bitcoin-46000-td-cowen-recorta-meta/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-11-bitcoin-46000-td-cowen-recorta-meta/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-11-bitcoin-46000-td-cowen-recorta-meta/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-11-bitcoin-46000-td-cowen-recorta-meta/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-11-bitcoin-46000-td-cowen-recorta-meta/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-11-bitcoin-46000-td-cowen-recorta-meta/07.jpg"
-        ],
-        "caption": "Bitcoin fell below $46,000 and TD Cowen cut its end-2027 target by 34.6%, to $104,038.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Bitcoin #TDCowen #crypto #markets #LatAm"
-      },
       {
         "id": "2026-12-12-argentina-ley-competitividad-tokenizacion",
         "lang": "en",
@@ -325,28 +285,16 @@
         "id": "2026-12-11-ledger-taproot-falla-app-bitcoin",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-13"
+      },
+      {
+        "id": "2026-12-11-bitcoin-46000-td-cowen-recorta-meta",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-13"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-11-bitcoin-46000-td-cowen-recorta-meta",
-        "lang": "pt",
-        "prioridad": 2,
-        "fechaNota": "2026-12-11T21:15:00.000Z",
-        "encolado": "2026-12-11T21:10:18.302Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-11-bitcoin-46000-td-cowen-recorta-meta/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-11-bitcoin-46000-td-cowen-recorta-meta/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-11-bitcoin-46000-td-cowen-recorta-meta/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-11-bitcoin-46000-td-cowen-recorta-meta/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-11-bitcoin-46000-td-cowen-recorta-meta/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-11-bitcoin-46000-td-cowen-recorta-meta/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-11-bitcoin-46000-td-cowen-recorta-meta/07.jpg"
-        ],
-        "caption": "O bitcoin caiu abaixo de US$ 46 mil e a TD Cowen cortou em 34,6% sua meta para o fim de 2027, para US$ 104.038.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Bitcoin #TDCowen #cripto #mercado #AméricaLatina"
-      },
       {
         "id": "2026-12-12-argentina-ley-competitividad-tokenizacion",
         "lang": "pt",
@@ -488,6 +436,11 @@
       },
       {
         "id": "2026-12-11-ledger-taproot-falla-app-bitcoin",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-13"
+      },
+      {
+        "id": "2026-12-11-bitcoin-46000-td-cowen-recorta-meta",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-13"
       }
