@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "id": "2026-12-13-ruffing-firmas-poscuanticas-bitcoin",
+    "titulo": "Un criptógrafo de Bitcoin pide migrar ya a nuevas firmas: \"debe ser la prioridad\"",
+    "texto": "🔐 Tim Ruffing, criptógrafo que participó en las firmas Schnorr de Bitcoin, pide que migrar a una nueva criptografía de firmas sea la prioridad del protocolo. Teme un ataque con un gran costo inicial, tras el cual romper cada clave saldría barato, y habla de 2027 como fecha posible.",
+    "fuente": {
+      "nombre": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046"
+    }
+  }
+]

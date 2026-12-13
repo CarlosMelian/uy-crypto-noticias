@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin cryptographer urges a move to new signatures: it \"has to be the top priority\"" },
+    { "tipo": "pasó", "texto": "Tim Ruffing, co-author of Bitcoin's Schnorr signatures, issued a warning after Anthropic and OpenAI researchers found weaknesses in internet cryptography." },
+    { "tipo": "pasó", "texto": "He fears a very expensive precomputation, after which breaking each key would be cheap. He suggests someone could start as early as 2027." },
+    { "tipo": "dato", "cifra": "2027", "pie": "The year when, according to Ruffing, someone could start breaking private keys." },
+    { "tipo": "importa", "texto": "For people saving in bitcoin against inflation, key security is the foundation. If a migration were needed, users and exchanges in the region might have to move funds." },
+    { "tipo": "mirar", "texto": "Whether OpenAI and Anthropic detail if the finding affects secp256k1, Bitcoin's curve." }
+  ],
+  "caption": "Bitcoin cryptographer Tim Ruffing says moving to new signature cryptography should be the protocol's top priority after a finding of cryptographic weaknesses.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Bitcoin", "#cryptography", "#security", "#crypto", "#LatAm"]
+}

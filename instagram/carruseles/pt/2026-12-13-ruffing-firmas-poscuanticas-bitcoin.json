@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Criptógrafo de Bitcoin pede migração para novas assinaturas: \"tem de ser a prioridade\"" },
+    { "tipo": "pasó", "texto": "Tim Ruffing, coautor das assinaturas Schnorr do Bitcoin, alertou após pesquisadores da Anthropic e da OpenAI acharem fraquezas na criptografia da internet." },
+    { "tipo": "pasó", "texto": "Ele teme um cálculo prévio muito caro, depois do qual quebrar cada chave sairia barato. Sugere que alguém poderia começar já em 2027." },
+    { "tipo": "dato", "cifra": "2027", "pie": "O ano em que, segundo Ruffing, alguém poderia começar a quebrar chaves privadas." },
+    { "tipo": "importa", "texto": "Para quem guarda patrimônio em bitcoin contra a inflação, a segurança das chaves é a base. Se fosse preciso migrar, usuários e corretoras da região poderiam ter de mover fundos." },
+    { "tipo": "mirar", "texto": "Se OpenAI e Anthropic detalham se a descoberta afeta a secp256k1, a curva do Bitcoin." }
+  ],
+  "caption": "O criptógrafo de Bitcoin Tim Ruffing diz que migrar para novas assinaturas deve ser a prioridade do protocolo após a descoberta de fraquezas criptográficas.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#Bitcoin", "#criptografia", "#segurança", "#criptomoedas", "#LatAm"]
+}

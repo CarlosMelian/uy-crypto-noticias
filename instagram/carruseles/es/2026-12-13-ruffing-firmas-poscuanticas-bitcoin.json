@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Un criptógrafo de Bitcoin pide migrar ya a nuevas firmas: \"debe ser la prioridad\"" },
+    { "tipo": "pasó", "texto": "Tim Ruffing, coautor de las firmas Schnorr de Bitcoin, advirtió tras el hallazgo de debilidades criptográficas por parte de investigadores de Anthropic y OpenAI." },
+    { "tipo": "pasó", "texto": "Teme un cálculo previo muy caro, tras el cual romper cada clave saldría barato. Sugiere que alguien podría empezar ya en 2027." },
+    { "tipo": "dato", "cifra": "2027", "pie": "El año en que, según Ruffing, alguien podría empezar a romper claves privadas." },
+    { "tipo": "importa", "texto": "Para quien ahorra en bitcoin frente a la inflación, la seguridad de las claves es la base. Si hiciera falta migrar, usuarios y exchanges de la región podrían tener que mover fondos." },
+    { "tipo": "mirar", "texto": "Si OpenAI y Anthropic detallan si el hallazgo afecta a secp256k1, la curva de Bitcoin." }
+  ],
+  "caption": "Tim Ruffing, criptógrafo de Bitcoin, pide que migrar a nuevas firmas sea la prioridad del protocolo tras un hallazgo de debilidades criptográficas.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Bitcoin", "#criptografía", "#seguridad", "#criptomonedas", "#LatAm"]
+}
