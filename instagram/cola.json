@@ -149,23 +149,6 @@
   "uycryptonews": {
     "pendientes": [
       {
-        "id": "2026-12-11-ledger-taproot-falla-app-bitcoin",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-11T12:10:00.000Z",
-        "encolado": "2026-12-11T12:10:47.667Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-11-ledger-taproot-falla-app-bitcoin/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-11-ledger-taproot-falla-app-bitcoin/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-11-ledger-taproot-falla-app-bitcoin/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-11-ledger-taproot-falla-app-bitcoin/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-11-ledger-taproot-falla-app-bitcoin/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-11-ledger-taproot-falla-app-bitcoin/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-11-ledger-taproot-falla-app-bitcoin/07.jpg"
-        ],
-        "caption": "Ledger confirmed a flaw in older versions of its bitcoin app that could expose the keys of Taproot addresses. Version 2.6.0 fixes it.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Ledger #Bitcoin #Taproot #security #crypto"
-      },
-      {
         "id": "2026-12-11-bitcoin-46000-td-cowen-recorta-meta",
         "lang": "en",
         "prioridad": 2,
@@ -303,28 +286,16 @@
         "id": "2026-12-10-bitcoin-cae-48000-inflacion-nscale",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-12"
+      },
+      {
+        "id": "2026-12-11-ledger-taproot-falla-app-bitcoin",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-13"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-11-ledger-taproot-falla-app-bitcoin",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-11T12:10:00.000Z",
-        "encolado": "2026-12-11T12:10:47.668Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-11-ledger-taproot-falla-app-bitcoin/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-11-ledger-taproot-falla-app-bitcoin/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-11-ledger-taproot-falla-app-bitcoin/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-11-ledger-taproot-falla-app-bitcoin/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-11-ledger-taproot-falla-app-bitcoin/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-11-ledger-taproot-falla-app-bitcoin/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-11-ledger-taproot-falla-app-bitcoin/07.jpg"
-        ],
-        "caption": "A Ledger confirmou uma falha em versões antigas de seu app de bitcoin que poderia expor a chave de endereços Taproot. A versão 2.6.0 corrige.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Ledger #Bitcoin #Taproot #seguranca #criptomoedas"
-      },
       {
         "id": "2026-12-11-bitcoin-46000-td-cowen-recorta-meta",
         "lang": "pt",
@@ -463,6 +434,11 @@
         "id": "2026-12-10-bitcoin-cae-48000-inflacion-nscale",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-12"
+      },
+      {
+        "id": "2026-12-11-ledger-taproot-falla-app-bitcoin",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-13"
       }
     ]
   }
