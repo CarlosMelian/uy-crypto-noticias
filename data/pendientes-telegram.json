@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "2026-12-13-a7-usdt-10-mil-millones-sanciones",
+    "titulo": "A7, la firma rusa sancionada, movió más de USD 10.000 millones en USDT, según el FT",
+    "texto": "🔎 Un reportaje del Financial Times, según The Block, revela que A7, una firma de pagos rusa sancionada por EE. UU., movió más de USD 10.000 millones en USDT en seis meses de 2025 para que empresas rusas pagaran importaciones. Tether congeló seis de las 169 billeteras identificadas.",
+    "fuente": {
+      "nombre": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059"
+    }
+  },
+  {
+    "id": "2026-12-13-strategy-recompras-strc-superan-bitcoin",
+    "titulo": "Strategy gastó USD 2.020 millones en recomprar acciones preferentes y solo 378 millones en bitcoin",
+    "texto": "🟠 Según The Block, Strategy gastó USD 2.020 millones en recomprar acciones preferentes STRC entre el 1 de octubre y el 6 de diciembre, frente a USD 378,3 millones en bitcoin. Saylor publicó un gráfico que sugiere otra compra esta semana.",
+    "fuente": {
+      "nombre": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068"
+    }
+  },
+  {
+    "id": "2026-12-13-circle-usdc-emision-neta-1200-millones",
+    "titulo": "Circle suma USD 1.200 millones netos en USDC en una semana, tras un año de reembolsos",
+    "texto": "💵 Circle registró una emisión neta de USD 1.200 millones en USDC en la semana al 10 de diciembre, tras USD 8.700 millones en reembolsos en el último año. La oferta circulante ronda los USD 68.300 millones.",
+    "fuente": {
+      "nombre": "DiarioBitcoin",
+      "url": "https://www.diariobitcoin.com/criptomonedas/circle-suma-usd-1-200-millones-en-usdc-tras-un-ano-de-reembolsos/"
+    }
+  }
+]

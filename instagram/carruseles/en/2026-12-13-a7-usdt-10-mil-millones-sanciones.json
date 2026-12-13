@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "USDT", "titulo": "Sanctioned Russian firm A7 moved over $10 billion in USDT, FT reports" },
+    { "tipo": "pasó", "texto": "A Financial Times investigation based on leaked files shows A7 used USDT to help Russian companies pay for imports despite sanctions." },
+    { "tipo": "pasó", "texto": "The FT identified 169 A7 wallets. Tether froze six of them in August and November 2025." },
+    { "tipo": "dato", "cifra": "$10.8B", "pie": "What A7's 169 wallets received in USDT, according to the FT." },
+    { "tipo": "importa", "texto": "In Latin America, USDT is used to save in dollars and receive remittances. Cases like this could raise pressure on exchanges that handle stablecoins, with stricter identity checks." },
+    { "tipo": "mirar", "texto": "Whether FinCEN's proposal against A7's network advances and how Tether and exchanges respond." }
+  ],
+  "caption": "According to the Financial Times, Russian firm A7 moved over $10 billion in USDT to get around sanctions.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#USDT", "#Tether", "#stablecoins", "#crypto", "#LatAm"]
+}

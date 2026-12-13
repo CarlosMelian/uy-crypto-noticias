@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "USDT", "titulo": "A7, firma rusa sancionada, movió más de USD 10.000 millones en USDT" },
+    { "tipo": "pasó", "texto": "Una investigación del Financial Times, con archivos filtrados, muestra que A7 usó USDT para que empresas rusas pagaran importaciones pese a las sanciones." },
+    { "tipo": "pasó", "texto": "El FT identificó 169 billeteras de A7. Tether congeló seis de ellas en agosto y noviembre de 2025." },
+    { "tipo": "dato", "cifra": "USD 10.800 M", "pie": "Lo que recibieron en USDT las 169 billeteras de A7, según el FT." },
+    { "tipo": "importa", "texto": "En la región el USDT sirve para ahorrar en dólares y cobrar remesas. Casos así podrían aumentar la presión sobre los exchanges que operan con stablecoins, con más controles de identidad." },
+    { "tipo": "mirar", "texto": "Si avanza la propuesta de la FinCEN contra la red de A7 y cómo responden Tether y los exchanges." }
+  ],
+  "caption": "Según el Financial Times, la firma rusa A7 movió más de USD 10.000 millones en USDT para evadir sanciones.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#USDT", "#Tether", "#stablecoins", "#criptomonedas", "#LatAm"]
+}
