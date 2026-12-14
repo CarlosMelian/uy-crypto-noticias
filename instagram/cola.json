@@ -17,23 +17,6 @@
           "https://uycryptonews.com/instagram/es/2026-12-13-ruffing-firmas-poscuanticas-bitcoin/07.jpg"
         ],
         "caption": "Tim Ruffing, criptógrafo de Bitcoin, pide que migrar a nuevas firmas sea la prioridad del protocolo tras un hallazgo de debilidades criptográficas.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Bitcoin #criptografía #seguridad #criptomonedas #LatAm"
-      },
-      {
-        "id": "2026-12-13-a7-usdt-10-mil-millones-sanciones",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-13T21:15:00.000Z",
-        "encolado": "2026-12-13T21:10:02.412Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-13-a7-usdt-10-mil-millones-sanciones/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-13-a7-usdt-10-mil-millones-sanciones/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-13-a7-usdt-10-mil-millones-sanciones/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-13-a7-usdt-10-mil-millones-sanciones/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-13-a7-usdt-10-mil-millones-sanciones/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-13-a7-usdt-10-mil-millones-sanciones/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-13-a7-usdt-10-mil-millones-sanciones/07.jpg"
-        ],
-        "caption": "Según el Financial Times, la firma rusa A7 movió más de USD 10.000 millones en USDT para evadir sanciones.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#USDT #Tether #stablecoins #criptomonedas #LatAm"
       }
     ],
     "publicados": [
@@ -102,6 +85,12 @@
         "fecha": "2026-12-13",
         "mediaId": "18134454569488199",
         "publicadoEn": "2026-12-13T13:12:27.310Z"
+      },
+      {
+        "id": "2026-12-13-a7-usdt-10-mil-millones-sanciones",
+        "fecha": "2026-12-14",
+        "mediaId": "17926466367463916",
+        "publicadoEn": "2026-12-14T13:52:40.317Z"
       }
     ],
     "descartados": [
@@ -159,23 +148,6 @@
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-12-hylo-solana-exploit-5-millones",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-12T21:10:00.000Z",
-        "encolado": "2026-12-12T21:10:18.286Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-12-hylo-solana-exploit-5-millones/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-12-hylo-solana-exploit-5-millones/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-12-hylo-solana-exploit-5-millones/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-12-hylo-solana-exploit-5-millones/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-12-hylo-solana-exploit-5-millones/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-12-hylo-solana-exploit-5-millones/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-12-hylo-solana-exploit-5-millones/07.jpg"
-        ],
-        "caption": "Hylo, a Solana DeFi protocol, was hit by an attack that netted the attacker about $5.19 million. The Earn Pool lost about 78% of its funds.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Solana #DeFi #hack #stablecoins #crypto"
-      },
       {
         "id": "2026-12-13-ruffing-firmas-poscuanticas-bitcoin",
         "lang": "en",
@@ -312,28 +284,16 @@
         "id": "2026-12-12-argentina-ley-competitividad-tokenizacion",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-14"
+      },
+      {
+        "id": "2026-12-12-hylo-solana-exploit-5-millones",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-14"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-12-hylo-solana-exploit-5-millones",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-12T21:10:00.000Z",
-        "encolado": "2026-12-12T21:10:18.287Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-12-hylo-solana-exploit-5-millones/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-12-hylo-solana-exploit-5-millones/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-12-hylo-solana-exploit-5-millones/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-12-hylo-solana-exploit-5-millones/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-12-hylo-solana-exploit-5-millones/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-12-hylo-solana-exploit-5-millones/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-12-hylo-solana-exploit-5-millones/07.jpg"
-        ],
-        "caption": "A Hylo, protocolo DeFi da Solana, sofreu um ataque que rendeu ao invasor cerca de US$ 5,19 milhões. O Earn Pool perdeu cerca de 78% dos fundos.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Solana #DeFi #hack #stablecoins #criptomoedas"
-      },
       {
         "id": "2026-12-13-ruffing-firmas-poscuanticas-bitcoin",
         "lang": "pt",
@@ -468,6 +428,11 @@
       },
       {
         "id": "2026-12-12-argentina-ley-competitividad-tokenizacion",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-14"
+      },
+      {
+        "id": "2026-12-12-hylo-solana-exploit-5-millones",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-14"
       }
