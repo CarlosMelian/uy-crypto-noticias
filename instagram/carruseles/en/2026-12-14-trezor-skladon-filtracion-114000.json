@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Trezor", "titulo": "Trezor's shipping partner leaked data on 114,133 more customers" },
+    { "tipo": "pasó", "texto": "Skladon, Trezor's logistics partner, confirmed two new leaks: 10,169 recent customers and 103,964 older orders, mostly from 2021." },
+    { "tipo": "pasó", "texto": "Names, phone numbers, addresses, emails and order details were exposed. Trezor says no keys, PINs or recovery phrases were affected." },
+    { "tipo": "dato", "cifra": "114,133", "pie": "Trezor customers whose data Skladon leaked in two new datasets." },
+    { "tipo": "importa", "texto": "Latin Americans who bought a hardware wallet to protect their savings could have personal data at stake, not just funds. A name and address, plus the purchase, could feed scams or extortion." },
+    { "tipo": "mirar", "texto": "Whether Trezor publishes a combined count and when Anonymous Pickup reaches the US." }
+  ],
+  "caption": "Trezor confirmed that its shipping partner Skladon leaked data on 114,133 more customers. No keys or recovery phrases were affected, but phishing texts are circulating.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Trezor", "#cryptosecurity", "#hardwarewallet", "#crypto", "#LatAm"]
+}

@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "2026-12-14-venezuela-usdt-p2p-brecha-bcv",
+    "titulo": "Comprar o vender USDT en Venezuela cuesta hasta 18 % más que la tasa oficial del BCV",
+    "texto": "🇻🇪 Una auditoría de siete mercados P2P midió cuánto cuesta realmente operar USDT en Venezuela: la mediana de venta estuvo 17,2 % por encima de la tasa del BCV, y el diferencial ejecutable va de 1,14 % a 9,96 % según la plataforma.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/comunidad/adopcion/lo-cuestan-realmente-usdt-venezuela-mas-alla-bcv/"
+    }
+  },
+  {
+    "id": "2026-12-14-kraken-prestamos-usdc-garantia-bitcoin",
+    "titulo": "Kraken lanza préstamos en USDC con bitcoin como garantía, al 6,5 %",
+    "texto": "🏦 Kraken lanzó Onchain Borrow: préstamos en USDC con bitcoin como garantía, a una tasa de 6,5 % y hasta el 84 % del valor aportado. Si la deuda llega al 87 % del colateral, empieza la liquidación. Llega con bitcoin cerca de USD 46.700.",
+    "fuente": {
+      "nombre": "DiarioBitcoin",
+      "url": "https://www.diariobitcoin.com/bitcoin/kraken-presta-usdc-contra-btc-con-una-tasa-de-65-en-plena-caida-del-precio/"
+    }
+  },
+  {
+    "id": "2026-12-14-trezor-skladon-filtracion-114000",
+    "titulo": "Trezor confirma que su socio logístico filtró datos de otros 114.133 clientes",
+    "texto": "🔐 Trezor informó que su socio de envíos Skladon filtró dos nuevos conjuntos de datos que suman 114.133 clientes: nombres, direcciones, teléfonos y correos. No hay claves ni frases de recuperación afectadas, pero ya circulan mensajes de phishing por SMS.",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/trezor-says-skladon-leaked-two-datsets"
+    }
+  }
+]

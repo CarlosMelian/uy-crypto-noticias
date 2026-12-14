@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Trezor", "titulo": "Parceiro de envios da Trezor vazou dados de mais 114.133 clientes" },
+    { "tipo": "pasó", "texto": "A Skladon, parceira logística da Trezor, confirmou dois novos vazamentos: 10.169 clientes recentes e 103.964 pedidos antigos, a maioria de 2021." },
+    { "tipo": "pasó", "texto": "Nomes, telefones, endereços, e-mails e detalhes do pedido foram expostos. A Trezor diz que chaves, PINs e frases de recuperação não foram afetados." },
+    { "tipo": "dato", "cifra": "114.133", "pie": "Clientes da Trezor cujos dados a Skladon vazou em dois novos conjuntos." },
+    { "tipo": "importa", "texto": "Quem comprou uma carteira física para proteger a poupança poderia ter dados pessoais expostos, não só fundos. Nome e endereço, junto com a compra, poderiam alimentar golpes ou extorsão." },
+    { "tipo": "mirar", "texto": "Se a Trezor divulgará um número combinado e quando o retiro anônimo chega aos EUA." }
+  ],
+  "caption": "A Trezor confirmou que sua parceira de envios Skladon vazou dados de mais 114.133 clientes. Chaves e frases de recuperação não foram afetadas, mas circulam mensagens de phishing.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#Trezor", "#segurancacripto", "#carteirafisica", "#criptomoedas", "#AmericaLatina"]
+}

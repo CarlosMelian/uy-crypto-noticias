@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Trezor", "titulo": "Trezor: su socio de envíos filtró datos de otros 114.133 clientes" },
+    { "tipo": "pasó", "texto": "Skladon, el socio logístico de Trezor, confirmó dos nuevas filtraciones: 10.169 clientes recientes y 103.964 pedidos antiguos, la mayoría de 2021." },
+    { "tipo": "pasó", "texto": "Se expusieron nombres, teléfonos, direcciones, correos y detalles del pedido. Trezor dice que no hay claves, PIN ni frases de recuperación afectados." },
+    { "tipo": "dato", "cifra": "114.133", "pie": "Clientes de Trezor cuyos datos filtró Skladon en dos nuevos conjuntos." },
+    { "tipo": "importa", "texto": "Quien compró una billetera física para proteger sus ahorros podría tener expuestos sus datos, no solo sus fondos. Nombre y dirección, junto con la compra, podrían usarse en estafas o extorsión." },
+    { "tipo": "mirar", "texto": "Si Trezor publica una cifra combinada de afectados y cuándo llega el retiro anónimo a EE. UU." }
+  ],
+  "caption": "Trezor confirmó que su socio de envíos Skladon filtró datos de otros 114.133 clientes. No hay claves ni frases de recuperación afectadas, pero ya circulan mensajes de phishing.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Trezor", "#seguridad", "#billeterasfrias", "#criptomonedas", "#LatAm"]
+}
