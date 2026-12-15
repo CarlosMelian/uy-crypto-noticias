@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Ledger", "titulo": "Ledger rastreia falha de chaves Taproot do Bitcoin até erro em números aleatórios" },
+    { "tipo": "pasó", "texto": "Uma função do sistema da Ledger que gera números aleatórios tinha os seis bits mais baixos sempre iguais. Com assinaturas suficientes, dava para deduzir a chave privada." },
+    { "tipo": "pasó", "texto": "Oito aplicativos foram afetados, entre eles o de Bitcoin. As frases de recuperação e o gerador por hardware não foram afetados." },
+    { "tipo": "dato", "cifra": "8 apps", "pie": "Aplicativos da Ledger afetados, incluindo o de Bitcoin." },
+    { "tipo": "importa", "texto": "Quem guarda poupança em bitcoin numa Ledger e usou endereços Taproot poderia precisar conferir a versão e mover os fundos, seguindo só as instruções oficiais." },
+    { "tipo": "mirar", "texto": "Se a Ledger atualizar o valor roubado e se anunciar compensação." }
+  ],
+  "caption": "A Ledger publicou o relatório técnico da falha que permitiu recuperar chaves de contas Taproot: números aleatórios enviesados no sistema operacional. Se você assinou de um endereço bc1p com um app anterior à versão 2.6.0, a Ledger pede para mover os fundos.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#Ledger", "#Bitcoin", "#segurança", "#carteiradehardware", "#LatAm"]
+}

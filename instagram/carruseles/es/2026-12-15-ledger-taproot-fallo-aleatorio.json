@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Ledger", "titulo": "Ledger explica el fallo que expuso claves de cuentas Taproot de Bitcoin" },
+    { "tipo": "pasó", "texto": "Una función del sistema de Ledger que genera números aleatorios tenía sus seis bits más bajos siempre iguales. Con suficientes firmas, se podía deducir la clave privada." },
+    { "tipo": "pasó", "texto": "Afectó a ocho aplicaciones, entre ellas Bitcoin. Las frases de recuperación y el generador por hardware no se vieron afectados." },
+    { "tipo": "dato", "cifra": "8 apps", "pie": "Aplicaciones de Ledger afectadas, entre ellas la de Bitcoin." },
+    { "tipo": "importa", "texto": "Quien guarda su ahorro en bitcoin con una Ledger y usó direcciones Taproot podría necesitar revisar su versión y mover los fondos, siguiendo solo las instrucciones oficiales." },
+    { "tipo": "mirar", "texto": "Si Ledger actualiza la cifra de lo robado y si anuncia compensación." }
+  ],
+  "caption": "Ledger publicó el informe técnico del fallo que permitió recuperar claves de cuentas Taproot: números aleatorios con sesgo en su sistema operativo. Si firmaste desde una dirección bc1p con una app anterior a la 2.6.0, Ledger pide mover los fondos.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Ledger", "#Bitcoin", "#seguridad", "#billeterasfrias", "#LatAm"]
+}

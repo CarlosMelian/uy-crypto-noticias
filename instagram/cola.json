@@ -17,6 +17,23 @@
           "https://uycryptonews.com/instagram/es/2026-12-14-trezor-skladon-filtracion-114000/07.jpg"
         ],
         "caption": "Trezor confirmó que su socio de envíos Skladon filtró datos de otros 114.133 clientes. No hay claves ni frases de recuperación afectadas, pero ya circulan mensajes de phishing.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Trezor #seguridad #billeterasfrias #criptomonedas #LatAm"
+      },
+      {
+        "id": "2026-12-15-ledger-taproot-fallo-aleatorio",
+        "lang": "es",
+        "prioridad": 3,
+        "fechaNota": "2026-12-15T21:15:00.000Z",
+        "encolado": "2026-12-15T21:10:43.934Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/es/2026-12-15-ledger-taproot-fallo-aleatorio/01.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-15-ledger-taproot-fallo-aleatorio/02.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-15-ledger-taproot-fallo-aleatorio/03.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-15-ledger-taproot-fallo-aleatorio/04.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-15-ledger-taproot-fallo-aleatorio/05.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-15-ledger-taproot-fallo-aleatorio/06.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-15-ledger-taproot-fallo-aleatorio/07.jpg"
+        ],
+        "caption": "Ledger publicó el informe técnico del fallo que permitió recuperar claves de cuentas Taproot: números aleatorios con sesgo en su sistema operativo. Si firmaste desde una dirección bc1p con una app anterior a la 2.6.0, Ledger pide mover los fondos.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Ledger #Bitcoin #seguridad #billeterasfrias #LatAm"
       }
     ],
     "publicados": [
@@ -192,6 +209,23 @@
           "https://uycryptonews.com/instagram/en/2026-12-15-bitcoin-cae-45000-acciones-minimos/07.jpg"
         ],
         "caption": "Bitcoin fell to $45,000 and later dipped to around $44,000 on a day of equity selloffs and a strong dollar. Strategy and several miners closed at 52-week lows.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Bitcoin #crypto #markets #Strategy"
+      },
+      {
+        "id": "2026-12-15-ledger-taproot-fallo-aleatorio",
+        "lang": "en",
+        "prioridad": 3,
+        "fechaNota": "2026-12-15T21:15:00.000Z",
+        "encolado": "2026-12-15T21:10:43.936Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/en/2026-12-15-ledger-taproot-fallo-aleatorio/01.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-15-ledger-taproot-fallo-aleatorio/02.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-15-ledger-taproot-fallo-aleatorio/03.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-15-ledger-taproot-fallo-aleatorio/04.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-15-ledger-taproot-fallo-aleatorio/05.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-15-ledger-taproot-fallo-aleatorio/06.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-15-ledger-taproot-fallo-aleatorio/07.jpg"
+        ],
+        "caption": "Ledger published the technical report on the flaw that let attackers recover keys from Taproot accounts: biased random numbers in its operating system. If you signed from a bc1p address with an app older than 2.6.0, Ledger says to move your funds.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Ledger #Bitcoin #cryptosecurity #hardwarewallet #LatAm"
       }
     ],
     "publicados": [],
@@ -348,6 +382,23 @@
           "https://uycryptonews.com/instagram/pt/2026-12-15-bitcoin-cae-45000-acciones-minimos/07.jpg"
         ],
         "caption": "O bitcoin caiu para US$ 45 mil e depois rondou os US$ 44 mil em um dia de vendas nas bolsas e dólar forte. Strategy e várias mineradoras fecharam em mínimas de 52 semanas.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Bitcoin #criptomoedas #mercado #Strategy"
+      },
+      {
+        "id": "2026-12-15-ledger-taproot-fallo-aleatorio",
+        "lang": "pt",
+        "prioridad": 3,
+        "fechaNota": "2026-12-15T21:15:00.000Z",
+        "encolado": "2026-12-15T21:10:43.936Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/pt/2026-12-15-ledger-taproot-fallo-aleatorio/01.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-15-ledger-taproot-fallo-aleatorio/02.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-15-ledger-taproot-fallo-aleatorio/03.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-15-ledger-taproot-fallo-aleatorio/04.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-15-ledger-taproot-fallo-aleatorio/05.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-15-ledger-taproot-fallo-aleatorio/06.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-15-ledger-taproot-fallo-aleatorio/07.jpg"
+        ],
+        "caption": "A Ledger publicou o relatório técnico da falha que permitiu recuperar chaves de contas Taproot: números aleatórios enviesados no sistema operacional. Se você assinou de um endereço bc1p com um app anterior à versão 2.6.0, a Ledger pede para mover os fundos.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Ledger #Bitcoin #segurança #carteiradehardware #LatAm"
       }
     ],
     "publicados": [],

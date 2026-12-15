@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Ledger", "titulo": "Ledger traces the Bitcoin Taproot key flaw to a random-number bug" },
+    { "tipo": "pasó", "texto": "A Ledger OS function that generates random numbers had its six lowest bits always the same. With enough signatures, an attacker could work out the private key." },
+    { "tipo": "pasó", "texto": "Eight apps were affected, Bitcoin among them. Recovery phrases and the hardware random number generator were not affected." },
+    { "tipo": "dato", "cifra": "8 apps", "pie": "Ledger apps affected, including the Bitcoin app." },
+    { "tipo": "importa", "texto": "Anyone in Latin America who saves in bitcoin on a Ledger and used Taproot addresses may need to check their version and move funds, following only the official instructions." },
+    { "tipo": "mirar", "texto": "Whether Ledger updates the amount stolen and whether it announces compensation." }
+  ],
+  "caption": "Ledger published the technical report on the flaw that let attackers recover keys from Taproot accounts: biased random numbers in its operating system. If you signed from a bc1p address with an app older than 2.6.0, Ledger says to move your funds.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Ledger", "#Bitcoin", "#cryptosecurity", "#hardwarewallet", "#LatAm"]
+}
