@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin cae a USD 44.000 y las acciones ligadas a bitcoin tocan mínimos" },
+    { "tipo": "pasó", "texto": "Bitcoin cayó a USD 45.000 el lunes por la noche, su nivel más bajo desde el 6 de diciembre, y después rondó los USD 44.000." },
+    { "tipo": "pasó", "texto": "Las bolsas de EE. UU. ya habían bajado y el dólar se fortalece. La Fed subió las tasas a un rango de 4,00 % a 4,25 % el 9 de diciembre." },
+    { "tipo": "dato", "cifra": "-24 %", "pie": "Lo que bitcoin acumula de baja en diciembre, según Bitcoin Magazine." },
+    { "tipo": "importa", "texto": "Quien ahorra en bitcoin frente a monedas locales débiles podría ver cómo el activo pierde valor en dólares justo cuando el dólar se fortalece." },
+    { "tipo": "mirar", "texto": "Las decisiones de bancos centrales, los flujos de los ETF de bitcoin y si el precio recupera los USD 45.000." }
+  ],
+  "caption": "Bitcoin cayó a USD 45.000 y luego rondó los 44.000 en un día de ventas en bolsas y dólar fuerte. Strategy y varias mineras cerraron en mínimos de 52 semanas.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Bitcoin", "#criptomonedas", "#mercados", "#Strategy"]
+}

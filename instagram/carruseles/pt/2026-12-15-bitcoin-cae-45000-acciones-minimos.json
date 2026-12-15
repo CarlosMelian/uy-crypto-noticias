@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin cai para US$ 44 mil e ações ligadas ao bitcoin tocam mínimas" },
+    { "tipo": "pasó", "texto": "O bitcoin caiu para US$ 45 mil na noite de segunda, seu menor nível desde 6 de dezembro, e depois rondou os US$ 44 mil." },
+    { "tipo": "pasó", "texto": "As bolsas dos EUA já tinham recuado e o dólar se fortalece. O Fed subiu os juros para a faixa de 4,00% a 4,25% em 9 de dezembro." },
+    { "tipo": "dato", "cifra": "-24%", "pie": "A queda acumulada do bitcoin em dezembro, segundo a Bitcoin Magazine." },
+    { "tipo": "importa", "texto": "Quem guarda bitcoin diante de moedas locais fracas poderia ver o ativo perder valor em dólares justamente quando o dólar se fortalece." },
+    { "tipo": "mirar", "texto": "As decisões de bancos centrais, os fluxos dos ETFs de bitcoin e se o preço recupera os US$ 45 mil." }
+  ],
+  "caption": "O bitcoin caiu para US$ 45 mil e depois rondou os US$ 44 mil em um dia de vendas nas bolsas e dólar forte. Strategy e várias mineradoras fecharam em mínimas de 52 semanas.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#Bitcoin", "#criptomoedas", "#mercado", "#Strategy"]
+}

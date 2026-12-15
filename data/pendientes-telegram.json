@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "2026-12-15-bitcoin-cae-45000-acciones-minimos",
+    "titulo": "Bitcoin cae a USD 44.000 y las acciones ligadas a bitcoin tocan mínimos",
+    "texto": "📉 Bitcoin cayó a USD 45.000 el lunes por la noche y luego rondó los 44.000, en un día de ventas en bolsas y dólar fuerte. Strategy y varias mineras cerraron en mínimos de 52 semanas.",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000"
+    }
+  },
+  {
+    "id": "2026-12-15-occ-stablecoins-genius-18-enero",
+    "titulo": "EE. UU. abre las solicitudes para emisores de stablecoins con plazo al 18 de enero",
+    "texto": "🏛️ La OCC de EE. UU. abrió el proceso para que los emisores de stablecoins de pago pidan su licencia. Tienen unas cinco semanas: la ley GENIUS exige cumplimiento desde el 18 de enero de 2027.",
+    "fuente": {
+      "nombre": "Decrypt",
+      "url": "https://decrypt.co/385114/stablecoin-issuers-five-weeks-genius-act-deadline-occ-opens-doors"
+    }
+  },
+  {
+    "id": "2026-12-15-binance-falla-ios-hotd0g-wallets",
+    "titulo": "Binance advierte de una falla de iOS que pondría en riesgo billeteras en iPhone",
+    "texto": "⚠️ Binance advirtió de una falla de iOS llamada Hotd0g que permitiría a una app maliciosa acceder a archivos de otras apps y a la biblioteca de fotos. Ojo con las capturas de frases semilla.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/seguridad-bitcoin/binance-advierte-falla-ios-pone-riesgo-wallets-iphone/"
+    }
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin slides to $44,000 as bitcoin-linked stocks hit lows" },
+    { "tipo": "pasó", "texto": "Bitcoin fell to $45,000 on Monday evening, its lowest level since Dec. 6, and later dipped to around $44,000." },
+    { "tipo": "pasó", "texto": "U.S. stocks had already dropped and the dollar is strengthening. The Fed raised rates to a 4.00% to 4.25% range on Dec. 9." },
+    { "tipo": "dato", "cifra": "-24%", "pie": "Bitcoin's decline so far in December, according to Bitcoin Magazine." },
+    { "tipo": "importa", "texto": "People saving in bitcoin against weak local currencies could see the asset lose dollar value just as the dollar strengthens." },
+    { "tipo": "mirar", "texto": "Central bank decisions, bitcoin ETF flows, and whether the price recovers $45,000." }
+  ],
+  "caption": "Bitcoin fell to $45,000 and later dipped to around $44,000 on a day of equity selloffs and a strong dollar. Strategy and several miners closed at 52-week lows.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Bitcoin", "#crypto", "#markets", "#Strategy"]
+}
