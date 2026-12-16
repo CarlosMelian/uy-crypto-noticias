@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "2026-12-16-bitso-cuentas-mexc-tesoro-eeuu",
+    "titulo": "Bitso cerrará cuentas que envíen o reciban fondos vinculados a MEXC",
+    "texto": "🚫 Bitso avisó que podría cancelar de forma permanente las cuentas que envíen o reciban fondos vinculados a MEXC, incluso a través de intermediarios. Dice que cumple una orden del Tesoro de EE. UU.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/regulacion/bitso-cerrara-cuentas-criptomonedas-vinculadas-mexc/"
+    }
+  },
+  {
+    "id": "2026-12-16-uif-argentina-reportes-sospechosos-cripto",
+    "titulo": "La UIF argentina analizó 1.288 reportes sospechosos de plataformas cripto",
+    "texto": "🇦🇷 La UIF de Argentina presentó el análisis de 1.288 reportes de operaciones sospechosas enviados por plataformas cripto entre 2024 y 2025, y dio una primera devolución formal al sector.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/regulacion/1200-reportes-sospechosos-criptomonedas-lupa-uif-argentina/"
+    }
+  },
+  {
+    "id": "2026-12-16-usdt-supera-eth-capitalizacion",
+    "titulo": "USDT vuelve a superar a Ether en capitalización en plena caída del mercado",
+    "texto": "💵 USDT superó otra vez a ETH en capitalización: USD 171.510 millones contra 164.070 millones, según CoinMarketCap. Solo bitcoin queda por encima de la stablecoin de Tether.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/mercados/usdt-capitalizacion-mercado-eth-crisis-criptografica/"
+    }
+  }
+]
