@@ -2,23 +2,6 @@
   "uycryptonoticias": {
     "pendientes": [
       {
-        "id": "2026-12-14-trezor-skladon-filtracion-114000",
-        "lang": "es",
-        "prioridad": 2,
-        "fechaNota": "2026-12-14T21:06:00.000Z",
-        "encolado": "2026-12-14T21:10:52.414Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-14-trezor-skladon-filtracion-114000/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-14-trezor-skladon-filtracion-114000/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-14-trezor-skladon-filtracion-114000/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-14-trezor-skladon-filtracion-114000/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-14-trezor-skladon-filtracion-114000/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-14-trezor-skladon-filtracion-114000/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-14-trezor-skladon-filtracion-114000/07.jpg"
-        ],
-        "caption": "Trezor confirmó que su socio de envíos Skladon filtró datos de otros 114.133 clientes. No hay claves ni frases de recuperación afectadas, pero ya circulan mensajes de phishing.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Trezor #seguridad #billeterasfrias #criptomonedas #LatAm"
-      },
-      {
         "id": "2026-12-15-ledger-taproot-fallo-aleatorio",
         "lang": "es",
         "prioridad": 3,
@@ -171,28 +154,16 @@
         "id": "2026-12-13-ruffing-firmas-poscuanticas-bitcoin",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-15"
+      },
+      {
+        "id": "2026-12-14-trezor-skladon-filtracion-114000",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-16"
       }
     ]
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-14-trezor-skladon-filtracion-114000",
-        "lang": "en",
-        "prioridad": 2,
-        "fechaNota": "2026-12-14T21:06:00.000Z",
-        "encolado": "2026-12-14T21:10:52.416Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-14-trezor-skladon-filtracion-114000/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-14-trezor-skladon-filtracion-114000/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-14-trezor-skladon-filtracion-114000/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-14-trezor-skladon-filtracion-114000/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-14-trezor-skladon-filtracion-114000/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-14-trezor-skladon-filtracion-114000/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-14-trezor-skladon-filtracion-114000/07.jpg"
-        ],
-        "caption": "Trezor confirmed that its shipping partner Skladon leaked data on 114,133 more customers. No keys or recovery phrases were affected, but phishing texts are circulating.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Trezor #cryptosecurity #hardwarewallet #crypto #LatAm"
-      },
       {
         "id": "2026-12-15-bitcoin-cae-45000-acciones-minimos",
         "lang": "en",
@@ -344,28 +315,16 @@
         "id": "2026-12-13-a7-usdt-10-mil-millones-sanciones",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-15"
+      },
+      {
+        "id": "2026-12-14-trezor-skladon-filtracion-114000",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-16"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-14-trezor-skladon-filtracion-114000",
-        "lang": "pt",
-        "prioridad": 2,
-        "fechaNota": "2026-12-14T21:06:00.000Z",
-        "encolado": "2026-12-14T21:10:52.417Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-14-trezor-skladon-filtracion-114000/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-14-trezor-skladon-filtracion-114000/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-14-trezor-skladon-filtracion-114000/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-14-trezor-skladon-filtracion-114000/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-14-trezor-skladon-filtracion-114000/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-14-trezor-skladon-filtracion-114000/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-14-trezor-skladon-filtracion-114000/07.jpg"
-        ],
-        "caption": "A Trezor confirmou que sua parceira de envios Skladon vazou dados de mais 114.133 clientes. Chaves e frases de recuperação não foram afetadas, mas circulam mensagens de phishing.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Trezor #segurancacripto #carteirafisica #criptomoedas #AmericaLatina"
-      },
       {
         "id": "2026-12-15-bitcoin-cae-45000-acciones-minimos",
         "lang": "pt",
@@ -517,6 +476,11 @@
         "id": "2026-12-13-a7-usdt-10-mil-millones-sanciones",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-15"
+      },
+      {
+        "id": "2026-12-14-trezor-skladon-filtracion-114000",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-16"
       }
     ]
   }
