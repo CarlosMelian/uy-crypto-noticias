@@ -17,23 +17,6 @@
           "https://uycryptonews.com/instagram/es/2026-12-15-ledger-taproot-fallo-aleatorio/07.jpg"
         ],
         "caption": "Ledger publicó el informe técnico del fallo que permitió recuperar claves de cuentas Taproot: números aleatorios con sesgo en su sistema operativo. Si firmaste desde una dirección bc1p con una app anterior a la 2.6.0, Ledger pide mover los fondos.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Ledger #Bitcoin #seguridad #billeterasfrias #LatAm"
-      },
-      {
-        "id": "2026-12-16-metaplanet-8410-btc-coinbase-prime",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-16T12:15:00.000Z",
-        "encolado": "2026-12-16T12:11:24.670Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-16-metaplanet-8410-btc-coinbase-prime/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-16-metaplanet-8410-btc-coinbase-prime/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-16-metaplanet-8410-btc-coinbase-prime/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-16-metaplanet-8410-btc-coinbase-prime/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-16-metaplanet-8410-btc-coinbase-prime/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-16-metaplanet-8410-btc-coinbase-prime/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-16-metaplanet-8410-btc-coinbase-prime/07.jpg"
-        ],
-        "caption": "Billeteras ligadas a Metaplanet enviaron 8.410 BTC a Coinbase Prime el 15 de diciembre. Kairos Research estima que los depósitos netos ya son cerca del 52% de sus tenencias, pero la empresa no confirmó ventas.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Metaplanet #Bitcoin #Coinbase #criptomonedas #LatAm"
       }
     ],
     "publicados": [
@@ -114,6 +97,12 @@
         "fecha": "2026-12-15",
         "mediaId": "17882400003691947",
         "publicadoEn": "2026-12-15T19:26:48.495Z"
+      },
+      {
+        "id": "2026-12-16-metaplanet-8410-btc-coinbase-prime",
+        "fecha": "2026-12-16",
+        "mediaId": "18106971695164102",
+        "publicadoEn": "2026-12-16T21:40:50.118Z"
       }
     ],
     "descartados": [
