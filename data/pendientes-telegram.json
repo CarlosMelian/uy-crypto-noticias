@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "2026-12-16-entre-rios-funcionarios-declarar-bitcoin",
+    "titulo": "Entre Ríos obliga a sus funcionarios a declarar sus criptoactivos y direcciones",
+    "texto": "🇦🇷 La provincia argentina de Entre Ríos obliga a sus funcionarios a declarar cuántos criptoactivos tienen, en qué direcciones y con qué custodios. Rige para el gobernador, ministros, legisladores, jueces e intendentes, y alcanza el patrimonio de su familia directa.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/regulacion/provincia-argentina-obliga-funcionarios-declarar-direcciones-bitcoin/"
+    }
+  },
+  {
+    "id": "2026-12-16-metaplanet-8410-btc-coinbase-prime",
+    "titulo": "Metaplanet movió 8.410 BTC a Coinbase Prime en un día, pero no confirma ventas",
+    "texto": "Billeteras vinculadas a Metaplanet enviaron 8.410 BTC (unos USD 381 millones) a Coinbase Prime el 15 de diciembre, el mayor depósito diario de la serie. Kairos Research estima que ya suman cerca del 52% de sus tenencias, pero la empresa no confirmó ventas.",
+    "fuente": {
+      "nombre": "DiarioBitcoin",
+      "url": "https://www.diariobitcoin.com/mercados/metaplanet-ha-enviado-usd-1-000-millones-en-bitcoin-a-coinbase-mas-de-50-de-sus-tenencias/"
+    }
+  }
+]

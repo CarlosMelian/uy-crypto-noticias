@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Metaplanet", "titulo": "Metaplanet moved 8,410 BTC to Coinbase Prime in a day but has not confirmed sales" },
+    { "tipo": "pasó", "texto": "Wallets linked to Metaplanet sent 8,410 BTC, about $381 million, to Coinbase Prime on Dec. 15. It is the largest daily deposit in a series that began on Dec. 3." },
+    { "tipo": "pasó", "texto": "Kairos Research estimates net deposits of 21,900 BTC, roughly 52% of reported holdings. The company has not confirmed sales, and sending to a custodian does not prove a liquidation." },
+    { "tipo": "dato", "cifra": "21,900 BTC", "pie": "Net deposits estimated by Kairos Research, nearly $1 billion." },
+    { "tipo": "importa", "texto": "For people in Latin America who save in bitcoin, this could be a reminder that a company with a bitcoin treasury can also sell, and that a large sale could add pressure to a battered market." },
+    { "tipo": "mirar", "texto": "Whether Metaplanet clarifies if it was custody, financing or a sale, and what its next reports say." }
+  ],
+  "caption": "Wallets linked to Metaplanet sent 8,410 BTC to Coinbase Prime on Dec. 15. Kairos Research estimates net deposits are now about 52% of its holdings, but the company has not confirmed sales.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Metaplanet", "#Bitcoin", "#Coinbase", "#crypto", "#LatAm"]
+}

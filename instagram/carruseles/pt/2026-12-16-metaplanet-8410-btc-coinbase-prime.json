@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Metaplanet", "titulo": "Metaplanet moveu 8.410 BTC para a Coinbase Prime em um dia, mas não confirma vendas" },
+    { "tipo": "pasó", "texto": "Carteiras ligadas à Metaplanet enviaram 8.410 BTC, cerca de US$ 381 milhões, à Coinbase Prime em 15 de dezembro. É o maior depósito diário de uma série iniciada em 3 de dezembro." },
+    { "tipo": "pasó", "texto": "A Kairos Research estima depósitos líquidos de 21.900 BTC, perto de 52% das reservas informadas. A empresa não confirmou vendas, e enviar a um custodiante não prova uma liquidação." },
+    { "tipo": "dato", "cifra": "21.900 BTC", "pie": "Depósitos líquidos estimados pela Kairos Research, quase US$ 1 bilhão." },
+    { "tipo": "importa", "texto": "Para quem poupa em bitcoin no Brasil e na região, isso poderia lembrar que uma empresa com bitcoin em caixa também pode vender, e que uma venda grande poderia somar pressão a um mercado abalado." },
+    { "tipo": "mirar", "texto": "Se a Metaplanet esclarece se foi custódia, financiamento ou venda, e o que dizem seus próximos relatórios." }
+  ],
+  "caption": "Carteiras ligadas à Metaplanet enviaram 8.410 BTC à Coinbase Prime em 15 de dezembro. A Kairos Research estima que os depósitos líquidos já são cerca de 52% de suas reservas, mas a empresa não confirmou vendas.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#Metaplanet", "#Bitcoin", "#Coinbase", "#criptomoedas", "#Brasil"]
+}
