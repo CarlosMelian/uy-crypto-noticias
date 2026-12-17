@@ -1,0 +1,12 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bybit", "titulo": "Bybit alerta para vazamento de dados de usuários de seu cartão em um fornecedor" },
+    { "tipo": "pasó", "texto": "Pessoas não autorizadas acessaram a Thredd, empresa que processa os pagamentos do Bybit Card, e obtiveram dados de alguns titulares atuais e antigos." },
+    { "tipo": "pasó", "texto": "Foram expostos nomes, e-mails, endereços de entrega dos cartões e, conforme o caso, telefones. A Bybit não disse quantas pessoas foram afetadas." },
+    { "tipo": "importa", "texto": "Nome, e-mail e endereço juntos poderiam servir para montar phishing mais convincente. Quem usa um cartão cripto poderia ser alvo mais fácil se uma mensagem citar seu endereço real." },
+    { "tipo": "mirar", "texto": "Se a Bybit divulgar quantas pessoas foram afetadas e quando o acesso começou." }
+  ],
+  "caption": "A Bybit informou um acesso não autorizado à Thredd, processadora de pagamentos de seu cartão. Nomes, e-mails e endereços foram expostos; a empresa diz que não houve perda de fundos.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#Bybit", "#segurança", "#phishing", "#criptomoedas", "#AméricaLatina"]
+}

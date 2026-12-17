@@ -25,5 +25,32 @@
       "nombre": "CriptoNoticias",
       "url": "https://www.criptonoticias.com/mercados/usdt-capitalizacion-mercado-eth-crisis-criptografica/"
     }
+  },
+  {
+    "id": "2026-12-17-bybit-card-filtracion-thredd",
+    "titulo": "Bybit avisa de una filtración de datos de usuarios de su tarjeta en un proveedor",
+    "texto": "🔐 Bybit notificó a usuarios de su tarjeta que personas no autorizadas accedieron a Thredd, su procesador de pagos, y obtuvieron nombres, correos y direcciones. Dice que no se tocaron fondos ni contraseñas.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/seguridad-bitcoin/bybit-alerta-filtracion-datos-personales-usuarios-sus-tarjetas/"
+    }
+  },
+  {
+    "id": "2026-12-17-red-estafas-cripto-europa-troyes",
+    "titulo": "Desmantelan en Europa una red de falsas inversiones cripto con 2.600 víctimas",
+    "texto": "🚨 Desmantelan en Europa una red de falsas plataformas de inversión cripto: 2.600 víctimas identificadas y un perjuicio estimado de 48 millones de euros. Mostraban ganancias ficticias para que depositaran más.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/seguridad-bitcoin/desmantelan-europa-red-estafas-criptomonedas-francia/"
+    }
+  },
+  {
+    "id": "2026-12-17-cryptoquant-bitcoin-piso-40000",
+    "titulo": "El CEO de CryptoQuant ve un piso de bitcoin en USD 40.000 y no descarta 30.000",
+    "texto": "📉 Ki Young Ju, CEO de CryptoQuant, propone USD 40.000 como posible piso de bitcoin y plantea un escenario extremo de USD 30.000, aunque dice que no lo ve probable. Los ETF al contado acumulan una pérdida cercana al 42 %.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/mercados/bitcoin-rumbo-usd-30000-cryptoquant-plantea-peor-escenario/"
+    }
   }
 ]

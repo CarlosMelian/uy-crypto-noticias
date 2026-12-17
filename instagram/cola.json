@@ -1,6 +1,23 @@
 {
   "uycryptonoticias": {
-    "pendientes": [],
+    "pendientes": [
+      {
+        "id": "2026-12-17-bybit-card-filtracion-thredd",
+        "lang": "es",
+        "prioridad": 2,
+        "fechaNota": "2026-12-17T12:10:00.000Z",
+        "encolado": "2026-12-17T12:10:40.833Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/es/2026-12-17-bybit-card-filtracion-thredd/01.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-17-bybit-card-filtracion-thredd/02.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-17-bybit-card-filtracion-thredd/03.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-17-bybit-card-filtracion-thredd/04.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-17-bybit-card-filtracion-thredd/05.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-17-bybit-card-filtracion-thredd/06.jpg"
+        ],
+        "caption": "Bybit avisó de un acceso no autorizado a Thredd, el procesador de pagos de su tarjeta. Se expusieron nombres, correos y direcciones; la empresa dice que no hubo pérdida de fondos.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Bybit #seguridad #phishing #criptomonedas #LatAm"
+      }
+    ],
     "publicados": [
       {
         "id": "2026-12-03-bitcoin-cae-alerta-nsa-criptografia-cuantica",
@@ -191,6 +208,22 @@
           "https://uycryptonews.com/instagram/en/2026-12-16-metaplanet-8410-btc-coinbase-prime/07.jpg"
         ],
         "caption": "Wallets linked to Metaplanet sent 8,410 BTC to Coinbase Prime on Dec. 15. Kairos Research estimates net deposits are now about 52% of its holdings, but the company has not confirmed sales.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Metaplanet #Bitcoin #Coinbase #crypto #LatAm"
+      },
+      {
+        "id": "2026-12-17-bybit-card-filtracion-thredd",
+        "lang": "en",
+        "prioridad": 2,
+        "fechaNota": "2026-12-17T12:10:00.000Z",
+        "encolado": "2026-12-17T12:10:40.836Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/en/2026-12-17-bybit-card-filtracion-thredd/01.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-17-bybit-card-filtracion-thredd/02.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-17-bybit-card-filtracion-thredd/03.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-17-bybit-card-filtracion-thredd/04.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-17-bybit-card-filtracion-thredd/05.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-17-bybit-card-filtracion-thredd/06.jpg"
+        ],
+        "caption": "Bybit disclosed unauthorized access at Thredd, its card payment processor. Names, emails and addresses were exposed; the company says no funds were lost.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Bybit #cybersecurity #phishing #crypto #LatAm"
       }
     ],
     "publicados": [],
@@ -357,6 +390,22 @@
           "https://uycryptonews.com/instagram/pt/2026-12-16-metaplanet-8410-btc-coinbase-prime/07.jpg"
         ],
         "caption": "Carteiras ligadas à Metaplanet enviaram 8.410 BTC à Coinbase Prime em 15 de dezembro. A Kairos Research estima que os depósitos líquidos já são cerca de 52% de suas reservas, mas a empresa não confirmou vendas.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Metaplanet #Bitcoin #Coinbase #criptomoedas #Brasil"
+      },
+      {
+        "id": "2026-12-17-bybit-card-filtracion-thredd",
+        "lang": "pt",
+        "prioridad": 2,
+        "fechaNota": "2026-12-17T12:10:00.000Z",
+        "encolado": "2026-12-17T12:10:40.837Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/pt/2026-12-17-bybit-card-filtracion-thredd/01.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-17-bybit-card-filtracion-thredd/02.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-17-bybit-card-filtracion-thredd/03.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-17-bybit-card-filtracion-thredd/04.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-17-bybit-card-filtracion-thredd/05.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-17-bybit-card-filtracion-thredd/06.jpg"
+        ],
+        "caption": "A Bybit informou um acesso não autorizado à Thredd, processadora de pagamentos de seu cartão. Nomes, e-mails e endereços foram expostos; a empresa diz que não houve perda de fundos.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Bybit #segurança #phishing #criptomoedas #AméricaLatina"
       }
     ],
     "publicados": [],

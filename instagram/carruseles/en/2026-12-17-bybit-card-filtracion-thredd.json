@@ -1,0 +1,12 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bybit", "titulo": "Bybit warns of a data leak affecting users of its card, traced to a provider" },
+    { "tipo": "pasó", "texto": "Unauthorized parties accessed Thredd, the company that processes Bybit Card payments, and obtained data on some current and former cardholders." },
+    { "tipo": "pasó", "texto": "Names, emails, card delivery addresses and, in some cases, phone numbers were exposed. Bybit has not said how many people are affected." },
+    { "tipo": "importa", "texto": "A name, email and home address together could be used to build more convincing phishing. Crypto card users in the region could be easier targets if a message mentions their real address." },
+    { "tipo": "mirar", "texto": "Whether Bybit discloses how many people are affected and when the access began." }
+  ],
+  "caption": "Bybit disclosed unauthorized access at Thredd, its card payment processor. Names, emails and addresses were exposed; the company says no funds were lost.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Bybit", "#cybersecurity", "#phishing", "#crypto", "#LatAm"]
+}
