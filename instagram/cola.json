@@ -1,23 +1,6 @@
 {
   "uycryptonoticias": {
-    "pendientes": [
-      {
-        "id": "2026-12-17-bybit-card-filtracion-thredd",
-        "lang": "es",
-        "prioridad": 2,
-        "fechaNota": "2026-12-17T12:10:00.000Z",
-        "encolado": "2026-12-17T12:10:40.833Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-17-bybit-card-filtracion-thredd/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-17-bybit-card-filtracion-thredd/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-17-bybit-card-filtracion-thredd/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-17-bybit-card-filtracion-thredd/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-17-bybit-card-filtracion-thredd/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-17-bybit-card-filtracion-thredd/06.jpg"
-        ],
-        "caption": "Bybit avisó de un acceso no autorizado a Thredd, el procesador de pagos de su tarjeta. Se expusieron nombres, correos y direcciones; la empresa dice que no hubo pérdida de fondos.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Bybit #seguridad #phishing #criptomonedas #LatAm"
-      }
-    ],
+    "pendientes": [],
     "publicados": [
       {
         "id": "2026-12-03-bitcoin-cae-alerta-nsa-criptografia-cuantica",
@@ -108,6 +91,12 @@
         "fecha": "2026-12-16",
         "mediaId": "18056289392820758",
         "publicadoEn": "2026-12-17T02:18:01.901Z"
+      },
+      {
+        "id": "2026-12-17-bybit-card-filtracion-thredd",
+        "fecha": "2026-12-17",
+        "mediaId": "18109132361365249",
+        "publicadoEn": "2026-12-17T18:21:31.918Z"
       }
     ],
     "descartados": [
@@ -175,23 +164,6 @@
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-15-ledger-taproot-fallo-aleatorio",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-15T21:15:00.000Z",
-        "encolado": "2026-12-15T21:10:43.936Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-15-ledger-taproot-fallo-aleatorio/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-15-ledger-taproot-fallo-aleatorio/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-15-ledger-taproot-fallo-aleatorio/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-15-ledger-taproot-fallo-aleatorio/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-15-ledger-taproot-fallo-aleatorio/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-15-ledger-taproot-fallo-aleatorio/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-15-ledger-taproot-fallo-aleatorio/07.jpg"
-        ],
-        "caption": "Ledger published the technical report on the flaw that let attackers recover keys from Taproot accounts: biased random numbers in its operating system. If you signed from a bc1p address with an app older than 2.6.0, Ledger says to move your funds.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Ledger #Bitcoin #cryptosecurity #hardwarewallet #LatAm"
-      },
       {
         "id": "2026-12-16-metaplanet-8410-btc-coinbase-prime",
         "lang": "en",
@@ -352,28 +324,16 @@
         "id": "2026-12-15-bitcoin-cae-45000-acciones-minimos",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-16"
+      },
+      {
+        "id": "2026-12-15-ledger-taproot-fallo-aleatorio",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-17"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-15-ledger-taproot-fallo-aleatorio",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-15T21:15:00.000Z",
-        "encolado": "2026-12-15T21:10:43.936Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-15-ledger-taproot-fallo-aleatorio/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-15-ledger-taproot-fallo-aleatorio/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-15-ledger-taproot-fallo-aleatorio/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-15-ledger-taproot-fallo-aleatorio/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-15-ledger-taproot-fallo-aleatorio/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-15-ledger-taproot-fallo-aleatorio/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-15-ledger-taproot-fallo-aleatorio/07.jpg"
-        ],
-        "caption": "A Ledger publicou o relatório técnico da falha que permitiu recuperar chaves de contas Taproot: números aleatórios enviesados no sistema operacional. Se você assinou de um endereço bc1p com um app anterior à versão 2.6.0, a Ledger pede para mover os fundos.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Ledger #Bitcoin #segurança #carteiradehardware #LatAm"
-      },
       {
         "id": "2026-12-16-metaplanet-8410-btc-coinbase-prime",
         "lang": "pt",
@@ -534,6 +494,11 @@
         "id": "2026-12-15-bitcoin-cae-45000-acciones-minimos",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-16"
+      },
+      {
+        "id": "2026-12-15-ledger-taproot-fallo-aleatorio",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-17"
       }
     ]
   }
