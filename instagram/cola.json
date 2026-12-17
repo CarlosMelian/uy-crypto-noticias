@@ -1,24 +1,6 @@
 {
   "uycryptonoticias": {
-    "pendientes": [
-      {
-        "id": "2026-12-15-ledger-taproot-fallo-aleatorio",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-15T21:15:00.000Z",
-        "encolado": "2026-12-15T21:10:43.934Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-15-ledger-taproot-fallo-aleatorio/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-15-ledger-taproot-fallo-aleatorio/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-15-ledger-taproot-fallo-aleatorio/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-15-ledger-taproot-fallo-aleatorio/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-15-ledger-taproot-fallo-aleatorio/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-15-ledger-taproot-fallo-aleatorio/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-15-ledger-taproot-fallo-aleatorio/07.jpg"
-        ],
-        "caption": "Ledger publicó el informe técnico del fallo que permitió recuperar claves de cuentas Taproot: números aleatorios con sesgo en su sistema operativo. Si firmaste desde una dirección bc1p con una app anterior a la 2.6.0, Ledger pide mover los fondos.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Ledger #Bitcoin #seguridad #billeterasfrias #LatAm"
-      }
-    ],
+    "pendientes": [],
     "publicados": [
       {
         "id": "2026-12-03-bitcoin-cae-alerta-nsa-criptografia-cuantica",
@@ -103,6 +85,12 @@
         "fecha": "2026-12-16",
         "mediaId": "18106971695164102",
         "publicadoEn": "2026-12-16T21:40:50.118Z"
+      },
+      {
+        "id": "2026-12-15-ledger-taproot-fallo-aleatorio",
+        "fecha": "2026-12-16",
+        "mediaId": "18056289392820758",
+        "publicadoEn": "2026-12-17T02:18:01.901Z"
       }
     ],
     "descartados": [
@@ -170,23 +158,6 @@
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-15-bitcoin-cae-45000-acciones-minimos",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-15T12:10:00.000Z",
-        "encolado": "2026-12-15T12:10:20.776Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-15-bitcoin-cae-45000-acciones-minimos/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-15-bitcoin-cae-45000-acciones-minimos/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-15-bitcoin-cae-45000-acciones-minimos/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-15-bitcoin-cae-45000-acciones-minimos/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-15-bitcoin-cae-45000-acciones-minimos/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-15-bitcoin-cae-45000-acciones-minimos/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-15-bitcoin-cae-45000-acciones-minimos/07.jpg"
-        ],
-        "caption": "Bitcoin fell to $45,000 and later dipped to around $44,000 on a day of equity selloffs and a strong dollar. Strategy and several miners closed at 52-week lows.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Bitcoin #crypto #markets #Strategy"
-      },
       {
         "id": "2026-12-15-ledger-taproot-fallo-aleatorio",
         "lang": "en",
@@ -343,28 +314,16 @@
         "id": "2026-12-14-trezor-skladon-filtracion-114000",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-16"
+      },
+      {
+        "id": "2026-12-15-bitcoin-cae-45000-acciones-minimos",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-16"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-15-bitcoin-cae-45000-acciones-minimos",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-15T12:10:00.000Z",
-        "encolado": "2026-12-15T12:10:20.777Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-15-bitcoin-cae-45000-acciones-minimos/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-15-bitcoin-cae-45000-acciones-minimos/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-15-bitcoin-cae-45000-acciones-minimos/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-15-bitcoin-cae-45000-acciones-minimos/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-15-bitcoin-cae-45000-acciones-minimos/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-15-bitcoin-cae-45000-acciones-minimos/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-15-bitcoin-cae-45000-acciones-minimos/07.jpg"
-        ],
-        "caption": "O bitcoin caiu para US$ 45 mil e depois rondou os US$ 44 mil em um dia de vendas nas bolsas e dólar forte. Strategy e várias mineradoras fecharam em mínimas de 52 semanas.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Bitcoin #criptomoedas #mercado #Strategy"
-      },
       {
         "id": "2026-12-15-ledger-taproot-fallo-aleatorio",
         "lang": "pt",
@@ -519,6 +478,11 @@
       },
       {
         "id": "2026-12-14-trezor-skladon-filtracion-114000",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-16"
+      },
+      {
+        "id": "2026-12-15-bitcoin-cae-45000-acciones-minimos",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-16"
       }
