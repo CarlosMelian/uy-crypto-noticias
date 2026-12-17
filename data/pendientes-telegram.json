@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "2026-12-17-brasil-senado-segregacion-fondos-cripto",
+    "titulo": "El Senado de Brasil aprueba separar los fondos de los clientes de los de los exchanges",
+    "texto": "🇧🇷 El Senado de Brasil aprobó un proyecto que obliga a los exchanges a mantener el dinero y las criptomonedas de sus clientes separados de su propio patrimonio. Si una plataforma quiebra, esos fondos deben volver a sus dueños. Falta la sanción de Lula.",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/brazil-senate-passes-bill-to-ring-fence"
+    }
+  },
+  {
+    "id": "2026-12-17-mercado-bitcoin-reabre-retiros",
+    "titulo": "Mercado Bitcoin reabre los retiros 45 días después del hackeo, pero con restricciones",
+    "texto": "🔓 Mercado Bitcoin, uno de los exchanges más grandes de Brasil, reabrió los retiros 45 días después de un hackeo. Hay 188 de 220 criptomonedas habilitadas, pero el trading sigue limitado.",
+    "fuente": {
+      "nombre": "DiarioBitcoin",
+      "url": "https://www.diariobitcoin.com/brasil/mercado-bitcoin-reabre-retiros-seis-semanas-despues-del-hackeo/"
+    }
+  },
+  {
+    "id": "2026-12-17-gamestop-cleanspark-venden-bitcoin",
+    "titulo": "GameStop sale de bitcoin y CleanSpark vende casi la mitad de sus tenencias",
+    "texto": "📉 Dos empresas vendieron bitcoin: GameStop se quedó sin BTC tras vender 3.858 por USD 328,7 millones, y la minera CleanSpark vendió 7.442 BTC por USD 372 millones para financiar centros de datos.",
+    "fuente": {
+      "nombre": "DiarioBitcoin",
+      "url": "https://www.diariobitcoin.com/mercados/gamestop-abandona-bitcoin-tras-vender-su-posicion-por-usd-3287-millones/"
+    }
+  }
+]

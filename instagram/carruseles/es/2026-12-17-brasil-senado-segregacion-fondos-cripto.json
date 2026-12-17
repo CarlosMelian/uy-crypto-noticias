@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Brasil", "titulo": "El Senado de Brasil aprueba separar los fondos de los clientes de los de los exchanges" },
+    { "tipo": "pasó", "texto": "El Senado aprobó el PL 4.932/2023: los exchanges deberán mantener el dinero y las criptomonedas de sus clientes aparte de su propio patrimonio." },
+    { "tipo": "pasó", "texto": "Esos fondos no podrán congelarse ni usarse como garantía por deudas de la empresa, y si esta quiebra deben devolverse a sus dueños." },
+    { "tipo": "pasó", "texto": "El dinero en reales o en moneda extranjera deberá pasar por una cuenta a nombre del cliente en una entidad autorizada por el Banco Central." },
+    { "tipo": "importa", "texto": "Para quien guarda dinero en un exchange brasileño, esto podría significar que, si la plataforma quiebra, los fondos no se mezclen con sus deudas. El caso podría servir de modelo en otros países de la región." },
+    { "tipo": "mirar", "texto": "Si Lula sanciona o veta el proyecto. Si lo sanciona, entra en vigor el día de su publicación." }
+  ],
+  "caption": "El Senado de Brasil aprobó un proyecto que obliga a los exchanges a mantener los fondos de sus clientes separados de su patrimonio. Ahora depende de la sanción del presidente Lula.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Brasil", "#regulacion", "#exchanges", "#criptomonedas", "#LatAm"]
+}

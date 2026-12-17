@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Brasil", "titulo": "Senado do Brasil aprova separar os fundos dos clientes dos ativos das corretoras" },
+    { "tipo": "pasó", "texto": "O Senado aprovou o PL 4.932/2023: as corretoras deverão manter o dinheiro e as criptomoedas dos clientes separados do patrimônio da empresa." },
+    { "tipo": "pasó", "texto": "Esses recursos não poderão ser bloqueados nem usados como garantia por dívidas da empresa e, se ela falir, devem ser devolvidos aos donos." },
+    { "tipo": "pasó", "texto": "O dinheiro em reais ou em moeda estrangeira deverá passar por uma conta em nome do cliente em instituição autorizada pelo Banco Central." },
+    { "tipo": "importa", "texto": "Para quem mantém dinheiro numa corretora brasileira, isso poderia significar que, se a plataforma quebrar, os fundos não seriam misturados às dívidas dela. O caso poderia servir de modelo para outros países da região." },
+    { "tipo": "mirar", "texto": "Se Lula sanciona ou veta o projeto. Se sancionar, a lei entra em vigor na data de sua publicação." }
+  ],
+  "caption": "O Senado brasileiro aprovou um projeto que obriga as corretoras a manter os fundos dos clientes separados do patrimônio da empresa. Agora depende da sanção do presidente Lula.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#Brasil", "#regulação", "#corretoras", "#criptomoedas", "#AméricaLatina"]
+}

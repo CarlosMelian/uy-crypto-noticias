@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Brazil", "titulo": "Brazil's Senate approves separating customer funds from exchanges' own assets" },
+    { "tipo": "pasó", "texto": "The Senate passed PL 4,932/2023: exchanges must keep customers' money and crypto apart from the company's own assets." },
+    { "tipo": "pasó", "texto": "Those funds cannot be frozen or used as collateral over the firm's debts, and if it goes bankrupt they must go back to their owners." },
+    { "tipo": "pasó", "texto": "Cash in reais or foreign currency must pass through an account in the customer's name at a firm authorized by the Central Bank." },
+    { "tipo": "importa", "texto": "For someone who keeps money on a Brazilian exchange, this could mean customer funds would not be pulled into the company's debts if it fails. It could also become a model for other countries in the region." },
+    { "tipo": "mirar", "texto": "Whether Lula signs or vetoes the bill. If he signs, it takes effect on the day it is published." }
+  ],
+  "caption": "Brazil's Senate passed a bill requiring exchanges to keep customer funds separate from company assets. It now awaits President Lula's signature.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Brazil", "#regulation", "#exchanges", "#crypto", "#LatAm"]
+}

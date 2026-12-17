@@ -1,6 +1,24 @@
 {
   "uycryptonoticias": {
-    "pendientes": [],
+    "pendientes": [
+      {
+        "id": "2026-12-17-brasil-senado-segregacion-fondos-cripto",
+        "lang": "es",
+        "prioridad": 3,
+        "fechaNota": "2026-12-17T21:15:00.000Z",
+        "encolado": "2026-12-17T21:10:51.664Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/es/2026-12-17-brasil-senado-segregacion-fondos-cripto/01.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-17-brasil-senado-segregacion-fondos-cripto/02.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-17-brasil-senado-segregacion-fondos-cripto/03.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-17-brasil-senado-segregacion-fondos-cripto/04.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-17-brasil-senado-segregacion-fondos-cripto/05.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-17-brasil-senado-segregacion-fondos-cripto/06.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-17-brasil-senado-segregacion-fondos-cripto/07.jpg"
+        ],
+        "caption": "El Senado de Brasil aprobó un proyecto que obliga a los exchanges a mantener los fondos de sus clientes separados de su patrimonio. Ahora depende de la sanción del presidente Lula.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Brasil #regulacion #exchanges #criptomonedas #LatAm"
+      }
+    ],
     "publicados": [
       {
         "id": "2026-12-03-bitcoin-cae-alerta-nsa-criptografia-cuantica",
@@ -196,6 +214,23 @@
           "https://uycryptonews.com/instagram/en/2026-12-17-bybit-card-filtracion-thredd/06.jpg"
         ],
         "caption": "Bybit disclosed unauthorized access at Thredd, its card payment processor. Names, emails and addresses were exposed; the company says no funds were lost.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Bybit #cybersecurity #phishing #crypto #LatAm"
+      },
+      {
+        "id": "2026-12-17-brasil-senado-segregacion-fondos-cripto",
+        "lang": "en",
+        "prioridad": 3,
+        "fechaNota": "2026-12-17T21:15:00.000Z",
+        "encolado": "2026-12-17T21:10:51.667Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/en/2026-12-17-brasil-senado-segregacion-fondos-cripto/01.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-17-brasil-senado-segregacion-fondos-cripto/02.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-17-brasil-senado-segregacion-fondos-cripto/03.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-17-brasil-senado-segregacion-fondos-cripto/04.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-17-brasil-senado-segregacion-fondos-cripto/05.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-17-brasil-senado-segregacion-fondos-cripto/06.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-17-brasil-senado-segregacion-fondos-cripto/07.jpg"
+        ],
+        "caption": "Brazil's Senate passed a bill requiring exchanges to keep customer funds separate from company assets. It now awaits President Lula's signature.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Brazil #regulation #exchanges #crypto #LatAm"
       }
     ],
     "publicados": [],
@@ -366,6 +401,23 @@
           "https://uycryptonews.com/instagram/pt/2026-12-17-bybit-card-filtracion-thredd/06.jpg"
         ],
         "caption": "A Bybit informou um acesso não autorizado à Thredd, processadora de pagamentos de seu cartão. Nomes, e-mails e endereços foram expostos; a empresa diz que não houve perda de fundos.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Bybit #segurança #phishing #criptomoedas #AméricaLatina"
+      },
+      {
+        "id": "2026-12-17-brasil-senado-segregacion-fondos-cripto",
+        "lang": "pt",
+        "prioridad": 3,
+        "fechaNota": "2026-12-17T21:15:00.000Z",
+        "encolado": "2026-12-17T21:10:51.667Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/pt/2026-12-17-brasil-senado-segregacion-fondos-cripto/01.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-17-brasil-senado-segregacion-fondos-cripto/02.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-17-brasil-senado-segregacion-fondos-cripto/03.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-17-brasil-senado-segregacion-fondos-cripto/04.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-17-brasil-senado-segregacion-fondos-cripto/05.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-17-brasil-senado-segregacion-fondos-cripto/06.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-17-brasil-senado-segregacion-fondos-cripto/07.jpg"
+        ],
+        "caption": "O Senado brasileiro aprovou um projeto que obriga as corretoras a manter os fundos dos clientes separados do patrimônio da empresa. Agora depende da sanção do presidente Lula.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Brasil #regulação #corretoras #criptomoedas #AméricaLatina"
       }
     ],
     "publicados": [],
