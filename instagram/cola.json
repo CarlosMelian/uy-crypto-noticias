@@ -1,24 +1,6 @@
 {
   "uycryptonoticias": {
-    "pendientes": [
-      {
-        "id": "2026-12-17-brasil-senado-segregacion-fondos-cripto",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-17T21:15:00.000Z",
-        "encolado": "2026-12-17T21:10:51.664Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-17-brasil-senado-segregacion-fondos-cripto/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-17-brasil-senado-segregacion-fondos-cripto/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-17-brasil-senado-segregacion-fondos-cripto/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-17-brasil-senado-segregacion-fondos-cripto/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-17-brasil-senado-segregacion-fondos-cripto/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-17-brasil-senado-segregacion-fondos-cripto/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-17-brasil-senado-segregacion-fondos-cripto/07.jpg"
-        ],
-        "caption": "El Senado de Brasil aprobó un proyecto que obliga a los exchanges a mantener los fondos de sus clientes separados de su patrimonio. Ahora depende de la sanción del presidente Lula.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Brasil #regulacion #exchanges #criptomonedas #LatAm"
-      }
-    ],
+    "pendientes": [],
     "publicados": [
       {
         "id": "2026-12-03-bitcoin-cae-alerta-nsa-criptografia-cuantica",
@@ -115,6 +97,12 @@
         "fecha": "2026-12-17",
         "mediaId": "18109132361365249",
         "publicadoEn": "2026-12-17T18:21:31.918Z"
+      },
+      {
+        "id": "2026-12-17-brasil-senado-segregacion-fondos-cripto",
+        "fecha": "2026-12-17",
+        "mediaId": "17876399901643021",
+        "publicadoEn": "2026-12-17T22:27:10.318Z"
       }
     ],
     "descartados": [
