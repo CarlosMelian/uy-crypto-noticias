@@ -171,23 +171,6 @@
   "uycryptonews": {
     "pendientes": [
       {
-        "id": "2026-12-16-metaplanet-8410-btc-coinbase-prime",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-16T12:15:00.000Z",
-        "encolado": "2026-12-16T12:11:24.672Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-16-metaplanet-8410-btc-coinbase-prime/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-16-metaplanet-8410-btc-coinbase-prime/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-16-metaplanet-8410-btc-coinbase-prime/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-16-metaplanet-8410-btc-coinbase-prime/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-16-metaplanet-8410-btc-coinbase-prime/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-16-metaplanet-8410-btc-coinbase-prime/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-16-metaplanet-8410-btc-coinbase-prime/07.jpg"
-        ],
-        "caption": "Wallets linked to Metaplanet sent 8,410 BTC to Coinbase Prime on Dec. 15. Kairos Research estimates net deposits are now about 52% of its holdings, but the company has not confirmed sales.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Metaplanet #Bitcoin #Coinbase #crypto #LatAm"
-      },
-      {
         "id": "2026-12-17-bybit-card-filtracion-thredd",
         "lang": "en",
         "prioridad": 2,
@@ -352,28 +335,16 @@
         "id": "2026-12-15-ledger-taproot-fallo-aleatorio",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-17"
+      },
+      {
+        "id": "2026-12-16-metaplanet-8410-btc-coinbase-prime",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-17"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-16-metaplanet-8410-btc-coinbase-prime",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-16T12:15:00.000Z",
-        "encolado": "2026-12-16T12:11:24.673Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-16-metaplanet-8410-btc-coinbase-prime/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-16-metaplanet-8410-btc-coinbase-prime/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-16-metaplanet-8410-btc-coinbase-prime/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-16-metaplanet-8410-btc-coinbase-prime/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-16-metaplanet-8410-btc-coinbase-prime/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-16-metaplanet-8410-btc-coinbase-prime/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-16-metaplanet-8410-btc-coinbase-prime/07.jpg"
-        ],
-        "caption": "Carteiras ligadas à Metaplanet enviaram 8.410 BTC à Coinbase Prime em 15 de dezembro. A Kairos Research estima que os depósitos líquidos já são cerca de 52% de suas reservas, mas a empresa não confirmou vendas.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Metaplanet #Bitcoin #Coinbase #criptomoedas #Brasil"
-      },
       {
         "id": "2026-12-17-bybit-card-filtracion-thredd",
         "lang": "pt",
@@ -537,6 +508,11 @@
       },
       {
         "id": "2026-12-15-ledger-taproot-fallo-aleatorio",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-17"
+      },
+      {
+        "id": "2026-12-16-metaplanet-8410-btc-coinbase-prime",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-17"
       }
