@@ -1,0 +1,39 @@
+{
+  "prioridad": 2,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Binance",
+      "titulo": "Binance fija plazos para su defensa postcuántica y mudará sus reservas de bitcoin"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Binance publicó una hoja de ruta contra la amenaza de la computación cuántica. Para el 31 de enero de 2027 sumará estándares criptográficos postcuánticos a conexiones y sistemas de claves."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Antes de abril de 2027 buscará migrar bitcoin y otras monedas de sus billeteras frías a direcciones de un solo uso. Avisa que podría haber transferencias grandes entre sus billeteras."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "USD 10 M",
+      "pie": "Mínimo que destinará a su programa de apoyo postcuántico para desarrolladores e investigadores."
+    },
+    {
+      "tipo": "importa",
+      "texto": "Quien guarda bitcoin en exchanges podría ver movimientos grandes en la cadena. Saber que son parte de un plan avisado ayudaría a leerlos con más calma."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Si Binance cumple el plazo de enero y si otros exchanges publican hojas de ruta similares."
+    }
+  ],
+  "caption": "Binance publicó su hoja de ruta postcuántica: nuevos estándares para enero de 2027 y migración de sus reservas de bitcoin antes de abril.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": [
+    "#Binance",
+    "#bitcoin",
+    "#seguridad",
+    "#cuántica",
+    "#LatAm"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "prioridad": 3,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Block",
+      "titulo": "Block pagará USD 964 millones al DOJ por fallas antilavado en Cash App"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "El Departamento de Justicia de EE. UU. acusa a Block de no mantener un programa antilavado eficaz. Un acuerdo de enjuiciamiento diferido pausa el caso por tres años."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Según los fiscales, el negocio de bitcoin de Cash App fue central: casi la mitad del volumen entre pares, unos USD 424 millones, pasó por cuentas suspendidas o cerradas."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "USD 964 M",
+      "pie": "Lo que pagará Block: USD 200 M en multas y unos USD 764 M en decomiso, con un crédito de USD 200 M."
+    },
+    {
+      "tipo": "importa",
+      "texto": "Podría mostrar hacia dónde va la presión regulatoria: verificación de identidad más estricta y más monitoreo. Las plataformas con usuarios de la región podrían endurecer sus controles."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Si Block cumple las condiciones de los tres años y cómo avanza su pedido de licencia bancaria federal."
+    }
+  ],
+  "caption": "Block, la empresa detrás de Cash App, pagará más de USD 964 millones para cerrar un caso penal del DOJ por fallas en sus controles antilavado.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": [
+    "#Block",
+    "#CashApp",
+    "#regulación",
+    "#bitcoin",
+    "#LatAm"
+  ]
+}

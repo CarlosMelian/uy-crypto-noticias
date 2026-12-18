@@ -1,0 +1,39 @@
+{
+  "prioridad": 3,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Block",
+      "titulo": "Block to pay $964 million to the DOJ over Cash App anti-money-laundering failures"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "The U.S. Justice Department says Block failed to maintain an effective anti-money-laundering program. A deferred-prosecution agreement pauses the case for three years."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Prosecutors say Cash App's bitcoin business was central: nearly half of peer-to-peer volume, about $424 million, moved through suspended or closed accounts."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "$964M",
+      "pie": "What Block will pay: $200M in fines and about $764M in forfeiture, with a $200M credit."
+    },
+    {
+      "tipo": "importa",
+      "texto": "It could show where regulatory pressure is heading: tougher identity checks and closer monitoring. Platforms serving Latin American users might tighten their controls."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Whether Block meets the three-year terms and how its federal bank charter application moves."
+    }
+  ],
+  "caption": "Block, the company behind Cash App, will pay more than $964 million to settle a DOJ criminal case over failures in its anti-money-laundering controls.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": [
+    "#Block",
+    "#CashApp",
+    "#regulation",
+    "#bitcoin",
+    "#LatAm"
+  ]
+}

@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "2026-12-18-block-cash-app-acuerdo-doj",
+    "titulo": "Block pagará 964 millones de dólares al DOJ por fallas antilavado en Cash App",
+    "texto": "⚖️ Block, la empresa de Jack Dorsey detrás de Cash App, pagará más de USD 964 millones para cerrar un caso penal del DOJ por no mantener controles antilavado efectivos. La acusación pone en el centro su negocio de bitcoin.",
+    "fuente": {
+      "nombre": "Decrypt",
+      "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures"
+    }
+  },
+  {
+    "id": "2026-12-18-ledger-filtracion-yotpo",
+    "titulo": "Ledger avisa que una filtración en su proveedor de reseñas pudo exponer datos de clientes",
+    "texto": "🔐 Ledger avisó a sus clientes de una filtración en Yotpo, su proveedor de reseñas: pudieron quedar expuestos nombres, correos y datos de pedidos. Dice que no hay datos de pago ni frases de recuperación en riesgo. Ojo con los mensajes que se hagan pasar por soporte.",
+    "fuente": {
+      "nombre": "Decrypt",
+      "url": "https://decrypt.co/385337/ledger-customer-data-exposed-bitcoin-wallet-yotpo-breach"
+    }
+  },
+  {
+    "id": "2026-12-18-binance-plan-postcuantico",
+    "titulo": "Binance fija plazos para su defensa postcuántica y mudará sus reservas de bitcoin",
+    "texto": "🔐 Binance publicó su hoja de ruta contra la amenaza cuántica: nuevos estándares criptográficos para enero de 2027, migración de sus reservas de bitcoin a direcciones de un solo uso para abril y al menos USD 10 millones en apoyo a investigadores. Avisa que podría haber transferencias grandes entre sus billeteras.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/seguridad-bitcoin/binance-fija-plazos-defensa-postcuantica/"
+    }
+  }
+]

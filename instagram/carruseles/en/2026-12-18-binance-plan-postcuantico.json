@@ -1,0 +1,39 @@
+{
+  "prioridad": 2,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Binance",
+      "titulo": "Binance sets deadlines for its post-quantum defense and will move its bitcoin reserves"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Binance published a roadmap against the threat of quantum computing. By Jan. 31, 2027 it will add post-quantum cryptographic standards to connections and key-management systems."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Before April 2027 it aims to move bitcoin and other coins from cold wallets to single-use addresses. It warns that large transfers between its wallets may appear."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "$10M",
+      "pie": "The minimum it will put toward its post-quantum support program for developers and researchers."
+    },
+    {
+      "tipo": "importa",
+      "texto": "Anyone holding bitcoin on exchanges could see large on-chain movements. Knowing they are part of an announced plan might help read them calmly."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Whether Binance meets the January deadline and whether other exchanges publish similar roadmaps."
+    }
+  ],
+  "caption": "Binance published its post-quantum roadmap: new standards by January 2027 and a migration of its bitcoin reserves before April.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": [
+    "#Binance",
+    "#bitcoin",
+    "#cybersecurity",
+    "#quantum",
+    "#LatAm"
+  ]
+}
