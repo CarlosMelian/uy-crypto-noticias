@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Colômbia", "titulo": "Senado da Colômbia aprova imposto único de 5% sobre cripto não declarada" },
+    { "tipo": "pasó", "texto": "O Senado da Colômbia aprovou a Lei de Resgate Econômico por 56 votos a 24. Ela inclui um imposto para normalizar criptoativos não declarados." },
+    { "tipo": "pasó", "texto": "A cobrança seria única, em 2027: 5% sobre o valor de mercado em 1º de janeiro de 2027, com declaração separada e pagamento até 30 de junho de 2027." },
+    { "tipo": "dato", "cifra": "5%", "pie": "Alíquota única sobre o valor de mercado dos criptoativos em 1º de janeiro de 2027." },
+    { "tipo": "importa", "texto": "Quem na Colômbia tem cripto não declarada poderia se regularizar com uma alíquota única, em vez de arriscar multas. Informar plataformas e carteiras também poderia dar mais visibilidade ao fisco." },
+    { "tipo": "mirar", "texto": "Ainda não é lei: faltam a versão da Câmara, uma possível conciliação e a sanção do presidente." }
+  ],
+  "caption": "O Senado da Colômbia aprovou um imposto único de 5% para normalizar criptoativos não declarados. Ainda faltam a Câmara e a sanção do presidente.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#Colombia", "#criptomoedas", "#impostos", "#regulação", "#AméricaLatina"]
+}

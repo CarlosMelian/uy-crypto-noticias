@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Colombia", "titulo": "Colombia's Senate approves a one-time 5% tax on undeclared crypto" },
+    { "tipo": "pasó", "texto": "Colombia's Senate passed the Economic Rescue Law 56 to 24. It includes a tax to normalize crypto assets that were never declared." },
+    { "tipo": "pasó", "texto": "It would be a one-time charge in 2027: 5% of market value on January 1, 2027, filed separately and paid by June 30, 2027." },
+    { "tipo": "dato", "cifra": "5%", "pie": "One-time rate on the market value of crypto assets on January 1, 2027." },
+    { "tipo": "importa", "texto": "People in Colombia holding undeclared crypto could regularize by paying one rate instead of risking penalties. Naming platforms and wallets could also give the tax agency more visibility." },
+    { "tipo": "mirar", "texto": "Not law yet: the House's version, a possible reconciliation and the president's signature are pending." }
+  ],
+  "caption": "Colombia's Senate approved a one-time 5% tax to normalize undeclared crypto assets. The House and the president still have to act.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Colombia", "#crypto", "#taxes", "#regulation", "#LatAm"]
+}

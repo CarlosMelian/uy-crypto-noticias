@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "2026-12-18-colombia-senado-impuesto-5-cripto",
+    "titulo": "El Senado de Colombia aprueba un impuesto único del 5% para cripto no declarada",
+    "texto": "🇨🇴 El Senado de Colombia aprobó, con 56 votos a favor y 24 en contra, un impuesto único del 5% para normalizar criptoactivos no declarados en años anteriores. Todavía no es ley: falta la Cámara y la firma del presidente.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/regulacion/senado-colombia-impuesto-5criptomonedas-no-declaradas/"
+    }
+  },
+  {
+    "id": "2026-12-18-coinbase-deja-au10tix-brecha",
+    "titulo": "Coinbase deja a Au10tix, su verificador de identidad, tras una brecha que expuso datos de clientes",
+    "texto": "🔐 Coinbase dejó de trabajar con Au10tix, su proveedor de verificación de identidad (KYC), tras una brecha que expuso datos de un grupo no precisado de clientes. Dice que sus sistemas y fondos están seguros y que no se accedió a datos de pago ni credenciales.",
+    "fuente": {
+      "nombre": "Decrypt",
+      "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach"
+    }
+  }
+]
