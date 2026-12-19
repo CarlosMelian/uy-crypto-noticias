@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "2026-12-19-mexico-gafi-supervision-exchanges",
+    "titulo": "México, bajo seguimiento intensificado del GAFI: los exchanges podrían enfrentar más supervisión",
+    "texto": "🇲🇽 México quedó bajo seguimiento intensificado del GAFI y tiene tres años para cumplir una hoja de ruta. La evaluación señaló vulnerabilidades severas en los proveedores de activos virtuales, como los exchanges.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/regulacion/mexicanos-enfrentan-mayor-supervision-exchanges-tras-evaluacion-gafi/"
+    }
+  },
+  {
+    "id": "2026-12-19-venezuela-banco-tesoro-amerant-usdt",
+    "titulo": "Banco del Tesoro de Venezuela se alía con Amerant Bank para volver al sistema financiero de EE. UU.",
+    "texto": "🇻🇪 El Banco del Tesoro de Venezuela anunció una alianza con Amerant Bank, de EE. UU., para restablecer su corresponsalía y facilitar pagos internacionales. Hasta ahora, el USDT había ganado terreno en ese espacio.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/comunidad/adopcion/venezuela-recupera-conexion-bancaria-ee-uu-desafia-uso/"
+    }
+  },
+  {
+    "id": "2026-12-19-tether-retira-usdt-tezos-kava",
+    "titulo": "Tether dejará de dar soporte a USDT en Tezos y Kava: los usuarios tienen 12 meses para migrar",
+    "texto": "Tether anunció que deja de dar soporte a USDT en las redes Tezos y Kava. Ya no emite nuevos tokens allí y mantendrá los rescates hasta el 18 de diciembre de 2027. Quien tenga USDT en esas redes debería migrar.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/mercados/usuarios-tezos-kava-tienen-12-meses-migrar-usdt/"
+    }
+  }
+]

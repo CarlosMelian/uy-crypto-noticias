@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "México", "titulo": "México, bajo seguimiento intensificado del GAFI: los exchanges podrían tener más supervisión" },
+    { "tipo": "pasó", "texto": "La evaluación del GAFI identificó \"vulnerabilidades severas\" en los proveedores de servicios de activos virtuales, entre ellos los exchanges." },
+    { "tipo": "pasó", "texto": "La Recomendación 15, sobre activos virtuales, bajó de \"mayormente cumplida\" a \"parcialmente cumplida\". México tiene tres años para cumplir una hoja de ruta." },
+    { "tipo": "dato", "cifra": "27 de 40", "pie": "Recomendaciones que México cumple total o mayoritariamente." },
+    { "tipo": "importa", "texto": "Quien opere cripto desde México podría enfrentar más requisitos en los exchanges, como mayor verificación de identidad o más controles sobre el origen de los fondos." },
+    { "tipo": "mirar", "texto": "Qué medidas publicará la SHCP y cómo adaptará el SAT su supervisión a los proveedores de activos virtuales." }
+  ],
+  "caption": "México quedó bajo seguimiento intensificado del GAFI, que señaló vulnerabilidades severas en los proveedores de activos virtuales.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#México", "#GAFI", "#regulación", "#criptomonedas", "#exchanges"]
+}

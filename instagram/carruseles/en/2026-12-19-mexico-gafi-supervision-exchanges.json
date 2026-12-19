@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Mexico", "titulo": "Mexico put under enhanced FATF follow-up: exchanges could face tighter oversight" },
+    { "tipo": "pasó", "texto": "The FATF review identified \"severe vulnerabilities\" in virtual asset service providers, a category that includes crypto exchanges." },
+    { "tipo": "pasó", "texto": "Recommendation 15, on virtual assets, was downgraded from \"largely compliant\" to \"partially compliant\". Mexico has three years to complete a roadmap." },
+    { "tipo": "dato", "cifra": "27 of 40", "pie": "FATF recommendations Mexico fully or largely complies with." },
+    { "tipo": "importa", "texto": "People who trade crypto from Mexico could face more requirements on exchanges, such as stronger identity checks or more scrutiny of where funds come from." },
+    { "tipo": "mirar", "texto": "Which measures the SHCP publishes and how the SAT adapts its supervision to virtual asset providers." }
+  ],
+  "caption": "Mexico was placed under enhanced FATF follow-up, which flagged severe vulnerabilities in virtual asset service providers.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Mexico", "#FATF", "#regulation", "#crypto", "#LatAm"]
+}

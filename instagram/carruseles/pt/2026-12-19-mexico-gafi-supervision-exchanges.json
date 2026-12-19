@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "México", "titulo": "México entra em acompanhamento reforçado do GAFI: corretoras podem ter mais supervisão" },
+    { "tipo": "pasó", "texto": "A avaliação do GAFI identificou \"vulnerabilidades severas\" nos provedores de serviços de ativos virtuais, categoria que inclui as corretoras de cripto." },
+    { "tipo": "pasó", "texto": "A Recomendação 15, sobre ativos virtuais, caiu de \"majoritariamente cumprida\" para \"parcialmente cumprida\". O México tem três anos para cumprir um roteiro." },
+    { "tipo": "dato", "cifra": "27 de 40", "pie": "Recomendações que o México cumpre total ou majoritariamente." },
+    { "tipo": "importa", "texto": "Quem opera cripto a partir do México poderia enfrentar mais exigências nas corretoras, como verificação de identidade mais rigorosa ou mais controle sobre a origem dos recursos." },
+    { "tipo": "mirar", "texto": "Quais medidas a SHCP vai publicar e como o SAT vai adaptar sua supervisão aos provedores de ativos virtuais." }
+  ],
+  "caption": "O México entrou em acompanhamento reforçado do GAFI, que apontou vulnerabilidades severas nos provedores de ativos virtuais.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#México", "#GAFI", "#regulação", "#criptomoedas", "#corretoras"]
+}
