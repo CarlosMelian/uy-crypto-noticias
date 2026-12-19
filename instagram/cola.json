@@ -17,23 +17,6 @@
           "https://uycryptonews.com/instagram/es/2026-12-18-binance-plan-postcuantico/07.jpg"
         ],
         "caption": "Binance publicó su hoja de ruta postcuántica: nuevos estándares para enero de 2027 y migración de sus reservas de bitcoin antes de abril.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Binance #bitcoin #seguridad #cuántica #LatAm"
-      },
-      {
-        "id": "2026-12-19-chainalysis-robos-cripto-10000-millones",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-19T12:10:00.000Z",
-        "encolado": "2026-12-19T12:14:01.152Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-19-chainalysis-robos-cripto-10000-millones/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-19-chainalysis-robos-cripto-10000-millones/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-19-chainalysis-robos-cripto-10000-millones/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-19-chainalysis-robos-cripto-10000-millones/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-19-chainalysis-robos-cripto-10000-millones/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-19-chainalysis-robos-cripto-10000-millones/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-19-chainalysis-robos-cripto-10000-millones/07.jpg"
-        ],
-        "caption": "Chainalysis: en 2026 se robaron más de USD 10.000 millones en criptomonedas, un récord, y Corea del Norte estaría detrás de cerca del 86% del valor.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#hackeos #seguridad #Chainalysis #criptomonedas #LatAm"
       }
     ],
     "publicados": [
@@ -150,6 +133,12 @@
         "fecha": "2026-12-18",
         "mediaId": "18081587681773127",
         "publicadoEn": "2026-12-19T01:13:12.016Z"
+      },
+      {
+        "id": "2026-12-19-chainalysis-robos-cripto-10000-millones",
+        "fecha": "2026-12-19",
+        "mediaId": "18084171749775165",
+        "publicadoEn": "2026-12-19T17:34:54.815Z"
       }
     ],
     "descartados": [
@@ -217,23 +206,6 @@
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-17-brasil-senado-segregacion-fondos-cripto",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-17T21:15:00.000Z",
-        "encolado": "2026-12-17T21:10:51.667Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-17-brasil-senado-segregacion-fondos-cripto/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-17-brasil-senado-segregacion-fondos-cripto/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-17-brasil-senado-segregacion-fondos-cripto/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-17-brasil-senado-segregacion-fondos-cripto/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-17-brasil-senado-segregacion-fondos-cripto/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-17-brasil-senado-segregacion-fondos-cripto/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-17-brasil-senado-segregacion-fondos-cripto/07.jpg"
-        ],
-        "caption": "Brazil's Senate passed a bill requiring exchanges to keep customer funds separate from company assets. It now awaits President Lula's signature.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Brazil #regulation #exchanges #crypto #LatAm"
-      },
       {
         "id": "2026-12-18-block-cash-app-acuerdo-doj",
         "lang": "en",
@@ -444,28 +416,16 @@
         "id": "2026-12-17-bybit-card-filtracion-thredd",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-18"
+      },
+      {
+        "id": "2026-12-17-brasil-senado-segregacion-fondos-cripto",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-19"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-17-brasil-senado-segregacion-fondos-cripto",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-17T21:15:00.000Z",
-        "encolado": "2026-12-17T21:10:51.667Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-17-brasil-senado-segregacion-fondos-cripto/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-17-brasil-senado-segregacion-fondos-cripto/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-17-brasil-senado-segregacion-fondos-cripto/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-17-brasil-senado-segregacion-fondos-cripto/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-17-brasil-senado-segregacion-fondos-cripto/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-17-brasil-senado-segregacion-fondos-cripto/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-17-brasil-senado-segregacion-fondos-cripto/07.jpg"
-        ],
-        "caption": "O Senado brasileiro aprovou um projeto que obriga as corretoras a manter os fundos dos clientes separados do patrimônio da empresa. Agora depende da sanção do presidente Lula.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Brasil #regulação #corretoras #criptomoedas #AméricaLatina"
-      },
       {
         "id": "2026-12-18-block-cash-app-acuerdo-doj",
         "lang": "pt",
@@ -676,6 +636,11 @@
         "id": "2026-12-17-bybit-card-filtracion-thredd",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-18"
+      },
+      {
+        "id": "2026-12-17-brasil-senado-segregacion-fondos-cripto",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-19"
       }
     ]
   }
