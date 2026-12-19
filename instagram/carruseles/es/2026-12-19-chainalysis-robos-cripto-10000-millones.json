@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Hackeos", "titulo": "Los robos de cripto superan los USD 10.000 millones en 2026, un récord" },
+    { "tipo": "pasó", "texto": "Chainalysis calcula que se robaron más de USD 10.000 millones este año, más del doble de los USD 4.340 millones de 2025. La cifra probablemente se queda corta." },
+    { "tipo": "pasó", "texto": "Un hackeo a Binance en octubre, de unos USD 6.400 millones, explica cerca del 65%. Sin ese caso, las pérdidas igual subieron: más de 350 hackeos a servicios." },
+    { "tipo": "dato", "cifra": "86%", "pie": "Del valor robado se atribuye a hackers sospechosos de ser de Corea del Norte: unos USD 8.000 millones." },
+    { "tipo": "importa", "texto": "Quien guarda ahorros en dólares digitales en un exchange podría tomar estas cifras como recordatorio de que el riesgo de custodia existe, incluso en las plataformas más grandes." },
+    { "tipo": "mirar", "texto": "Cómo responden exchanges y fabricantes de billeteras, y si los ladrones logran cobrar lo robado." }
+  ],
+  "caption": "Chainalysis: en 2026 se robaron más de USD 10.000 millones en criptomonedas, un récord, y Corea del Norte estaría detrás de cerca del 86% del valor.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#hackeos", "#seguridad", "#Chainalysis", "#criptomonedas", "#LatAm"]
+}

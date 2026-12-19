@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Hacks", "titulo": "Crypto thefts top a record $10 billion in 2026" },
+    { "tipo": "pasó", "texto": "Chainalysis says more than $10 billion was stolen this year, over double the $4.34 billion of 2025. The figure likely undercounts the real total." },
+    { "tipo": "pasó", "texto": "An October hack at Binance, reportedly $6.4 billion, accounts for about 65%. Without it, losses still rose: more than 350 hacks of services." },
+    { "tipo": "dato", "cifra": "86%", "pie": "Of the stolen value is attributed to suspected North Korean hackers: about $8 billion." },
+    { "tipo": "importa", "texto": "Anyone holding digital-dollar savings on an exchange could read these numbers as a reminder that custody risk exists even on the largest platforms." },
+    { "tipo": "mirar", "texto": "How exchanges and wallet makers respond, and whether thieves manage to cash out." }
+  ],
+  "caption": "Chainalysis: more than $10 billion in crypto was stolen in 2026, a record, with North Korea behind about 86% of the value.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#cryptohacks", "#security", "#Chainalysis", "#crypto", "#LatAm"]
+}

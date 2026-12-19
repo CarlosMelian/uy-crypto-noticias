@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Hacks", "titulo": "Roubos de cripto passam de US$ 10 bilhões em 2026, um recorde" },
+    { "tipo": "pasó", "texto": "A Chainalysis calcula que mais de US$ 10 bilhões foram roubados este ano, mais que o dobro dos US$ 4,34 bilhões de 2025. O número provavelmente fica abaixo do real." },
+    { "tipo": "pasó", "texto": "Um hack à Binance em outubro, de cerca de US$ 6,4 bilhões, responde por cerca de 65%. Sem esse caso, as perdas ainda subiram: mais de 350 ataques a serviços." },
+    { "tipo": "dato", "cifra": "86%", "pie": "Do valor roubado é atribuído a hackers suspeitos de serem norte-coreanos: cerca de US$ 8 bilhões." },
+    { "tipo": "importa", "texto": "Quem guarda economias em dólares digitais em uma corretora pode ler esses números como lembrete de que o risco de custódia existe até nas maiores plataformas." },
+    { "tipo": "mirar", "texto": "Como corretoras e fabricantes de carteiras vão responder, e se os ladrões conseguem converter o dinheiro." }
+  ],
+  "caption": "Chainalysis: mais de US$ 10 bilhões em cripto foram roubados em 2026, um recorde, com a Coreia do Norte por trás de cerca de 86% do valor.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#hacks", "#seguranca", "#Chainalysis", "#criptomoedas", "#LatAm"]
+}
