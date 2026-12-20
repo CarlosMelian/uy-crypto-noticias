@@ -1,24 +1,6 @@
 {
   "uycryptonoticias": {
-    "pendientes": [
-      {
-        "id": "2026-12-18-binance-plan-postcuantico",
-        "lang": "es",
-        "prioridad": 2,
-        "fechaNota": "2026-12-18T12:30:00.000Z",
-        "encolado": "2026-12-18T12:11:02.960Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-18-binance-plan-postcuantico/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-18-binance-plan-postcuantico/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-18-binance-plan-postcuantico/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-18-binance-plan-postcuantico/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-18-binance-plan-postcuantico/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-18-binance-plan-postcuantico/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-18-binance-plan-postcuantico/07.jpg"
-        ],
-        "caption": "Binance publicó su hoja de ruta postcuántica: nuevos estándares para enero de 2027 y migración de sus reservas de bitcoin antes de abril.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Binance #bitcoin #seguridad #cuántica #LatAm"
-      }
-    ],
+    "pendientes": [],
     "publicados": [
       {
         "id": "2026-12-03-bitcoin-cae-alerta-nsa-criptografia-cuantica",
@@ -207,45 +189,16 @@
         "id": "2026-12-14-trezor-skladon-filtracion-114000",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-16"
+      },
+      {
+        "id": "2026-12-18-binance-plan-postcuantico",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-19"
       }
     ]
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-18-block-cash-app-acuerdo-doj",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-18T12:20:00.000Z",
-        "encolado": "2026-12-18T12:11:02.905Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-18-block-cash-app-acuerdo-doj/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-18-block-cash-app-acuerdo-doj/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-18-block-cash-app-acuerdo-doj/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-18-block-cash-app-acuerdo-doj/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-18-block-cash-app-acuerdo-doj/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-18-block-cash-app-acuerdo-doj/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-18-block-cash-app-acuerdo-doj/07.jpg"
-        ],
-        "caption": "Block, the company behind Cash App, will pay more than $964 million to settle a DOJ criminal case over failures in its anti-money-laundering controls.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Block #CashApp #regulation #bitcoin #LatAm"
-      },
-      {
-        "id": "2026-12-18-binance-plan-postcuantico",
-        "lang": "en",
-        "prioridad": 2,
-        "fechaNota": "2026-12-18T12:30:00.000Z",
-        "encolado": "2026-12-18T12:11:02.962Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-18-binance-plan-postcuantico/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-18-binance-plan-postcuantico/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-18-binance-plan-postcuantico/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-18-binance-plan-postcuantico/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-18-binance-plan-postcuantico/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-18-binance-plan-postcuantico/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-18-binance-plan-postcuantico/07.jpg"
-        ],
-        "caption": "Binance published its post-quantum roadmap: new standards by January 2027 and a migration of its bitcoin reserves before April.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Binance #bitcoin #cybersecurity #quantum #LatAm"
-      },
       {
         "id": "2026-12-18-colombia-senado-impuesto-5-cripto",
         "lang": "en",
@@ -444,45 +397,21 @@
         "id": "2026-12-17-brasil-senado-segregacion-fondos-cripto",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-19"
+      },
+      {
+        "id": "2026-12-18-block-cash-app-acuerdo-doj",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-19"
+      },
+      {
+        "id": "2026-12-18-binance-plan-postcuantico",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-19"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-18-block-cash-app-acuerdo-doj",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-18T12:20:00.000Z",
-        "encolado": "2026-12-18T12:11:02.906Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-18-block-cash-app-acuerdo-doj/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-18-block-cash-app-acuerdo-doj/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-18-block-cash-app-acuerdo-doj/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-18-block-cash-app-acuerdo-doj/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-18-block-cash-app-acuerdo-doj/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-18-block-cash-app-acuerdo-doj/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-18-block-cash-app-acuerdo-doj/07.jpg"
-        ],
-        "caption": "A Block, empresa por trás do Cash App, pagará mais de US$ 964 milhões para encerrar um caso criminal do DOJ por falhas em seus controles antilavagem.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Block #CashApp #regulação #bitcoin #AméricaLatina"
-      },
-      {
-        "id": "2026-12-18-binance-plan-postcuantico",
-        "lang": "pt",
-        "prioridad": 2,
-        "fechaNota": "2026-12-18T12:30:00.000Z",
-        "encolado": "2026-12-18T12:11:02.963Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-18-binance-plan-postcuantico/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-18-binance-plan-postcuantico/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-18-binance-plan-postcuantico/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-18-binance-plan-postcuantico/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-18-binance-plan-postcuantico/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-18-binance-plan-postcuantico/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-18-binance-plan-postcuantico/07.jpg"
-        ],
-        "caption": "A Binance divulgou seu plano pós-quântico: novos padrões até janeiro de 2027 e migração de suas reservas de bitcoin antes de abril.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Binance #bitcoin #segurança #quântica #AméricaLatina"
-      },
       {
         "id": "2026-12-18-colombia-senado-impuesto-5-cripto",
         "lang": "pt",
@@ -679,6 +608,16 @@
       },
       {
         "id": "2026-12-17-brasil-senado-segregacion-fondos-cripto",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-19"
+      },
+      {
+        "id": "2026-12-18-block-cash-app-acuerdo-doj",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-19"
+      },
+      {
+        "id": "2026-12-18-binance-plan-postcuantico",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-19"
       }
