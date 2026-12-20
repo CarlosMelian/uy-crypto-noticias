@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "SEC & CFTC", "titulo": "U.S. Senate confirms four SEC and CFTC commissioners" },
+    { "tipo": "pasó", "texto": "The Senate confirmed two commissioners per agency: Rowland and Anonick at the CFTC; Johnson and Levine at the SEC. Two are Democratic picks and two are Republican picks." },
+    { "tipo": "pasó", "texto": "Before, the CFTC had a single Republican commissioner and the SEC was led by two Republicans. Some lawmakers criticized both agencies for being run only by Republicans." },
+    { "tipo": "dato", "cifra": "5 seats", "pie": "Each agency has five seats, and no more than three commissioners can be from the same party." },
+    { "tipo": "importa", "texto": "SEC and CFTC decisions often set the course for the ETFs, exchanges and stablecoins used across the region. Their approach could influence which products end up available to Latin Americans who save in dollars." },
+    { "tipo": "mirar", "texto": "Which issues the new commissioners put first, and how rules on tokenization and prediction markets move forward." }
+  ],
+  "caption": "The U.S. Senate confirmed four commissioners for the SEC and the CFTC, two agencies key to crypto regulation and prediction markets.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#SEC", "#CFTC", "#cryptoregulation", "#crypto", "#LatinAmerica"]
+}

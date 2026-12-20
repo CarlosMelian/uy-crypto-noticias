@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "SEC y CFTC", "titulo": "El Senado de EE. UU. confirma a cuatro comisionados de la SEC y la CFTC" },
+    { "tipo": "pasó", "texto": "El Senado confirmó a dos comisionados por agencia: Rowland y Anonick en la CFTC; Johnson y Levine en la SEC. Dos son propuestos por los demócratas y dos por los republicanos." },
+    { "tipo": "pasó", "texto": "Antes, la CFTC tenía un solo comisionado republicano y la SEC la conducían dos republicanos. Algunos legisladores criticaban que ambas agencias estuvieran solo en manos republicanas." },
+    { "tipo": "dato", "cifra": "5 cargos", "pie": "Cada agencia tiene cinco cargos, y no más de tres comisionados pueden ser del mismo partido." },
+    { "tipo": "importa", "texto": "Las decisiones de la SEC y la CFTC suelen marcar el rumbo de ETF, exchanges y stablecoins que se usan en la región. Su criterio podría influir en qué productos llegan a estar disponibles para quien ahorra en dólares." },
+    { "tipo": "mirar", "texto": "Qué temas ponen primero los nuevos comisionados y cómo avanzan las reglas de tokenización y de mercados de predicción." }
+  ],
+  "caption": "El Senado de EE. UU. confirmó a cuatro comisionados para la SEC y la CFTC, dos agencias clave para la regulación cripto y los mercados de predicción.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#SEC", "#CFTC", "#regulacion", "#criptomonedas", "#EEUU"]
+}

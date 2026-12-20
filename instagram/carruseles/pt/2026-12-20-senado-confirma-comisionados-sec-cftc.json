@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "SEC e CFTC", "titulo": "Senado dos EUA confirma quatro comissários da SEC e da CFTC" },
+    { "tipo": "pasó", "texto": "O Senado confirmou dois comissários por agência: Rowland e Anonick na CFTC; Johnson e Levine na SEC. Dois são indicações democratas e dois, republicanas." },
+    { "tipo": "pasó", "texto": "Antes, a CFTC tinha um único comissário republicano e a SEC era conduzida por dois republicanos. Alguns parlamentares criticaram o fato de as duas agências serem comandadas só por republicanos." },
+    { "tipo": "dato", "cifra": "5 cadeiras", "pie": "Cada agência tem cinco cadeiras, e no máximo três comissários podem ser do mesmo partido." },
+    { "tipo": "importa", "texto": "As decisões da SEC e da CFTC costumam definir o rumo dos ETFs, das corretoras e das stablecoins usados na região. O critério delas poderia influenciar quais produtos chegam a quem poupa em dólar." },
+    { "tipo": "mirar", "texto": "Quais temas os novos comissários colocam em primeiro lugar e como avançam as regras de tokenização e de mercados de previsão." }
+  ],
+  "caption": "O Senado dos EUA confirmou quatro comissários para a SEC e a CFTC, duas agências-chave para a regulação cripto e os mercados de previsão.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#SEC", "#CFTC", "#regulacao", "#criptomoedas", "#EUA"]
+}

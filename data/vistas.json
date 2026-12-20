@@ -1,161 +1,5 @@
 [
   {
-    "url": "https://www.diariobitcoin.com/estados-unidos/ibm-entra-en-las-pruebas-de-hardware-cuantico-de-darpa-y-eleva-la-apuesta-por-su-hoja-de-ruta/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.diariobitcoin.com/tecnologia/mit-presenta-sogrand-un-metodo-que-reduce-errores-en-calculos-cuanticos/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.criptonoticias.com/mercados/21-criptomonedas-top-100-registran-minimos-historicos/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.diariobitcoin.com/noticias/eisenkot-anuncia-un-gobierno-pendiente-de-una-votacion-parlamentaria/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.diariobitcoin.com/tecnologia/texas-instruments-eleva-28-sus-ingresos-y-los-centros-de-datos-casi-duplican-sus-ventas/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.criptonoticias.com/tecnologia/bitcoin-no-cambio-criptografia-propuesta-experimental-activacion/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.diariobitcoin.com/regulacion/reino-unido-prioriza-el-crecimiento-de-la-ia-y-descarta-una-ley-especifica/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.diariobitcoin.com/tecnologia/biowork-pen-una-bioprinter-portatil-busca-impulsar-la-regeneracion-osea/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.diariobitcoin.com/noticias/outlook-reune-varias-cuentas-en-una-bandeja-pero-la-prueba-no-identifico-su-origen/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.criptonoticias.com/tecnologia/ola-propuestas-cuanticas-desata-quejas-spam-ia-bitcoin/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.criptonoticias.com/mineria/hashprice-bitcoin-cae-primera-vez-bajo-usd-20-minimo-historico/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.diariobitcoin.com/criptomonedas/glassnode-cifra-en-usd-2-120-millones-las-perdidas-de-holders-de-bitcoin-a-largo-plazo/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://bitcoinmagazine.com/news/robert-kiyosaki-out-of-crypto-ai",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.diariobitcoin.com/india/ionq-sube-con-el-acuerdo-cuantico-en-india-pero-sus-perdidas-siguen-bajo-presion/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.criptonoticias.com/tecnologia/ia-facilita-ciberataque-quien-pagara-danos-empresas-no-saben/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.diariobitcoin.com/analisis/morpho-cae-bajo-presion-el-6-de-diciembre-de-2026-tras-liquidaciones-en-morpho/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.diariobitcoin.com/analisis/stable-cae-y-pone-a-prueba-el-soporte-de-usd-0015532-el-6-de-diciembre-de-2026/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.diariobitcoin.com/analisis/kite-el-6-de-diciembre-de-2026-presion-tecnica-mantiene-el-sesgo-bajista/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.diariobitcoin.com/analisis/ff-cae-1412-y-toca-el-minimo-diario-el-6-de-diciembre-de-2026/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.diariobitcoin.com/analisis/sei-rebota-el-6-de-diciembre-de-2026-pero-sigue-bajo-presion-tecnica/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.diariobitcoin.com/analisis/hbar-avanza-con-volumen-elevado-pero-su-tendencia-de-fondo-sigue-bajo-presion-2026-12-06/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.diariobitcoin.com/analisis/aave-rebota-con-fuerza-y-encara-una-zona-tecnica-decisiva-el-6-de-diciembre-de-2026/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.diariobitcoin.com/analisis/arb-rebota-1134-el-6-de-diciembre-pero-sigue-bajo-sus-medias-clave/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.diariobitcoin.com/analisis/stx-rebota-958-el-6-de-diciembre-de-2026-pero-sigue-bajo-sus-medias/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.diariobitcoin.com/analisis/inj-rebota-1338-el-6-de-diciembre-de-2026-pero-sigue-bajo-sus-medias/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.diariobitcoin.com/analisis/vet-rebota-973-el-6-de-diciembre-de-2026-pero-sigue-bajo-sus-medias/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.criptonoticias.com/tecnologia/monero-activa-hoja-ruta-acelerada-protegerse-computacion-cuantica/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://bitcoinmagazine.com/markets/bitcoin-price-rebounds-46000",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.criptonoticias.com/mercados/ola-32000-bitcoin-depositos-minoritas-binance/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.criptonoticias.com/tecnologia/fundacion-ethereum-tornado-cash-protocolos-criptografia/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.criptonoticias.com/comunidad/kiyosaki-afirma-vendio-todas-criptomonedas-avisos-ia-criptografia/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://www.criptonoticias.com/tecnologia/criptografos-bitcoin-procese-transaccion-resistente-ataques-cuanticos/",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
-    "url": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
-    "fecha": "2026-12-06T21:08:08.008Z"
-  },
-  {
     "url": "https://www.diariobitcoin.com/mercados/el-multiplo-de-mayer-de-bitcoin-cae-a-niveles-no-vistos-desde-la-crisis-de-terra-en-2022/",
     "fecha": "2026-12-07T12:09:58.219Z"
   },
@@ -4890,5 +4734,117 @@
   {
     "url": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
     "fecha": "2026-12-20T12:11:09.209Z"
+  },
+  {
+    "url": "https://www.diariobitcoin.com/mercado-de-capitales-verticales/goldman-atribuye-a-la-inversion-en-ia-la-mitad-del-crecimiento-de-ganancias-del-sp-500-en-2026/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.diariobitcoin.com/regulacion/tribunal-de-delaware-reconoce-a-kathleen-allman-como-ceo-de-ondo-pero-persiste-la-disputa/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.diariobitcoin.com/curiosidades/danidev-revela-que-creo-megabonk-en-secreto-para-probar-que-su-exito-no-dependia-de-su-fama/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.diariobitcoin.com/noticias/android-18-podria-mejorar-el-audio-bluetooth-de-auriculares-antiguos-con-sbc-dual-channel/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.diariobitcoin.com/eventos/agility-robotics-mostrara-digit-5-en-ces-2027-con-foco-en-la-seguridad/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.diariobitcoin.com/noticias/el-senado-de-ee-uu-prohibe-las-relaciones-sexuales-entre-senadores-y-empleados/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.diariobitcoin.com/tecnologia/el-chip-de-openai-pone-a-prueba-el-dominio-de-nvidia-en-la-inferencia-de-ia/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.diariobitcoin.com/startups-verticales/concerto-biosciences-analiza-75-millones-de-combinaciones-microbianas-con-ia/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.diariobitcoin.com/mercado-de-capitales-verticales/gqg-de-rajiv-jain-reporto-usd-6-980-millones-en-tres-posiciones-tecnologicas-ligadas-a-la-ia/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.diariobitcoin.com/estados-unidos/costco-usa-reembolsos-arancelarios-para-bajar-precios-de-productos-populares/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.diariobitcoin.com/tecnologia/postgresql-gana-terreno-como-alternativa-a-oracle-pero-la-migracion-empresarial-sigue-cuesta-arriba/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.diariobitcoin.com/estados-unidos/ciberataques-golpean-servicios-estatales-y-movilizan-a-la-guardia-nacional-en-ee-uu/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.diariobitcoin.com/tecnologia/bmw-amplia-la-conduccion-manos-libres-con-mapas-de-here-en-21-paises/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.diariobitcoin.com/regulacion/goldco-pagara-usd-61-millones-tras-acusaciones-de-enganar-a-jubilados/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.diariobitcoin.com/tecnologia/abb-acuerda-adquirir-comaintel-y-ampliar-su-oferta-de-automatizacion-industrial/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.diariobitcoin.com/estados-unidos/australia-investiga-un-ciberataque-a-asuntos-internos-en-medio-de-una-ola-de-incidentes/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.diariobitcoin.com/blockchain/ethereum-elimina-20-propuestas-de-hegota-para-acelerar-la-seguridad-poscuantica/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.diariobitcoin.com/educacion-verticales/corea-del-sur-investiga-si-lee-jin-woo-hizo-trampa-con-ia-antes-de-morir/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.diariobitcoin.com/startups-verticales/colossal-enfrenta-nuevas-dudas-sobre-sus-lobos-terribles-y-las-ediciones-geneticas/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.diariobitcoin.com/analisis/atom-cae-1724-en-30-dias-y-encara-una-prueba-tecnica-el-20-de-diciembre-de-2026/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.criptonoticias.com/tecnologia/nueva-propuesta-postcuantica-bitcoin/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.criptonoticias.com/seguridad-bitcoin/apenas-usd-90-hacker-consiguio-prestamo-usd-1/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.criptonoticias.com/tecnologia/proponen-frases-recuperacion-hasta-48-palabras-wallets-bitcoin/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.criptonoticias.com/regulacion/nueva-norma-brasil-limita-cuando-puedes-usar-dinero/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.criptonoticias.com/tecnologia/openai-problema-milenio-curvas-elipticas-bitcoin/",
+    "fecha": "2026-12-20T21:13:00.511Z"
+  },
+  {
+    "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+    "fecha": "2026-12-20T21:13:00.511Z"
   }
 ]
