@@ -2,23 +2,6 @@
   "uycryptonoticias": {
     "pendientes": [
       {
-        "id": "2026-12-20-panoptic-evaa-exploits-defi-auditados",
-        "lang": "es",
-        "prioridad": 2,
-        "fechaNota": "2026-12-20T12:15:00.000Z",
-        "encolado": "2026-12-20T12:11:09.082Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-20-panoptic-evaa-exploits-defi-auditados/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-20-panoptic-evaa-exploits-defi-auditados/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-20-panoptic-evaa-exploits-defi-auditados/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-20-panoptic-evaa-exploits-defi-auditados/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-20-panoptic-evaa-exploits-defi-auditados/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-20-panoptic-evaa-exploits-defi-auditados/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-20-panoptic-evaa-exploits-defi-auditados/07.jpg"
-        ],
-        "caption": "Panoptic y EVAA, dos protocolos DeFi con varias auditorías, fueron explotados entre el viernes y el sábado.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#DeFi #hackeo #stablecoins #criptomonedas #seguridad"
-      },
-      {
         "id": "2026-12-19-venezuela-banco-tesoro-amerant-usdt",
         "lang": "es",
         "prioridad": 2,
@@ -162,6 +145,12 @@
         "fecha": "2026-12-19",
         "mediaId": "17918767431580948",
         "publicadoEn": "2026-12-19T23:28:22.667Z"
+      },
+      {
+        "id": "2026-12-20-panoptic-evaa-exploits-defi-auditados",
+        "fecha": "2026-12-20",
+        "mediaId": "18152130904605841",
+        "publicadoEn": "2026-12-20T17:43:12.140Z"
       }
     ],
     "descartados": [
@@ -234,23 +223,6 @@
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-18-colombia-senado-impuesto-5-cripto",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-18T21:10:00.000Z",
-        "encolado": "2026-12-18T21:11:08.464Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-18-colombia-senado-impuesto-5-cripto/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-18-colombia-senado-impuesto-5-cripto/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-18-colombia-senado-impuesto-5-cripto/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-18-colombia-senado-impuesto-5-cripto/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-18-colombia-senado-impuesto-5-cripto/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-18-colombia-senado-impuesto-5-cripto/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-18-colombia-senado-impuesto-5-cripto/07.jpg"
-        ],
-        "caption": "Colombia's Senate approved a one-time 5% tax to normalize undeclared crypto assets. The House and the president still have to act.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Colombia #crypto #taxes #regulation #LatAm"
-      },
       {
         "id": "2026-12-19-chainalysis-robos-cripto-10000-millones",
         "lang": "en",
@@ -476,28 +448,16 @@
         "id": "2026-12-18-binance-plan-postcuantico",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-19"
+      },
+      {
+        "id": "2026-12-18-colombia-senado-impuesto-5-cripto",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-20"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-18-colombia-senado-impuesto-5-cripto",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-18T21:10:00.000Z",
-        "encolado": "2026-12-18T21:11:08.465Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-18-colombia-senado-impuesto-5-cripto/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-18-colombia-senado-impuesto-5-cripto/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-18-colombia-senado-impuesto-5-cripto/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-18-colombia-senado-impuesto-5-cripto/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-18-colombia-senado-impuesto-5-cripto/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-18-colombia-senado-impuesto-5-cripto/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-18-colombia-senado-impuesto-5-cripto/07.jpg"
-        ],
-        "caption": "O Senado da Colômbia aprovou um imposto único de 5% para normalizar criptoativos não declarados. Ainda faltam a Câmara e a sanção do presidente.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Colombia #criptomoedas #impostos #regulação #AméricaLatina"
-      },
       {
         "id": "2026-12-19-chainalysis-robos-cripto-10000-millones",
         "lang": "pt",
@@ -723,6 +683,11 @@
         "id": "2026-12-18-binance-plan-postcuantico",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-19"
+      },
+      {
+        "id": "2026-12-18-colombia-senado-impuesto-5-cripto",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-20"
       }
     ]
   }
