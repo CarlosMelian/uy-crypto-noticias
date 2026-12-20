@@ -1,0 +1,39 @@
+{
+  "prioridad": 2,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Venezuela",
+      "titulo": "Venezuela's Banco del Tesoro teams up with Amerant Bank to reconnect with the US system"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "On December 18, Banco del Tesoro announced an alliance with Amerant Bank to restore correspondent banking and ease cross-border payments."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "It targets importers and exporters. Fees, requirements and timelines have not been disclosed. Meanwhile, USDT had gained ground in these payments."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "$39.1B",
+      "pie": "Venezuela's crypto activity from July 2025 to June 2026, per Chainalysis."
+    },
+    {
+      "tipo": "importa",
+      "texto": "For people who pay or get paid from Venezuela, banking channels with the US could be an alternative to USDT, though without known terms it is hard to say if they would be cheaper or faster."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "When fees, requirements and timelines are published, and whether the use of USDT for international payments changes."
+    }
+  ],
+  "caption": "Venezuela's Banco del Tesoro announced an alliance with Amerant Bank to restore its US correspondent banking, a space where USDT had gained ground.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": [
+    "#Venezuela",
+    "#USDT",
+    "#stablecoins",
+    "#crypto",
+    "#payments"
+  ]
+}

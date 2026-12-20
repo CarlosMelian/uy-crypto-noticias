@@ -1,0 +1,39 @@
+{
+  "prioridad": 2,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Venezuela",
+      "titulo": "Banco del Tesoro de Venezuela se alía con Amerant Bank para volver al sistema de EE. UU."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "El 18 de diciembre, el Banco del Tesoro anunció una alianza con Amerant Bank para restablecer su corresponsalía y facilitar pagos internacionales."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Apunta a importadores y exportadores. Aún no se divulgaron comisiones, requisitos ni plazos. Entre tanto, el USDT había ganado terreno en estos pagos."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "USD 39.100 M",
+      "pie": "Actividad cripto de Venezuela de julio de 2025 a junio de 2026, según Chainalysis."
+    },
+    {
+      "tipo": "importa",
+      "texto": "Para quien cobra o paga desde Venezuela, los canales bancarios con EE. UU. podrían ser una alternativa al USDT, aunque sin condiciones conocidas es difícil saber si serían más baratos o rápidos."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Cuándo se publican comisiones, requisitos y plazos, y si cambia el uso del USDT en pagos internacionales."
+    }
+  ],
+  "caption": "El Banco del Tesoro de Venezuela anunció una alianza con Amerant Bank para restablecer su corresponsalía con EE. UU., un espacio donde el USDT había ganado terreno.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": [
+    "#Venezuela",
+    "#USDT",
+    "#stablecoins",
+    "#criptomonedas",
+    "#pagos"
+  ]
+}

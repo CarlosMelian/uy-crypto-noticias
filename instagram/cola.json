@@ -1,6 +1,41 @@
 {
   "uycryptonoticias": {
-    "pendientes": [],
+    "pendientes": [
+      {
+        "id": "2026-12-20-panoptic-evaa-exploits-defi-auditados",
+        "lang": "es",
+        "prioridad": 2,
+        "fechaNota": "2026-12-20T12:15:00.000Z",
+        "encolado": "2026-12-20T12:11:09.082Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/es/2026-12-20-panoptic-evaa-exploits-defi-auditados/01.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-20-panoptic-evaa-exploits-defi-auditados/02.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-20-panoptic-evaa-exploits-defi-auditados/03.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-20-panoptic-evaa-exploits-defi-auditados/04.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-20-panoptic-evaa-exploits-defi-auditados/05.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-20-panoptic-evaa-exploits-defi-auditados/06.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-20-panoptic-evaa-exploits-defi-auditados/07.jpg"
+        ],
+        "caption": "Panoptic y EVAA, dos protocolos DeFi con varias auditorías, fueron explotados entre el viernes y el sábado.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#DeFi #hackeo #stablecoins #criptomonedas #seguridad"
+      },
+      {
+        "id": "2026-12-19-venezuela-banco-tesoro-amerant-usdt",
+        "lang": "es",
+        "prioridad": 2,
+        "fechaNota": "2026-12-19T21:20:00.000Z",
+        "encolado": "2026-12-20T12:11:09.145Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/es/2026-12-19-venezuela-banco-tesoro-amerant-usdt/01.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-19-venezuela-banco-tesoro-amerant-usdt/02.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-19-venezuela-banco-tesoro-amerant-usdt/03.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-19-venezuela-banco-tesoro-amerant-usdt/04.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-19-venezuela-banco-tesoro-amerant-usdt/05.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-19-venezuela-banco-tesoro-amerant-usdt/06.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-19-venezuela-banco-tesoro-amerant-usdt/07.jpg"
+        ],
+        "caption": "El Banco del Tesoro de Venezuela anunció una alianza con Amerant Bank para restablecer su corresponsalía con EE. UU., un espacio donde el USDT había ganado terreno.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Venezuela #USDT #stablecoins #criptomonedas #pagos"
+      }
+    ],
     "publicados": [
       {
         "id": "2026-12-03-bitcoin-cae-alerta-nsa-criptografia-cuantica",
@@ -249,6 +284,40 @@
           "https://uycryptonews.com/instagram/en/2026-12-19-mexico-gafi-supervision-exchanges/07.jpg"
         ],
         "caption": "Mexico was placed under enhanced FATF follow-up, which flagged severe vulnerabilities in virtual asset service providers.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Mexico #FATF #regulation #crypto #LatAm"
+      },
+      {
+        "id": "2026-12-20-panoptic-evaa-exploits-defi-auditados",
+        "lang": "en",
+        "prioridad": 2,
+        "fechaNota": "2026-12-20T12:15:00.000Z",
+        "encolado": "2026-12-20T12:11:09.085Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/en/2026-12-20-panoptic-evaa-exploits-defi-auditados/01.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-20-panoptic-evaa-exploits-defi-auditados/02.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-20-panoptic-evaa-exploits-defi-auditados/03.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-20-panoptic-evaa-exploits-defi-auditados/04.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-20-panoptic-evaa-exploits-defi-auditados/05.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-20-panoptic-evaa-exploits-defi-auditados/06.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-20-panoptic-evaa-exploits-defi-auditados/07.jpg"
+        ],
+        "caption": "Panoptic and EVAA, two DeFi protocols with several audits, were exploited between Friday and Saturday.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#DeFi #hack #stablecoins #crypto #security"
+      },
+      {
+        "id": "2026-12-19-venezuela-banco-tesoro-amerant-usdt",
+        "lang": "en",
+        "prioridad": 2,
+        "fechaNota": "2026-12-19T21:20:00.000Z",
+        "encolado": "2026-12-20T12:11:09.148Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/en/2026-12-19-venezuela-banco-tesoro-amerant-usdt/01.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-19-venezuela-banco-tesoro-amerant-usdt/02.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-19-venezuela-banco-tesoro-amerant-usdt/03.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-19-venezuela-banco-tesoro-amerant-usdt/04.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-19-venezuela-banco-tesoro-amerant-usdt/05.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-19-venezuela-banco-tesoro-amerant-usdt/06.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-19-venezuela-banco-tesoro-amerant-usdt/07.jpg"
+        ],
+        "caption": "Venezuela's Banco del Tesoro announced an alliance with Amerant Bank to restore its US correspondent banking, a space where USDT had gained ground.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Venezuela #USDT #stablecoins #crypto #payments"
       }
     ],
     "publicados": [],
@@ -462,6 +531,40 @@
           "https://uycryptonews.com/instagram/pt/2026-12-19-mexico-gafi-supervision-exchanges/07.jpg"
         ],
         "caption": "O México entrou em acompanhamento reforçado do GAFI, que apontou vulnerabilidades severas nos provedores de ativos virtuais.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#México #GAFI #regulação #criptomoedas #corretoras"
+      },
+      {
+        "id": "2026-12-20-panoptic-evaa-exploits-defi-auditados",
+        "lang": "pt",
+        "prioridad": 2,
+        "fechaNota": "2026-12-20T12:15:00.000Z",
+        "encolado": "2026-12-20T12:11:09.085Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/pt/2026-12-20-panoptic-evaa-exploits-defi-auditados/01.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-20-panoptic-evaa-exploits-defi-auditados/02.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-20-panoptic-evaa-exploits-defi-auditados/03.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-20-panoptic-evaa-exploits-defi-auditados/04.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-20-panoptic-evaa-exploits-defi-auditados/05.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-20-panoptic-evaa-exploits-defi-auditados/06.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-20-panoptic-evaa-exploits-defi-auditados/07.jpg"
+        ],
+        "caption": "Panoptic e EVAA, dois protocolos DeFi com várias auditorias, foram explorados entre sexta e sábado.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#DeFi #hack #stablecoins #criptomoedas #segurança"
+      },
+      {
+        "id": "2026-12-19-venezuela-banco-tesoro-amerant-usdt",
+        "lang": "pt",
+        "prioridad": 2,
+        "fechaNota": "2026-12-19T21:20:00.000Z",
+        "encolado": "2026-12-20T12:11:09.149Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/pt/2026-12-19-venezuela-banco-tesoro-amerant-usdt/01.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-19-venezuela-banco-tesoro-amerant-usdt/02.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-19-venezuela-banco-tesoro-amerant-usdt/03.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-19-venezuela-banco-tesoro-amerant-usdt/04.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-19-venezuela-banco-tesoro-amerant-usdt/05.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-19-venezuela-banco-tesoro-amerant-usdt/06.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-19-venezuela-banco-tesoro-amerant-usdt/07.jpg"
+        ],
+        "caption": "O Banco del Tesoro da Venezuela anunciou parceria com o Amerant Bank para restabelecer sua conta correspondente nos EUA, espaço em que o USDT vinha ganhando terreno.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Venezuela #USDT #stablecoins #criptomoedas #pagamentos"
       }
     ],
     "publicados": [],
