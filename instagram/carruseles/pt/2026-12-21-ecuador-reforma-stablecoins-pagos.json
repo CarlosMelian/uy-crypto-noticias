@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Equador", "titulo": "Equador aprova reforma que abre o sistema de pagamentos às stablecoins" },
+    { "tipo": "pasó", "texto": "A Assembleia Nacional aprovou uma reforma financeira que prevê incorporar as stablecoins ao sistema de pagamentos. As privadas terão de ter reservas auditadas e não poderão substituir o dólar." },
+    { "tipo": "pasó", "texto": "Segundo o CriptoNoticias, não fixa lastro mínimo de 100% nem conversão de um para um, e não detalha o que ocorre se um emissor quebrar ou for hackeado." },
+    { "tipo": "dato", "cifra": "84 a 61", "pie": "Votos a favor e contra na Assembleia, com 2 abstenções." },
+    { "tipo": "importa", "texto": "O Equador usa o dólar como moeda. Quem envia ou recebe remessas ou paga em dólares digitais poderia ganhar mais um caminho, mas a proteção dependeria de regras ainda não escritas." },
+    { "tipo": "mirar", "texto": "O presidente tem 30 dias para vetar o texto. Faltam o texto final e a Lei de Ativos Virtuais." }
+  ],
+  "caption": "A Assembleia Nacional do Equador aprovou uma reforma financeira que incorpora as stablecoins ao sistema de pagamentos, com reservas auditadas e sem substituir o dólar.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#Equador", "#stablecoins", "#regulacao", "#criptomoedas", "#dolarizacao"]
+}

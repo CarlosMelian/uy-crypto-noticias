@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Ecuador", "titulo": "Ecuador aprueba una reforma que abre el sistema de pagos a las stablecoins" },
+    { "tipo": "pasó", "texto": "La Asamblea Nacional aprobó una reforma financiera que contempla incorporar las stablecoins al sistema de pagos. Las privadas deberán tener reservas auditadas y no podrán sustituir al dólar." },
+    { "tipo": "pasó", "texto": "Según CriptoNoticias, no fija un respaldo mínimo del 100% ni conversión uno a uno, y no detalla qué pasa si un emisor quiebra o es hackeado." },
+    { "tipo": "dato", "cifra": "84 a 61", "pie": "Votos a favor y en contra en la Asamblea, con 2 abstenciones." },
+    { "tipo": "importa", "texto": "Ecuador usa el dólar como moneda. Quien envía o recibe remesas o paga en dólares digitales podría tener una vía más, pero su protección dependería de reglas que aún no están escritas." },
+    { "tipo": "mirar", "texto": "El presidente tiene 30 días para objetar el texto. Falta ver el texto final y la Ley de Activos Virtuales." }
+  ],
+  "caption": "La Asamblea Nacional de Ecuador aprobó una reforma financiera que incorpora las stablecoins al sistema de pagos, con reservas auditadas y sin sustituir al dólar.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Ecuador", "#stablecoins", "#regulacion", "#criptomonedas", "#dolarizacion"]
+}

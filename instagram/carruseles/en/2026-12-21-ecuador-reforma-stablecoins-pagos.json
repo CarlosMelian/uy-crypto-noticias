@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Ecuador", "titulo": "Ecuador passes a reform that opens its payment system to stablecoins" },
+    { "tipo": "pasó", "texto": "The National Assembly passed a financial reform that contemplates bringing stablecoins into the payment system. Private ones would need audited reserves and could not replace the dollar." },
+    { "tipo": "pasó", "texto": "According to CriptoNoticias, it sets no minimum 100% backing or one-to-one conversion, and does not spell out what happens if an issuer fails or is hacked." },
+    { "tipo": "dato", "cifra": "84 to 61", "pie": "Votes for and against in the Assembly, with 2 abstentions." },
+    { "tipo": "importa", "texto": "Ecuador uses the dollar as its currency. People who send or receive remittances or pay in digital dollars could gain one more route, but their protection would depend on rules not yet written." },
+    { "tipo": "mirar", "texto": "The president has 30 days to object. The final text and the Virtual Assets Law are still to come." }
+  ],
+  "caption": "Ecuador's National Assembly passed a financial reform that brings stablecoins into the payment system, with audited reserves and without replacing the dollar.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Ecuador", "#stablecoins", "#regulation", "#crypto", "#dollarization"]
+}
