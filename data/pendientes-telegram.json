@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "2026-12-21-colombia-congreso-regularizacion-cripto-5",
+    "titulo": "El Congreso de Colombia aprueba el pago único del 5% para regularizar cripto no declarada",
+    "texto": "El Congreso de Colombia aprobó el texto final de la Ley de Rescate Económico. Mantiene el pago único y voluntario del 5% para regularizar criptomonedas no declaradas ante la DIAN. Falta la sanción presidencial.",
+    "fuente": {
+      "nombre": "DiarioBitcoin",
+      "url": "https://www.diariobitcoin.com/colombia/congreso-de-colombia-aprueba-reforma-economica-se-mantiene-pago-unico-del-5-para-regularizar-criptomonedas-no-declaradas/"
+    }
+  },
+  {
+    "id": "2026-12-21-bitcoin-migra-direcciones-exposicion-cuantica",
+    "titulo": "Bitcoin reduce un 22,8% sus monedas expuestas a una futura computadora cuántica",
+    "texto": "Bitcoin registró una migración histórica: unos 5,61 millones de BTC siguen con la clave pública expuesta, frente a 7,27 millones el 3 de diciembre. Binance movió 340.525 BTC a nuevas direcciones.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/tecnologia/bitcoin-registra-migracion-historica-reduce-exposicion-cuantica/"
+    }
+  }
+]

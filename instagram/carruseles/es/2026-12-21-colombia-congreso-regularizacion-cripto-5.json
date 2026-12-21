@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Colombia", "titulo": "Colombia aprueba el pago único del 5% para regularizar cripto no declarada" },
+    { "tipo": "pasó", "texto": "El Congreso aprobó el texto final de la Ley de Rescate Económico. Pasó a sanción presidencial y aún no está vigente." },
+    { "tipo": "pasó", "texto": "El pago sería voluntario y por una sola vez, para activos digitales omitidos que se sigan poseyendo al 1 de enero de 2027. Incluiría stablecoins como USDT." },
+    { "tipo": "dato", "cifra": "30 jun 2027", "pie": "Plazo para declarar ante la DIAN y pagar el 5%." },
+    { "tipo": "importa", "texto": "Para quien dejó cripto sin declarar, podría ser una vía para ponerse al día con un costo conocido y sin entregar claves. Otros países de la región podrían mirar el caso." },
+    { "tipo": "mirar", "texto": "La sanción presidencial, la reglamentación de la DIAN y el formulario que se habilite." }
+  ],
+  "caption": "El Congreso de Colombia aprobó el pago único y voluntario del 5% para regularizar criptomonedas no declaradas. Falta la sanción presidencial.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Colombia", "#DIAN", "#criptomonedas", "#impuestos", "#Bitcoin"]
+}

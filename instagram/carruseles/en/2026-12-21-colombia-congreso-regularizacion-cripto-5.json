@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Colombia", "titulo": "Colombia approves a one-time 5% payment to regularize undeclared crypto" },
+    { "tipo": "pasó", "texto": "Congress approved the final text of the Economic Rescue Law. It now goes to presidential signature and is not yet in force." },
+    { "tipo": "pasó", "texto": "The payment would be voluntary and one-time, for omitted digital assets still held on January 1, 2027. It would include stablecoins such as USDT." },
+    { "tipo": "dato", "cifra": "Jun 30, 2027", "pie": "Deadline to file with the DIAN and pay the 5%." },
+    { "tipo": "importa", "texto": "For someone who left crypto undeclared, this could be a way to catch up at a known cost without handing over keys. Other countries in the region could watch the case." },
+    { "tipo": "mirar", "texto": "Presidential signature, DIAN's implementing rules and the form to be enabled." }
+  ],
+  "caption": "Colombia's Congress approved a voluntary, one-time 5% payment to regularize undeclared crypto. Presidential signature is pending.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Colombia", "#DIAN", "#crypto", "#taxes", "#Bitcoin"]
+}
