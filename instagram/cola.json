@@ -17,23 +17,6 @@
           "https://uycryptonews.com/instagram/es/2026-12-19-venezuela-banco-tesoro-amerant-usdt/07.jpg"
         ],
         "caption": "El Banco del Tesoro de Venezuela anunció una alianza con Amerant Bank para restablecer su corresponsalía con EE. UU., un espacio donde el USDT había ganado terreno.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Venezuela #USDT #stablecoins #criptomonedas #pagos"
-      },
-      {
-        "id": "2026-12-20-senado-confirma-comisionados-sec-cftc",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-20T21:15:00.000Z",
-        "encolado": "2026-12-20T21:13:00.446Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-20-senado-confirma-comisionados-sec-cftc/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-20-senado-confirma-comisionados-sec-cftc/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-20-senado-confirma-comisionados-sec-cftc/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-20-senado-confirma-comisionados-sec-cftc/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-20-senado-confirma-comisionados-sec-cftc/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-20-senado-confirma-comisionados-sec-cftc/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-20-senado-confirma-comisionados-sec-cftc/07.jpg"
-        ],
-        "caption": "El Senado de EE. UU. confirmó a cuatro comisionados para la SEC y la CFTC, dos agencias clave para la regulación cripto y los mercados de predicción.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#SEC #CFTC #regulacion #criptomonedas #EEUU"
       }
     ],
     "publicados": [
@@ -168,6 +151,12 @@
         "fecha": "2026-12-20",
         "mediaId": "18152130904605841",
         "publicadoEn": "2026-12-20T17:43:12.140Z"
+      },
+      {
+        "id": "2026-12-20-senado-confirma-comisionados-sec-cftc",
+        "fecha": "2026-12-20",
+        "mediaId": "17901507651419447",
+        "publicadoEn": "2026-12-21T00:42:32.736Z"
       }
     ],
     "descartados": [
@@ -240,23 +229,6 @@
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-19-chainalysis-robos-cripto-10000-millones",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-19T12:10:00.000Z",
-        "encolado": "2026-12-19T12:14:01.153Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-19-chainalysis-robos-cripto-10000-millones/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-19-chainalysis-robos-cripto-10000-millones/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-19-chainalysis-robos-cripto-10000-millones/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-19-chainalysis-robos-cripto-10000-millones/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-19-chainalysis-robos-cripto-10000-millones/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-19-chainalysis-robos-cripto-10000-millones/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-19-chainalysis-robos-cripto-10000-millones/07.jpg"
-        ],
-        "caption": "Chainalysis: more than $10 billion in crypto was stolen in 2026, a record, with North Korea behind about 86% of the value.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#cryptohacks #security #Chainalysis #crypto #LatAm"
-      },
       {
         "id": "2026-12-19-mexico-gafi-supervision-exchanges",
         "lang": "en",
@@ -487,28 +459,16 @@
         "id": "2026-12-18-colombia-senado-impuesto-5-cripto",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-20"
+      },
+      {
+        "id": "2026-12-19-chainalysis-robos-cripto-10000-millones",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-20"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-19-chainalysis-robos-cripto-10000-millones",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-19T12:10:00.000Z",
-        "encolado": "2026-12-19T12:14:01.154Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-19-chainalysis-robos-cripto-10000-millones/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-19-chainalysis-robos-cripto-10000-millones/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-19-chainalysis-robos-cripto-10000-millones/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-19-chainalysis-robos-cripto-10000-millones/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-19-chainalysis-robos-cripto-10000-millones/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-19-chainalysis-robos-cripto-10000-millones/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-19-chainalysis-robos-cripto-10000-millones/07.jpg"
-        ],
-        "caption": "Chainalysis: mais de US$ 10 bilhões em cripto foram roubados em 2026, um recorde, com a Coreia do Norte por trás de cerca de 86% do valor.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#hacks #seguranca #Chainalysis #criptomoedas #LatAm"
-      },
       {
         "id": "2026-12-19-mexico-gafi-supervision-exchanges",
         "lang": "pt",
@@ -737,6 +697,11 @@
       },
       {
         "id": "2026-12-18-colombia-senado-impuesto-5-cripto",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-20"
+      },
+      {
+        "id": "2026-12-19-chainalysis-robos-cripto-10000-millones",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-20"
       }
