@@ -2,23 +2,6 @@
   "uycryptonoticias": {
     "pendientes": [
       {
-        "id": "2026-12-19-venezuela-banco-tesoro-amerant-usdt",
-        "lang": "es",
-        "prioridad": 2,
-        "fechaNota": "2026-12-19T21:20:00.000Z",
-        "encolado": "2026-12-20T12:11:09.145Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-19-venezuela-banco-tesoro-amerant-usdt/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-19-venezuela-banco-tesoro-amerant-usdt/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-19-venezuela-banco-tesoro-amerant-usdt/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-19-venezuela-banco-tesoro-amerant-usdt/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-19-venezuela-banco-tesoro-amerant-usdt/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-19-venezuela-banco-tesoro-amerant-usdt/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-19-venezuela-banco-tesoro-amerant-usdt/07.jpg"
-        ],
-        "caption": "El Banco del Tesoro de Venezuela anunció una alianza con Amerant Bank para restablecer su corresponsalía con EE. UU., un espacio donde el USDT había ganado terreno.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Venezuela #USDT #stablecoins #criptomonedas #pagos"
-      },
-      {
         "id": "2026-12-21-colombia-congreso-regularizacion-cripto-5",
         "lang": "es",
         "prioridad": 3,
@@ -34,23 +17,6 @@
           "https://uycryptonews.com/instagram/es/2026-12-21-colombia-congreso-regularizacion-cripto-5/07.jpg"
         ],
         "caption": "El Congreso de Colombia aprobó el pago único y voluntario del 5% para regularizar criptomonedas no declaradas. Falta la sanción presidencial.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Colombia #DIAN #criptomonedas #impuestos #Bitcoin"
-      },
-      {
-        "id": "2026-12-21-ecuador-reforma-stablecoins-pagos",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-21T21:20:00.000Z",
-        "encolado": "2026-12-21T21:14:06.445Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-21-ecuador-reforma-stablecoins-pagos/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-21-ecuador-reforma-stablecoins-pagos/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-21-ecuador-reforma-stablecoins-pagos/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-21-ecuador-reforma-stablecoins-pagos/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-21-ecuador-reforma-stablecoins-pagos/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-21-ecuador-reforma-stablecoins-pagos/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-21-ecuador-reforma-stablecoins-pagos/07.jpg"
-        ],
-        "caption": "La Asamblea Nacional de Ecuador aprobó una reforma financiera que incorpora las stablecoins al sistema de pagos, con reservas auditadas y sin sustituir al dólar.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Ecuador #stablecoins #regulacion #criptomonedas #dolarizacion"
       }
     ],
     "publicados": [
@@ -191,6 +157,12 @@
         "fecha": "2026-12-20",
         "mediaId": "17901507651419447",
         "publicadoEn": "2026-12-21T00:42:32.736Z"
+      },
+      {
+        "id": "2026-12-21-ecuador-reforma-stablecoins-pagos",
+        "fecha": "2026-12-21",
+        "mediaId": "18112784477201697",
+        "publicadoEn": "2026-12-21T21:38:54.780Z"
       }
     ],
     "descartados": [
@@ -258,28 +230,16 @@
         "id": "2026-12-18-binance-plan-postcuantico",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-19"
+      },
+      {
+        "id": "2026-12-19-venezuela-banco-tesoro-amerant-usdt",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-21"
       }
     ]
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-19-mexico-gafi-supervision-exchanges",
-        "lang": "en",
-        "prioridad": 2,
-        "fechaNota": "2026-12-19T21:20:00.000Z",
-        "encolado": "2026-12-19T21:17:24.552Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-19-mexico-gafi-supervision-exchanges/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-19-mexico-gafi-supervision-exchanges/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-19-mexico-gafi-supervision-exchanges/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-19-mexico-gafi-supervision-exchanges/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-19-mexico-gafi-supervision-exchanges/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-19-mexico-gafi-supervision-exchanges/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-19-mexico-gafi-supervision-exchanges/07.jpg"
-        ],
-        "caption": "Mexico was placed under enhanced FATF follow-up, which flagged severe vulnerabilities in virtual asset service providers.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Mexico #FATF #regulation #crypto #LatAm"
-      },
       {
         "id": "2026-12-20-panoptic-evaa-exploits-defi-auditados",
         "lang": "en",
@@ -296,23 +256,6 @@
           "https://uycryptonews.com/instagram/en/2026-12-20-panoptic-evaa-exploits-defi-auditados/07.jpg"
         ],
         "caption": "Panoptic and EVAA, two DeFi protocols with several audits, were exploited between Friday and Saturday.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#DeFi #hack #stablecoins #crypto #security"
-      },
-      {
-        "id": "2026-12-19-venezuela-banco-tesoro-amerant-usdt",
-        "lang": "en",
-        "prioridad": 2,
-        "fechaNota": "2026-12-19T21:20:00.000Z",
-        "encolado": "2026-12-20T12:11:09.148Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-19-venezuela-banco-tesoro-amerant-usdt/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-19-venezuela-banco-tesoro-amerant-usdt/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-19-venezuela-banco-tesoro-amerant-usdt/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-19-venezuela-banco-tesoro-amerant-usdt/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-19-venezuela-banco-tesoro-amerant-usdt/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-19-venezuela-banco-tesoro-amerant-usdt/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-19-venezuela-banco-tesoro-amerant-usdt/07.jpg"
-        ],
-        "caption": "Venezuela's Banco del Tesoro announced an alliance with Amerant Bank to restore its US correspondent banking, a space where USDT had gained ground.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Venezuela #USDT #stablecoins #crypto #payments"
       },
       {
         "id": "2026-12-20-senado-confirma-comisionados-sec-cftc",
@@ -532,28 +475,21 @@
         "id": "2026-12-19-chainalysis-robos-cripto-10000-millones",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-20"
+      },
+      {
+        "id": "2026-12-19-mexico-gafi-supervision-exchanges",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-21"
+      },
+      {
+        "id": "2026-12-19-venezuela-banco-tesoro-amerant-usdt",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-21"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-19-mexico-gafi-supervision-exchanges",
-        "lang": "pt",
-        "prioridad": 2,
-        "fechaNota": "2026-12-19T21:20:00.000Z",
-        "encolado": "2026-12-19T21:17:24.553Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-19-mexico-gafi-supervision-exchanges/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-19-mexico-gafi-supervision-exchanges/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-19-mexico-gafi-supervision-exchanges/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-19-mexico-gafi-supervision-exchanges/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-19-mexico-gafi-supervision-exchanges/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-19-mexico-gafi-supervision-exchanges/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-19-mexico-gafi-supervision-exchanges/07.jpg"
-        ],
-        "caption": "O México entrou em acompanhamento reforçado do GAFI, que apontou vulnerabilidades severas nos provedores de ativos virtuais.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#México #GAFI #regulação #criptomoedas #corretoras"
-      },
       {
         "id": "2026-12-20-panoptic-evaa-exploits-defi-auditados",
         "lang": "pt",
@@ -570,23 +506,6 @@
           "https://uycryptonews.com/instagram/pt/2026-12-20-panoptic-evaa-exploits-defi-auditados/07.jpg"
         ],
         "caption": "Panoptic e EVAA, dois protocolos DeFi com várias auditorias, foram explorados entre sexta e sábado.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#DeFi #hack #stablecoins #criptomoedas #segurança"
-      },
-      {
-        "id": "2026-12-19-venezuela-banco-tesoro-amerant-usdt",
-        "lang": "pt",
-        "prioridad": 2,
-        "fechaNota": "2026-12-19T21:20:00.000Z",
-        "encolado": "2026-12-20T12:11:09.149Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-19-venezuela-banco-tesoro-amerant-usdt/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-19-venezuela-banco-tesoro-amerant-usdt/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-19-venezuela-banco-tesoro-amerant-usdt/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-19-venezuela-banco-tesoro-amerant-usdt/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-19-venezuela-banco-tesoro-amerant-usdt/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-19-venezuela-banco-tesoro-amerant-usdt/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-19-venezuela-banco-tesoro-amerant-usdt/07.jpg"
-        ],
-        "caption": "O Banco del Tesoro da Venezuela anunciou parceria com o Amerant Bank para restabelecer sua conta correspondente nos EUA, espaço em que o USDT vinha ganhando terreno.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Venezuela #USDT #stablecoins #criptomoedas #pagamentos"
       },
       {
         "id": "2026-12-20-senado-confirma-comisionados-sec-cftc",
@@ -806,6 +725,16 @@
         "id": "2026-12-19-chainalysis-robos-cripto-10000-millones",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-20"
+      },
+      {
+        "id": "2026-12-19-mexico-gafi-supervision-exchanges",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-21"
+      },
+      {
+        "id": "2026-12-19-venezuela-banco-tesoro-amerant-usdt",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-21"
       }
     ]
   }
