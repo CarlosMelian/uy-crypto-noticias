@@ -241,23 +241,6 @@
   "uycryptonews": {
     "pendientes": [
       {
-        "id": "2026-12-20-panoptic-evaa-exploits-defi-auditados",
-        "lang": "en",
-        "prioridad": 2,
-        "fechaNota": "2026-12-20T12:15:00.000Z",
-        "encolado": "2026-12-20T12:11:09.085Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-20-panoptic-evaa-exploits-defi-auditados/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-20-panoptic-evaa-exploits-defi-auditados/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-20-panoptic-evaa-exploits-defi-auditados/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-20-panoptic-evaa-exploits-defi-auditados/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-20-panoptic-evaa-exploits-defi-auditados/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-20-panoptic-evaa-exploits-defi-auditados/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-20-panoptic-evaa-exploits-defi-auditados/07.jpg"
-        ],
-        "caption": "Panoptic and EVAA, two DeFi protocols with several audits, were exploited between Friday and Saturday.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#DeFi #hack #stablecoins #crypto #security"
-      },
-      {
         "id": "2026-12-20-senado-confirma-comisionados-sec-cftc",
         "lang": "en",
         "prioridad": 3,
@@ -485,28 +468,16 @@
         "id": "2026-12-19-venezuela-banco-tesoro-amerant-usdt",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-21"
+      },
+      {
+        "id": "2026-12-20-panoptic-evaa-exploits-defi-auditados",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-22"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-20-panoptic-evaa-exploits-defi-auditados",
-        "lang": "pt",
-        "prioridad": 2,
-        "fechaNota": "2026-12-20T12:15:00.000Z",
-        "encolado": "2026-12-20T12:11:09.085Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-20-panoptic-evaa-exploits-defi-auditados/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-20-panoptic-evaa-exploits-defi-auditados/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-20-panoptic-evaa-exploits-defi-auditados/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-20-panoptic-evaa-exploits-defi-auditados/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-20-panoptic-evaa-exploits-defi-auditados/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-20-panoptic-evaa-exploits-defi-auditados/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-20-panoptic-evaa-exploits-defi-auditados/07.jpg"
-        ],
-        "caption": "Panoptic e EVAA, dois protocolos DeFi com várias auditorias, foram explorados entre sexta e sábado.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#DeFi #hack #stablecoins #criptomoedas #segurança"
-      },
       {
         "id": "2026-12-20-senado-confirma-comisionados-sec-cftc",
         "lang": "pt",
@@ -735,6 +706,11 @@
         "id": "2026-12-19-venezuela-banco-tesoro-amerant-usdt",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-21"
+      },
+      {
+        "id": "2026-12-20-panoptic-evaa-exploits-defi-auditados",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-22"
       }
     ]
   }
