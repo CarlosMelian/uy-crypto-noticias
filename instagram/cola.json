@@ -2,23 +2,6 @@
   "uycryptonoticias": {
     "pendientes": [
       {
-        "id": "2026-12-21-colombia-congreso-regularizacion-cripto-5",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-21T12:15:00.000Z",
-        "encolado": "2026-12-21T12:13:02.258Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-21-colombia-congreso-regularizacion-cripto-5/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-21-colombia-congreso-regularizacion-cripto-5/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-21-colombia-congreso-regularizacion-cripto-5/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-21-colombia-congreso-regularizacion-cripto-5/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-21-colombia-congreso-regularizacion-cripto-5/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-21-colombia-congreso-regularizacion-cripto-5/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-21-colombia-congreso-regularizacion-cripto-5/07.jpg"
-        ],
-        "caption": "El Congreso de Colombia aprobó el pago único y voluntario del 5% para regularizar criptomonedas no declaradas. Falta la sanción presidencial.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Colombia #DIAN #criptomonedas #impuestos #Bitcoin"
-      },
-      {
         "id": "2026-12-22-doj-cierra-48-dominios-esquema-ponzi",
         "lang": "es",
         "prioridad": 2,
@@ -180,6 +163,12 @@
         "fecha": "2026-12-21",
         "mediaId": "18112784477201697",
         "publicadoEn": "2026-12-21T21:38:54.780Z"
+      },
+      {
+        "id": "2026-12-21-colombia-congreso-regularizacion-cripto-5",
+        "fecha": "2026-12-22",
+        "mediaId": "18233556349354055",
+        "publicadoEn": "2026-12-22T19:54:10.439Z"
       }
     ],
     "descartados": [
@@ -257,23 +246,6 @@
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-20-senado-confirma-comisionados-sec-cftc",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-20T21:15:00.000Z",
-        "encolado": "2026-12-20T21:13:00.448Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-20-senado-confirma-comisionados-sec-cftc/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-20-senado-confirma-comisionados-sec-cftc/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-20-senado-confirma-comisionados-sec-cftc/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-20-senado-confirma-comisionados-sec-cftc/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-20-senado-confirma-comisionados-sec-cftc/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-20-senado-confirma-comisionados-sec-cftc/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-20-senado-confirma-comisionados-sec-cftc/07.jpg"
-        ],
-        "caption": "The U.S. Senate confirmed four commissioners for the SEC and the CFTC, two agencies key to crypto regulation and prediction markets.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#SEC #CFTC #cryptoregulation #crypto #LatinAmerica"
-      },
       {
         "id": "2026-12-21-colombia-congreso-regularizacion-cripto-5",
         "lang": "en",
@@ -507,28 +479,16 @@
         "id": "2026-12-20-panoptic-evaa-exploits-defi-auditados",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-22"
+      },
+      {
+        "id": "2026-12-20-senado-confirma-comisionados-sec-cftc",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-22"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-20-senado-confirma-comisionados-sec-cftc",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-20T21:15:00.000Z",
-        "encolado": "2026-12-20T21:13:00.449Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-20-senado-confirma-comisionados-sec-cftc/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-20-senado-confirma-comisionados-sec-cftc/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-20-senado-confirma-comisionados-sec-cftc/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-20-senado-confirma-comisionados-sec-cftc/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-20-senado-confirma-comisionados-sec-cftc/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-20-senado-confirma-comisionados-sec-cftc/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-20-senado-confirma-comisionados-sec-cftc/07.jpg"
-        ],
-        "caption": "O Senado dos EUA confirmou quatro comissários para a SEC e a CFTC, duas agências-chave para a regulação cripto e os mercados de previsão.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#SEC #CFTC #regulacao #criptomoedas #EUA"
-      },
       {
         "id": "2026-12-21-colombia-congreso-regularizacion-cripto-5",
         "lang": "pt",
@@ -760,6 +720,11 @@
       },
       {
         "id": "2026-12-20-panoptic-evaa-exploits-defi-auditados",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-22"
+      },
+      {
+        "id": "2026-12-20-senado-confirma-comisionados-sec-cftc",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-22"
       }
