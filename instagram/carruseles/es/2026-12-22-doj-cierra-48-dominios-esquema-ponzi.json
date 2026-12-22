@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Estafas", "titulo": "EE. UU. cierra 48 sitios de un presunto esquema Ponzi cripto" },
+    { "tipo": "pasó", "texto": "El Departamento de Justicia de EE. UU. confiscó 48 dominios de PO Wealth Sharing y Vantapeak. Reclutaban con \"señales de trading\" y bonos por traer más miembros." },
+    { "tipo": "pasó", "texto": "Las víctimas reportaron comisiones de retiro de alrededor del 20%. Algunos no pudieron retirar nada: los fiscales ven un patrón de pagar a los primeros con dinero de los nuevos." },
+    { "tipo": "dato", "cifra": "~20%", "pie": "Comisión de retiro que reportaron las víctimas, \"muy atípica\" según los fiscales." },
+    { "tipo": "importa", "texto": "Estas estafas circulan por mensajería y no distinguen fronteras. Señales de un supuesto experto, bonos por reclutar y comisiones altas para retirar serían una alarma clásica." },
+    { "tipo": "mirar", "texto": "Falta ver si los operadores reaparecen con nuevos dominios y cuánto perdieron las víctimas." }
+  ],
+  "caption": "El Departamento de Justicia de EE. UU. confiscó 48 dominios de un presunto esquema Ponzi cripto que cobraba comisiones de retiro de cerca del 20%.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#estafas", "#Ponzi", "#criptomonedas", "#seguridad", "#EEUU"]
+}

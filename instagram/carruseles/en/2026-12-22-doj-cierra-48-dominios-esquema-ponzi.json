@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Scams", "titulo": "US shuts down 48 sites tied to an alleged crypto Ponzi scheme" },
+    { "tipo": "pasó", "texto": "The US Justice Department seized 48 domains of PO Wealth Sharing and Vantapeak. They recruited with \"trading signals\" and bonuses for bringing in new members." },
+    { "tipo": "pasó", "texto": "Victims reported withdrawal fees of about 20%. Some could not withdraw anything: prosecutors see a pattern of paying early users with newer deposits." },
+    { "tipo": "dato", "cifra": "~20%", "pie": "Withdrawal fee reported by victims, \"highly atypical\" per prosecutors." },
+    { "tipo": "importa", "texto": "These scams spread through messaging apps and ignore borders. Signals from a supposed expert, recruiting bonuses and steep withdrawal fees would be a classic red flag." },
+    { "tipo": "mirar", "texto": "Whether the operators resurface with new domains, and how much victims lost." }
+  ],
+  "caption": "The US Justice Department seized 48 domains of an alleged crypto Ponzi scheme that charged withdrawal fees of about 20%.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#scams", "#Ponzi", "#crypto", "#security", "#LatAm"]
+}

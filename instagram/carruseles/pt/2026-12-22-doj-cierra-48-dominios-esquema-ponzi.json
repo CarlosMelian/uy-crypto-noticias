@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Golpes", "titulo": "EUA derrubam 48 sites de suposto esquema Ponzi cripto" },
+    { "tipo": "pasó", "texto": "O Departamento de Justiça dos EUA confiscou 48 domínios da PO Wealth Sharing e da Vantapeak. Recrutavam com \"sinais de trading\" e bônus por trazer novos membros." },
+    { "tipo": "pasó", "texto": "As vítimas relataram taxas de saque de cerca de 20%. Alguns não conseguiram sacar nada: os promotores veem o padrão de pagar os primeiros com dinheiro dos novos." },
+    { "tipo": "dato", "cifra": "~20%", "pie": "Taxa de saque relatada pelas vítimas, \"altamente atípica\" segundo os promotores." },
+    { "tipo": "importa", "texto": "Esses golpes circulam por aplicativos de mensagem e não respeitam fronteiras. Sinais de um suposto especialista, bônus por recrutar e taxas altas de saque seriam um clássico alerta." },
+    { "tipo": "mirar", "texto": "Se os operadores reaparecem com novos domínios e quanto as vítimas perderam." }
+  ],
+  "caption": "O Departamento de Justiça dos EUA confiscou 48 domínios de um suposto esquema Ponzi cripto que cobrava taxas de saque de cerca de 20%.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#golpes", "#Ponzi", "#cripto", "#seguranca", "#AmericaLatina"]
+}
