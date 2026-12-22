@@ -36,7 +36,7 @@ export const PAGINAS = {
           "Descartamos el contenido promocional o patrocinado, el análisis técnico diario de monedas menores, las predicciones de precio sin hechos y los rumores.",
         ] },
         { h2: "Fuentes", p: [
-          "Cada nota se basa en fuentes públicas: medios especializados, comunicados y documentos oficiales. Todas las fuentes se citan y se enlazan al pie de la nota, para que cualquiera pueda ir al original. No usamos fotos de las fuentes: las imágenes y los gráficos son propios.",
+          "Cada nota se basa en fuentes públicas: medios especializados, comunicados y documentos oficiales. Todas las fuentes se citan y se enlazan al pie de la nota, para que cualquiera pueda ir al original. No usamos fotos de las fuentes. Las ilustraciones y los gráficos son propios; las fotos son de bancos con licencia libre (Wikimedia Commons, Flickr y otros, vía Openverse), con su autor y su licencia al pie, y no muestran el hecho de la nota salvo que lo digamos.",
         ] },
         { h2: "Cómo las escribimos", p: [
           "Las notas se preparan con ayuda de herramientas de inteligencia artificial, a partir de esas fuentes y con reglas editoriales fijas: títulos claros y sin clickbait, cifras con su fuente y ningún dato que no esté en el original. Las versiones en inglés y portugués son adaptaciones de la nota en español.",
@@ -58,7 +58,7 @@ export const PAGINAS = {
           "Si nos avisas de un error en una nota, incluye el enlace a la nota y qué dato está mal: lo revisamos y lo corregimos.",
         ] },
         { h2: "Síguenos", p: [
-          `Cada noticia sale también en nuestro canal de <a href="${SITIO.telegram}" target="_blank" rel="noopener">Telegram</a> y los resúmenes en <a href="${SITIO.instagram}" target="_blank" rel="noopener">Instagram</a>.`,
+          `Cada noticia sale también en nuestro canal de <a href="${SITIO.telegram}" target="_blank" rel="noopener">Telegram</a> y los resúmenes en <a href="${SITIO.instagram.es}" target="_blank" rel="noopener">Instagram</a>.`,
         ] },
       ],
     },
@@ -92,7 +92,7 @@ export const PAGINAS = {
           "We leave out promotional or sponsored content, daily technical analysis of minor coins, price predictions without facts, and rumors.",
         ] },
         { h2: "Sources", p: [
-          "Every story is based on public sources: specialist media, press releases and official documents. All sources are cited and linked at the end of the story, so anyone can check the original. We don't use photos from our sources: images and charts are our own.",
+          "Every story is based on public sources: specialist media, press releases and official documents. All sources are cited and linked at the end of the story, so anyone can check the original. We don't use photos from our sources. Illustrations and charts are our own; photos come from openly licensed collections (Wikimedia Commons, Flickr and others, via Openverse), credited with their author and license, and don't show the event in the story unless we say so.",
         ] },
         { h2: "How we write", p: [
           "Stories are prepared with the help of artificial intelligence tools, from those sources and under fixed editorial rules: clear headlines without clickbait, figures with their source, and no facts that aren't in the original. The English and Portuguese versions are adaptations of the Spanish story.",
@@ -112,6 +112,9 @@ export const PAGINAS = {
         { p: [
           `Uy Crypto News is made by the team behind ${empresa}. To reach us, use the contact options at ${contactoEmpresa} (in Spanish).`,
           "If you're reporting a mistake, include the link to the story and which fact is wrong: we'll check it and correct it.",
+        ] },
+        { h2: "Follow us", p: [
+          `The day's top stories, summarized, on <a href="${SITIO.instagram.en}" target="_blank" rel="noopener">Instagram</a>.`,
         ] },
       ],
     },
@@ -145,7 +148,7 @@ export const PAGINAS = {
           "Deixamos de fora conteúdo promocional ou patrocinado, análise técnica diária de moedas menores, previsões de preço sem fatos e boatos.",
         ] },
         { h2: "Fontes", p: [
-          "Cada notícia se baseia em fontes públicas: veículos especializados, comunicados e documentos oficiais. Todas as fontes são citadas e linkadas no fim da notícia, para que qualquer pessoa possa ir ao original. Não usamos fotos das fontes: as imagens e os gráficos são próprios.",
+          "Cada notícia se baseia em fontes públicas: veículos especializados, comunicados e documentos oficiais. Todas as fontes são citadas e linkadas no fim da notícia, para que qualquer pessoa possa ir ao original. Não usamos fotos das fontes. As ilustrações e os gráficos são próprios; as fotos vêm de acervos com licença livre (Wikimedia Commons, Flickr e outros, via Openverse), com autor e licença indicados, e não mostram o fato da notícia, a menos que digamos isso.",
         ] },
         { h2: "Como escrevemos", p: [
           "As notícias são preparadas com a ajuda de ferramentas de inteligência artificial, a partir dessas fontes e com regras editoriais fixas: títulos claros e sem clickbait, números com sua fonte e nenhum dado que não esteja no original. As versões em inglês e português são adaptações da notícia em espanhol.",
@@ -165,6 +168,9 @@ export const PAGINAS = {
         { p: [
           `O Uy Crypto Notícias é feito pela equipe da ${empresa}. Para falar com a gente, use os canais de contato de ${contactoEmpresa} (em espanhol).`,
           "Se for avisar de um erro em uma notícia, inclua o link da notícia e qual dado está errado: vamos revisar e corrigir.",
+        ] },
+        { h2: "Siga-nos", p: [
+          `As principais notícias do dia, resumidas, no <a href="${SITIO.instagram.pt}" target="_blank" rel="noopener">Instagram</a>.`,
         ] },
       ],
     },

@@ -93,9 +93,31 @@ telegram: "Texto para el canal: 2 a 4 líneas, 1 o 2 emojis como mucho. Sin link
 6. Tono claro, directo y sin sensacionalismo. Explica la jerga la primera vez que aparece.
 7. **Todo en español.** Traduce cargos y términos ("director ejecutivo interino", no "interim CEO"). Los nombres propios de empresas y productos quedan como son.
 
-## 4b. Ilustrar cada nota
+## 4b. La imagen de cada nota: foto o ilustración
 
-Cada nota lleva una ilustración propia, que es su imagen en la portada de la web. Dibújala como SVG en `ilustraciones/<id>.svg` (el mismo id que la nota).
+Cada nota lleva **una foto real** si hay una que sirva y, si no, **una ilustración propia**. La foto (o la ilustración) es una sola para los tres idiomas y se usa en todos lados: la portada de la web, arriba de la nota, la tarjeta al compartir el link y en Telegram (la foto de fondo con el titular encima) y el carrusel de Instagram. No hace falta dibujar la ilustración si la nota ya tiene foto.
+
+### Primero, buscar una foto
+
+Fotos con licencia libre de Openverse (Wikimedia Commons, Flickr y otros): CC0, dominio público y CC BY. Nunca uses fotos de las fuentes de la nota ni de ningún otro lado: solo las de este script.
+
+```bash
+node --env-file-if-exists=.env.local scripts/instagram/foto.mjs buscar 2026-12-02-slug "Quito Ecuador"
+# abre la hoja que indica (hasta 9 candidatas numeradas) y mírala
+node --env-file-if-exists=.env.local scripts/instagram/foto.mjs elegir 2026-12-02-slug 4
+```
+
+- **La búsqueda, en inglés y simple**: el lugar, la institución o el objeto de la noticia ("Quito Ecuador", "Bogota Colombia", "US Capitol Washington", "Federal Reserve", "Buenos Aires", "hardware wallet", "bank building"). Las búsquedas largas no traen nada. Si la primera no sirve, prueba una o dos más; no más de tres por nota.
+- **Elige** la que muestre algo de la noticia: el país, la ciudad, la institución, el objeto. Mira el título de cada candidata: "Senate" puede ser el senado de un estado y no el de EE. UU. La foto se recorta a lo ancho (web) y a lo alto (carrusel), con el titular encima en la parte de abajo: mejor un motivo centrado, con aire.
+- **Evita**: fotos viejas en blanco y negro, monedas de bitcoin doradas, gráficos de velas genéricos, personas reconocibles que no sean de la noticia (y nunca una persona real asociada a una estafa o un delito si no es ella), logos de otras marcas y cualquier foto que pueda hacer creer que muestra el hecho (una foto de archivo no es una foto del allanamiento).
+- **Si ninguna sirve, no elijas** y dibuja la ilustración. Mejor la ilustración que una foto genérica o que confunde. Notas abstractas (tasas, ETFs, hackeos de protocolos) casi siempre van con ilustración. Para quitar una foto ya elegida: `foto.mjs quitar <id>`.
+- Si el script dice que se agotó la cuota, sigue con ilustraciones y dilo en el reporte.
+
+El crédito (autor y licencia) lo ponen solos la web y el carrusel.
+
+### Si no hay foto: la ilustración
+
+Dibújala como SVG en `ilustraciones/<id>.svg` (el mismo id que la nota).
 
 **Qué dibujar:** una sola metáfora visual del hecho central de la nota, que se entienda aunque la imagen se vea chica (200 px de ancho). Ejemplos ya publicados: un banco con una moneda prohibida afuera (un banco que no puede ofrecer bitcoin); una balanza donde la moneda estable pesa menos que el dólar (una stablecoin que perdió la paridad); un depósito que se vacía, con la línea de hasta dónde estaba lleno (salidas récord de un fondo); una moneda que pega en el piso y vuelve a subir (un rebote de precio). Evita la metáfora genérica que serviría para cualquier noticia.
 
@@ -135,7 +157,7 @@ Respeta esos títulos tal cual: la web resalta en dorado la segunda sección por
 4. **Portugués:** "US$ 6,2 bilhões", "corretora" por exchange, "carteira" por billetera; si encaja con la nota, menciona Brasil en el ángulo, pero sin inventar datos sobre Brasil.
 5. Las mismas reglas de siempre: condicional en el ángulo, nada de consejo de inversión, jerga explicada la primera vez.
 
-La ilustración del paso 4b es una sola para los tres idiomas. Las tarjetas y gráficos de cada idioma los genera GitHub Actions.
+La foto o la ilustración del paso 4b es una sola para los tres idiomas. Las tarjetas y gráficos de cada idioma los genera GitHub Actions.
 
 ## 4d. Carrusel de Instagram
 
@@ -177,20 +199,7 @@ News, not financial advice."; en portugués, "A notícia completa, com as fontes
 Informação, não recomendação de investimento.". De 3 a 6 hashtags, sin repetir los mismos todos los días.
 5. Mismas reglas de redacción que las notas: tuteo neutro en español, condicional en el ángulo, nunca consejo de inversión.
 
-**Foto de portada (Openverse).** La portada lleva una foto real a pantalla completa, con el titular encima; la misma foto, oscurecida, va de fondo en la placa `dato`. Es una sola para los tres idiomas. Nunca uses fotos de las fuentes: solo las de este script, que busca en Openverse (Wikimedia, Flickr y otros) y filtra por licencias libres (CC0, dominio público, CC BY).
-
-```bash
-node --env-file-if-exists=.env.local scripts/instagram/foto.mjs buscar 2026-12-02-slug "Quito Ecuador"
-# abre la hoja que indica (hasta 9 candidatas numeradas, recortadas como quedarían) y mírala
-node --env-file-if-exists=.env.local scripts/instagram/foto.mjs elegir 2026-12-02-slug 4
-```
-
-- **La búsqueda, en inglés y simple**: el lugar o la institución de la noticia ("Quito Ecuador", "Bogota Colombia", "US Capitol Washington", "Federal Reserve", "Buenos Aires"). Las búsquedas largas no traen nada. Las búsquedas por día son pocas: piensa bien la búsqueda y no hagas más de dos o tres por corrida.
-- **Elige** la que muestre algo de la noticia, con espacio abajo para el titular (el tercio inferior queda tapado por el texto). Mira el título de cada candidata: "Senate" puede ser el senado de un estado y no el de EE. UU. Evita: fotos viejas en blanco y negro, monedas de bitcoin doradas, gráficos de velas genéricos, personas reconocibles que no sean de la noticia, logos de otras marcas y cualquier foto que pueda hacer creer que muestra el hecho (una foto de archivo no es una foto del allanamiento).
-- **Si ninguna sirve, no elijas**: la portada sale con la ilustración de la nota. Mejor la ilustración que una foto que confunde. Para quitar una ya elegida: `foto.mjs quitar <id>`.
-- Si el script dice que se agotó la cuota, sigue sin foto y dilo en el reporte.
-
-El crédito (autor y licencia) lo pone el render solo, en la portada.
+**Foto.** Si la nota tiene foto (paso 4b), el carrusel la usa solo: a pantalla completa en la portada, con el titular encima, y oscurecida de fondo en la placa `dato`. Si no tiene, la portada lleva la ilustración. No hay que hacer nada más.
 
 ```bash
 node scripts/instagram/render.mjs 2026-12-02-slug      # renderiza las placas de los tres idiomas en public/instagram/
@@ -205,7 +214,7 @@ Si el render avisa que una placa se achicó por debajo de 0,85, acorta ese texto
 ```bash
 node scripts/registrar.mjs 2026-12-02-slug-uno 2026-12-02-slug-dos   # los ids de las notas escritas (sin .md)
 npm run build                                                        # tiene que terminar sin errores
-git add src/content/noticias src/content/en src/content/pt ilustraciones data instagram public/instagram
+git add src/content/noticias src/content/en src/content/pt ilustraciones fotos data instagram public/instagram
 git commit -m "Noticias AAAA-MM-DD HH:MM UTC"
 git push
 ```
@@ -222,5 +231,6 @@ Termina con 3 a 7 líneas:
 - las notas publicadas (título e id);
 - cuántos candidatos se evaluaron;
 - qué se descartó que estuvo cerca, y por qué;
-- el carrusel de Instagram que quedó en cola (id y prioridad, y si salió con foto o con la ilustración), o por qué no se hizo;
+- cuántas notas salieron con foto y cuántas con ilustración;
+- el carrusel de Instagram que quedó en cola (id y prioridad), o por qué no se hizo;
 - cualquier fuente que dio error en `candidatos.mjs`.

@@ -1,12 +1,15 @@
-// Foto real para la portada de un carrusel, de Openverse (https://openverse.org): fotos con licencia libre de
-// Wikimedia Commons, Flickr y otros. No pide clave. Nunca se usan fotos de las fuentes de la nota.
+// Foto real de una nota, de Openverse (https://openverse.org): fotos con licencia libre de Wikimedia Commons,
+// Flickr y otros. Nunca se usan fotos de las fuentes de la nota.
 // Solo licencias que permiten uso comercial y modificación sin compartir igual: CC0, dominio público y CC BY
-// (esta última exige crédito: el render lo pone en la portada).
+// (esta última exige crédito: la web y el carrusel lo muestran junto a la foto).
 //
 // Uso:
 //   node scripts/instagram/foto.mjs buscar <id> "<búsqueda en inglés>"   hoja con hasta 9 candidatas numeradas
-//   node scripts/instagram/foto.mjs elegir <id> <número>                  guarda la elegida en instagram/fotos/<id>.jpg
-//   node scripts/instagram/foto.mjs quitar <id>                           la portada vuelve a llevar la ilustración
+//   node scripts/instagram/foto.mjs elegir <id> <número>                  guarda la elegida en fotos/<id>.jpg
+//   node scripts/instagram/foto.mjs quitar <id>                           la nota vuelve a llevar la ilustración
+//
+// La foto es una por nota y sirve para todo: la web (portada, nota y tarjeta para compartir, ver scripts/imagenes.mjs)
+// y el carrusel de Instagram (render.mjs). Se guarda entera, sin recortar: cada uso la recorta a su medida.
 import fs from "node:fs/promises";
 import { existsSync } from "node:fs";
 import os from "node:os";
@@ -15,9 +18,10 @@ import sharp from "sharp";
 import { DIR_FOTOS } from "./cuentas.mjs";
 
 const DIR_CANDIDATAS = path.join(os.tmpdir(), "uy-fotos");
-const ANCHO = 1080, ALTO = 1350; // la placa, 4:5
-// Por debajo de esto, la foto recortada a 4:5 se ve borrosa a 1080 px de ancho.
+// Mínimos para que no se vea borrosa: recortada a 4:5 (el carrusel, 1080 px de ancho) y a lo ancho (la web, 1200 px).
 const MIN_ANCHO_RECORTE = 640;
+const MIN_ANCHO = 900;
+const LADO_MAXIMO = 2000; // la que se guarda
 const AGENTE = { "User-Agent": "uy-crypto-noticias/1.0 (carruseles de noticias)" };
 
 const [accion, id, arg] = process.argv.slice(2);
@@ -66,7 +70,7 @@ if (accion === "buscar") {
   if (!r.ok) throw new Error(`Openverse respondió ${r.status}: ${(await r.text()).slice(0, 200)}`);
   const { results = [] } = await r.json();
   // Solo las que aguantan el recorte a 4:5 sin verse borrosas.
-  const utiles = results.filter((f) => f.width && f.height && Math.min(f.width, f.height * 0.8) >= MIN_ANCHO_RECORTE);
+  const utiles = results.filter((f) => f.width >= MIN_ANCHO && f.height && Math.min(f.width, f.height * 0.8) >= MIN_ANCHO_RECORTE);
 
   const W = 360, H = 450, G = 12;
   const candidatas = [];
@@ -119,13 +123,13 @@ if (accion === "buscar") {
   await fs.mkdir(DIR_FOTOS, { recursive: true });
   await sharp(await bajar(c.archivo))
     .rotate()
-    .resize(ANCHO, ALTO, { fit: "cover", position: "attention" })
-    .jpeg({ quality: 88, mozjpeg: true })
+    .resize(LADO_MAXIMO, LADO_MAXIMO, { fit: "inside", withoutEnlargement: true })
+    .jpeg({ quality: 86, mozjpeg: true })
     .toFile(path.join(DIR_FOTOS, `${idLimpio}.jpg`));
   const { n: _n, ...credito } = c;
   await fs.writeFile(path.join(DIR_FOTOS, `${idLimpio}.json`), JSON.stringify(credito, null, 2) + "\n");
-  console.log(`✓ instagram/fotos/${idLimpio}.jpg — ${c.autor ?? "sin autor"}, ${c.licencia}. Ahora renderiza el carrusel.`);
+  console.log(`✓ fotos/${idLimpio}.jpg — ${c.autor ?? "sin autor"}, ${c.licencia}. La usan la web y el carrusel.`);
 } else if (accion === "quitar") {
   for (const ext of ["jpg", "json"]) await fs.rm(path.join(DIR_FOTOS, `${idLimpio}.${ext}`), { force: true });
-  console.log(`✓ ${idLimpio}: sin foto; la portada lleva la ilustración.`);
+  console.log(`✓ ${idLimpio}: sin foto; la nota lleva la ilustración.`);
 } else uso();

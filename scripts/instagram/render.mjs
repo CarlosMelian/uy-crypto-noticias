@@ -8,6 +8,7 @@ import fs from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
 import puppeteer from "puppeteer-core";
+import sharp from "sharp";
 import { pathToFileURL } from "node:url";
 import { leerFrontmatter } from "../lib.mjs";
 import { IDIOMAS_IG, DIR_CARRUSELES, DIR_FOTOS, DIR_PLACAS, RAIZ } from "./cuentas.mjs";
@@ -52,7 +53,9 @@ async function portadaDe(id, lang) {
     }
     // "Autor / CC BY 2.0" (la licencia CC BY exige el crédito); en CC0 o dominio público, solo el autor si se conoce.
     const partes = credito.autor ? [credito.autor, credito.licencia].filter(Boolean) : [];
-    return { foto: pathToFileURL(foto).href, credito: partes.length ? partes.join(" / ") : null };
+    // La foto se guarda entera: acá se recorta a 4:5 buscando la parte con más interés, no solo el centro.
+    const recorte = await sharp(foto).resize(1080, 1350, { fit: "cover", position: "attention" }).jpeg({ quality: 90 }).toBuffer();
+    return { foto: `data:image/jpeg;base64,${recorte.toString("base64")}`, credito: partes.length ? partes.join(" / ") : null };
   }
   const png = imagen(`${id}-portada`, lang);
   if (png) return { portada: png };

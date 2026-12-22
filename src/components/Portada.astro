@@ -24,8 +24,9 @@ const [principal, ...resto] = notas;
 
 // Imagen de cada nota en la portada (la genera scripts/imagenes.mjs): la tipográfica del idioma si existe
 // (`<id>-portada-en.png`), si no la compartida (la ilustración, o la tipográfica en español).
+// Si la nota tiene foto, va la foto (`<id>-foto.jpg`).
 const portada = (nota) => {
-  for (const archivo of [`${nota.id}-portada-${lang}.png`, `${nota.id}-portada.png`]) {
+  for (const archivo of [`${nota.id}-foto.jpg`, `${nota.id}-portada-${lang}.png`, `${nota.id}-portada.png`]) {
     if (fs.existsSync(`public/notas/${archivo}`)) return ruta(`notas/${archivo}`);
   }
   return null;

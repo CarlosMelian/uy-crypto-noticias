@@ -33,6 +33,7 @@ export const TEXTOS = {
     sigue: "Sigue leyendo",
     grafico: (moneda) => `Gráfico de precio de ${moneda} en los últimos 30 días`,
     aviso: { texto: "Recibe cada noticia en Telegram apenas sale, y los resúmenes en Instagram.", boton: "Unirme al canal", enlace: "telegram", instagram: "Seguir en Instagram" },
+    foto: "Foto",
   },
   en: {
     tituloPortada: "Uy Crypto News: bitcoin and crypto news from Latin America",
@@ -61,7 +62,8 @@ export const TEXTOS = {
     fuentes: "Sources",
     sigue: "Keep reading",
     grafico: (moneda) => `${moneda} price chart, last 30 days`,
-    aviso: { texto: "Get every story as soon as it's out, by RSS.", boton: "Subscribe by RSS", enlace: "rss" },
+    aviso: { texto: "Get every story as soon as it's out by RSS, and the highlights on Instagram.", boton: "Subscribe by RSS", enlace: "rss", instagram: "Follow on Instagram" },
+    foto: "Photo",
   },
   pt: {
     tituloPortada: "Uy Crypto Notícias: bitcoin e criptomoedas na América Latina",
@@ -90,7 +92,8 @@ export const TEXTOS = {
     fuentes: "Fontes",
     sigue: "Continue lendo",
     grafico: (moneda) => `Gráfico de preço do ${moneda} nos últimos 30 dias`,
-    aviso: { texto: "Receba cada notícia assim que sair, por RSS.", boton: "Assinar o RSS", enlace: "rss" },
+    aviso: { texto: "Receba cada notícia assim que sair, por RSS, e os resumos no Instagram.", boton: "Assinar o RSS", enlace: "rss", instagram: "Seguir no Instagram" },
+    foto: "Foto",
   },
 };
 

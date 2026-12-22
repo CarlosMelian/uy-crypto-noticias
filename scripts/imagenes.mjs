@@ -6,6 +6,8 @@
 //   public/marca.png               tarjeta de marca para compartir la portada y las páginas fijas (marca-en.png, marca-pt.png)
 //   public/notas/<id>-portada.png  imagen de la nota en la portada de la web: la ilustración de ilustraciones/<id>.svg
 //                                  (ver scripts/ilustraciones.mjs) o, si no hay, el tema en grande (y la línea de precio si hay gráfico)
+//   public/notas/<id>-foto.jpg     si la nota tiene foto (fotos/<id>.jpg, ver scripts/instagram/foto.mjs): la foto a 1200×800,
+//                                  para la portada de la web y la nota. Con foto, la tarjeta también lleva la foto de fondo.
 // Solo crea las que faltan: una imagen ya generada no cambia más (las que llevan precio quedan "congeladas" al día de la nota).
 //
 // Uso: node scripts/imagenes.mjs
@@ -17,6 +19,7 @@ import sharp from "sharp";
 import opentype from "opentype.js";
 import { DIR_NOTAS, RAIZ, leerFrontmatter } from "./lib.mjs";
 import { leerIlustracion } from "./ilustraciones.mjs";
+import { DIR_FOTOS } from "./instagram/cuentas.mjs";
 
 const DIR_IMG = path.join(RAIZ, "public", "notas");
 
@@ -155,6 +158,52 @@ function svgTarjeta(nota, idioma) {
   </svg>`;
 }
 
+/** Tarjeta con foto: la foto de fondo, oscurecida abajo, con la etiqueta y el titular en claro encima. */
+async function tarjetaConFoto(foto, nota, idioma) {
+  const etiqueta = nota.etiquetas?.[0] || "Cripto";
+  const max = W - 128;
+  let estilo = { tam: 62, peso: 800, tracking: -30 };
+  let { lineas, cortado } = partir(nota.titulo, max, 3, estilo);
+  if (cortado) {
+    estilo = { tam: 50, peso: 800, tracking: -25 };
+    ({ lineas } = partir(nota.titulo, max, 4, estilo));
+  }
+  const paso = Math.round(estilo.tam * 1.06);
+  // El titular, pegado abajo; la etiqueta, en un recuadro amarillo justo encima.
+  const ultima = H - 56;
+  const primera = ultima - paso * (lineas.length - 1);
+  const yEtiqueta = primera - estilo.tam * 0.8 - 40;
+  const estiloEtiqueta = { tam: 26, peso: 600 };
+  const anchoEtiqueta = ancho(etiqueta, estiloEtiqueta);
+  const capa = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}">
+    <defs><linearGradient id="v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="${C.tinta}" stop-opacity="0.35"/>
+      <stop offset="0.3" stop-color="${C.tinta}" stop-opacity="0.1"/>
+      <stop offset="0.55" stop-color="${C.tinta}" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="${C.tinta}" stop-opacity="0.95"/>
+    </linearGradient></defs>
+    <rect width="${W}" height="${H}" fill="url(#v)"/>
+    <rect x="0" y="0" width="${W}" height="8" fill="${C.celeste}"/>
+    ${texto(idioma.nombre, { x: 64, y: 82, tam: 34, peso: 800, tracking: -20, color: C.papel })}
+    <rect x="64" y="${yEtiqueta - 32}" width="${Math.ceil(anchoEtiqueta) + 28}" height="44" rx="4" fill="#E8A900"/>
+    ${texto(etiqueta, { x: 78, y: yEtiqueta, ...estiloEtiqueta, color: C.tinta })}
+    ${lineas.map((l, i) => texto(l, { x: 64, y: primera + i * paso, ...estilo, color: C.papel })).join("")}
+  </svg>`;
+  return sharp(foto)
+    .resize(W, H, { fit: "cover", position: "attention" })
+    .composite([{ input: Buffer.from(capa) }])
+    .png()
+    .toBuffer();
+}
+
+/** Escribe un archivo solo si cambió; devuelve si lo escribió. */
+async function guardarSiCambio(archivo, datos) {
+  const anterior = await fs.readFile(archivo).catch(() => null);
+  if (anterior && anterior.equals(datos)) return false;
+  await fs.writeFile(archivo, datos);
+  return true;
+}
+
 /** Precios diarios de los últimos 30 días (una sola consulta por moneda en cada corrida). */
 const cachePrecios = {};
 function preciosDe(moneda) {
@@ -277,6 +326,22 @@ for (const archivo of notas) {
   const moneda = original.grafico ? MONEDAS[String(original.grafico).toLowerCase()] : null;
   if (original.grafico && !moneda) console.warn(`✗ ${id}: grafico "${original.grafico}" no soportado (opciones: ${Object.keys(MONEDAS).join(", ")})`);
   const ilustracion = await leerIlustracion(id);
+  const foto = await fs.readFile(path.join(DIR_FOTOS, `${id}.jpg`)).catch(() => null);
+
+  // Con foto: la foto a 1200×800 para la portada de la web y la nota. Se rehace si la foto cambió.
+  if (foto) {
+    const jpg = await sharp(foto).resize(PW, PH, { fit: "cover", position: "attention" }).jpeg({ quality: 82, mozjpeg: true }).toBuffer();
+    if (await guardarSiCambio(path.join(DIR_IMG, `${id}-foto.jpg`), jpg)) {
+      console.log(`✓ foto ${id}-foto.jpg`);
+      creadas++;
+    }
+  }
+  // Si se quitó la foto (foto.mjs quitar), se borra la suya y las tarjetas vuelven a ser sin foto.
+  const fotoQuitada = !foto && (await existe(path.join(DIR_IMG, `${id}-foto.jpg`)));
+  if (fotoQuitada) {
+    await fs.rm(path.join(DIR_IMG, `${id}-foto.jpg`));
+    console.log(`✓ ${id}: sin foto, se rehace su tarjeta`);
+  }
 
   // La portada con ilustración es la misma para los tres idiomas. Se dibuja siempre y se guarda solo si cambió,
   // así una ilustración corregida reemplaza a la anterior.
@@ -298,7 +363,13 @@ for (const archivo of notas) {
     const nombre = (base) => `${base}${idioma.sufijo}.png`;
 
     const tarjeta = path.join(DIR_IMG, nombre(id));
-    if (rehacer || !(await existe(tarjeta))) {
+    if (foto) {
+      // La tarjeta con foto se dibuja siempre y se guarda si cambió: así una foto elegida después la reemplaza.
+      if (await guardarSiCambio(tarjeta, await tarjetaConFoto(foto, nota, idioma))) {
+        console.log(`✓ tarjeta ${nombre(id)} (con foto)`);
+        creadas++;
+      }
+    } else if (rehacer || fotoQuitada || !(await existe(tarjeta))) {
       await sharp(Buffer.from(svgTarjeta(nota, idioma))).png().toFile(tarjeta);
       console.log(`✓ tarjeta ${nombre(id)}`);
       creadas++;

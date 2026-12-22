@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 export const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 export const DIR_CARRUSELES = path.join(RAIZ, "instagram", "carruseles"); // <lang>/<id>.json
 export const DIR_PLACAS = path.join(RAIZ, "public", "instagram"); // <lang>/<id>/01.jpg… (las sirve la web)
-export const DIR_FOTOS = path.join(RAIZ, "instagram", "fotos"); // <id>.jpg y <id>.json: foto con licencia libre para la portada (foto.mjs)
+export const DIR_FOTOS = path.join(RAIZ, "fotos"); // <id>.jpg y <id>.json: foto con licencia libre de la nota, entera (foto.mjs)
 export const RUTA_COLA = path.join(RAIZ, "instagram", "cola.json");
 export const DOMINIO = "uycryptonews.com";
 export const SITIO = `https://${DOMINIO}`;

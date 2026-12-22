@@ -5,6 +5,7 @@ import Base from "../layouts/Base.astro";
 import Aviso from "./Aviso.astro";
 import { ruta } from "../config.mjs";
 import { TEXTOS, rutaInicio, rutaNota, rutaPagina, sufijo } from "../i18n.mjs";
+import { fotoDe } from "../fotos.mjs";
 
 // Página de una nota en un idioma: la usan las páginas [...id].astro de cada idioma (ver src/notas.mjs).
 const { lang = "es", nota, relacionadas, alternativas } = Astro.props;
@@ -18,7 +19,8 @@ const tarjeta = archivoTarjeta ? new URL(ruta(`notas/${archivoTarjeta}`), Astro.
 const grafico = archivoGrafico ? ruta(`notas/${archivoGrafico}`) : undefined;
 const absoluta = (p) => new URL(p, Astro.site).href;
 const url = absoluta(rutaNota(lang, nota.id));
-const portadaNota = [`${nota.id}-portada-${lang}.png`, `${nota.id}-portada.png`].find((a) => fs.existsSync(`public/notas/${a}`));
+const foto = fotoDe(nota.id);
+const portadaNota = foto ? `${nota.id}-foto.jpg` : [`${nota.id}-portada-${lang}.png`, `${nota.id}-portada.png`].find((a) => fs.existsSync(`public/notas/${a}`));
 const fecha = nota.data.fecha.toISOString();
 const actualizada = nota.data.actualizada && nota.data.actualizada > nota.data.fecha ? nota.data.actualizada : undefined;
 const modificada = (actualizada ?? nota.data.fecha).toISOString();
@@ -77,6 +79,18 @@ const formato = new Intl.DateTimeFormat(t.intl, {
       )}
     </header>
 
+    {foto && (
+      <figure class="foto">
+        <img src={ruta(foto.archivo)} width="1200" height="800" alt={foto.titulo} fetchpriority="high" />
+        {(foto.autor || foto.licencia) && (
+          <figcaption>
+            {t.foto}: {foto.origen ? <a href={foto.origen} target="_blank" rel="noopener">{foto.autor ?? foto.titulo}</a> : foto.autor}
+            {foto.licencia && <> / {foto.urlLicencia ? <a href={foto.urlLicencia} target="_blank" rel="noopener license">{foto.licencia}</a> : foto.licencia}</>}
+          </figcaption>
+        )}
+      </figure>
+    )}
+
     {grafico && (
       <figure class="grafico">
         <img src={grafico} width="1200" height="630" alt={t.grafico(nota.data.grafico)} />
@@ -125,6 +139,11 @@ const formato = new Intl.DateTimeFormat(t.intl, {
   .bajada { font-size: 1.3rem; line-height: 1.5; margin: 0 0 18px; }
   .actualizada { margin: 4px 0 0; }
   .encabezado { padding-bottom: 24px; border-bottom: 1px solid var(--linea); margin-bottom: 32px; }
+
+  .foto { margin: 0 0 32px; }
+  .foto img { width: 100%; height: auto; display: block; border-radius: 4px; }
+  .foto figcaption { margin-top: 8px; font-family: var(--titulares); font-size: 0.8rem; color: var(--piedra); }
+  .foto figcaption a { color: inherit; }
 
   .grafico { margin: 0 0 32px; }
   .grafico img { width: 100%; height: auto; display: block; border-radius: 4px; }
