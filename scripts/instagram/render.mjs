@@ -10,7 +10,7 @@ import path from "node:path";
 import puppeteer from "puppeteer-core";
 import { pathToFileURL } from "node:url";
 import { leerFrontmatter } from "../lib.mjs";
-import { IDIOMAS_IG, DIR_CARRUSELES, DIR_PLACAS, RAIZ } from "./cuentas.mjs";
+import { IDIOMAS_IG, DIR_CARRUSELES, DIR_FOTOS, DIR_PLACAS, RAIZ } from "./cuentas.mjs";
 import { documentoHTML, revisar } from "../../instagram/plantilla/slides.mjs";
 
 const CHROMES = [
@@ -39,6 +39,28 @@ const imagen = (base, lang) => {
   return null;
 };
 
+// Portada: la foto elegida en Openverse (scripts/instagram/foto.mjs); si no hay, la imagen de la nota y, si todavía
+// no se generó, la ilustración SVG directamente (así nunca queda el recuadro vacío).
+async function portadaDe(id, lang) {
+  const foto = path.join(DIR_FOTOS, `${id}.jpg`);
+  if (existsSync(foto)) {
+    let credito = {};
+    try {
+      credito = JSON.parse((await fs.readFile(path.join(DIR_FOTOS, `${id}.json`), "utf8")).replace(/^﻿/, ""));
+    } catch {
+      console.warn(`  ⚠ ${id}: la foto no tiene crédito (instagram/fotos/${id}.json)`);
+    }
+    // "Autor / CC BY 2.0" (la licencia CC BY exige el crédito); en CC0 o dominio público, solo el autor si se conoce.
+    const partes = credito.autor ? [credito.autor, credito.licencia].filter(Boolean) : [];
+    return { foto: pathToFileURL(foto).href, credito: partes.length ? partes.join(" / ") : null };
+  }
+  const png = imagen(`${id}-portada`, lang);
+  if (png) return { portada: png };
+  const svg = path.join(RAIZ, "ilustraciones", `${id}.svg`);
+  if (existsSync(svg)) return { portada: pathToFileURL(svg).href };
+  return {};
+}
+
 const navegador = await puppeteer.launch({ executablePath: chrome, headless: true, args: ["--allow-file-access-from-files"] });
 let fallas = 0;
 
@@ -54,11 +76,12 @@ for (const id of ids) {
       const md = path.join(RAIZ, "src", "content", cuenta.carpetaNotas, `${id}.md`);
       if (!existsSync(md)) throw new Error(`no existe la nota ${path.relative(RAIZ, md)}`);
       const nota = await leerFrontmatter(md);
-      const portada = imagen(`${id}-portada`, lang);
+      const portada = await portadaDe(id, lang);
       const grafico = nota.grafico ? imagen(`${id}-grafico`, lang) : null;
 
       const { errores, avisos } = revisar(carrusel, { tieneGrafico: Boolean(grafico) });
       if (errores.length) throw new Error(`\n  · ${errores.join("\n  · ")}`);
+      if (!portada.foto && !portada.portada) avisos.push("portada sin imagen: no hay foto, ni imagen de portada, ni ilustración");
 
       const ctx = {
         lang,
@@ -66,7 +89,7 @@ for (const id of ids) {
         textos: cuenta.textos,
         dominio: cuenta.web.replace(/^https:\/\//, "").replace(/\/$/, ""),
         fuentes: [...new Set(nota.fuentes.map((f) => f.nombre))],
-        portada,
+        ...portada, // { foto, credito } o { portada }
         grafico,
       };
 

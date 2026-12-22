@@ -22,7 +22,18 @@ export const LIMITES = {
 export const TIPOS = Object.keys(LIMITES);
 
 const CUERPOS = {
-  portada: (s, ctx) => `
+  // Con foto (scripts/instagram/foto.mjs): la foto ocupa toda la placa y el titular va encima, sobre un degradado.
+  portada: (s, ctx) => ctx.foto ? `
+    <img class="foto" src="${ctx.foto}" alt="">
+    <div class="velo"></div>
+    <div class="cuerpo">
+      ${s.etiqueta ? `<p class="etiqueta">${esc(s.etiqueta)}</p>` : ""}
+      <h1 class="titular">${esc(s.titulo)}</h1>
+    </div>
+    <div class="pie-portada">
+      <p class="marca">${esc(ctx.nombre)}</p>
+      ${ctx.credito ? `<p class="credito">${esc(ctx.textos.foto)}: ${esc(ctx.credito)}</p>` : ""}
+    </div>` : `
     <div class="imagen">${ctx.portada ? `<img src="${ctx.portada}" alt="">` : ""}</div>
     <div class="cuerpo">
       ${s.etiqueta ? `<p class="etiqueta">${esc(s.etiqueta)}</p>` : ""}
@@ -35,7 +46,8 @@ const CUERPOS = {
   mirar: (s, ctx) => seccion(!ctx.sigue && ctx.textos.mirar, `<p class="texto">${esc(s.texto)}</p>`, ctx),
   importa: (s, ctx) => seccion(!ctx.sigue && ctx.textos.importa, `<p class="texto">${esc(s.texto)}</p>`, ctx),
 
-  dato: (s, ctx) => `
+  // El dato, sobre la misma foto de la portada oscurecida: el carrusel se siente una sola pieza.
+  dato: (s, ctx) => `${ctx.foto ? `<img class="foto" src="${ctx.foto}" alt=""><div class="velo"></div>` : ""}
     <div class="cuerpo centrado">
       <p class="cifra">${esc(s.cifra)}</p>
       <p class="pie">${esc(s.pie)}</p>
@@ -76,7 +88,8 @@ export function documentoHTML(carrusel, ctx) {
   const placas = [...carrusel.slides, { tipo: "cierre" }]
     .map((s, i, todas) => {
       const sigue = i > 0 && todas[i - 1].tipo === s.tipo;
-      return `<section class="slide tipo-${s.tipo === "pasó" ? "paso" : s.tipo}">${CUERPOS[s.tipo](s, { ...ctx, sigue })}</section>`;
+      const conFoto = ctx.foto && (s.tipo === "portada" || s.tipo === "dato") ? " con-foto" : "";
+      return `<section class="slide tipo-${s.tipo === "pasó" ? "paso" : s.tipo}${conFoto}">${CUERPOS[s.tipo](s, { ...ctx, sigue })}</section>`;
     })
     .join("\n");
   return `<!doctype html>

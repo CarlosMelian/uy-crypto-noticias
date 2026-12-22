@@ -7,6 +7,7 @@ import { fileURLToPath } from "node:url";
 export const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 export const DIR_CARRUSELES = path.join(RAIZ, "instagram", "carruseles"); // <lang>/<id>.json
 export const DIR_PLACAS = path.join(RAIZ, "public", "instagram"); // <lang>/<id>/01.jpg… (las sirve la web)
+export const DIR_FOTOS = path.join(RAIZ, "instagram", "fotos"); // <id>.jpg y <id>.json: foto con licencia libre para la portada (foto.mjs)
 export const RUTA_COLA = path.join(RAIZ, "instagram", "cola.json");
 export const DOMINIO = "uycryptonews.com";
 export const SITIO = `https://${DOMINIO}`;
@@ -35,6 +36,7 @@ export const IDIOMAS_IG = {
       bio: "Link en la bio",
       grafico: "últimos 30 días",
       sinConsejo: "Información, no consejo financiero.",
+      foto: "Foto",
     },
   },
   en: {
@@ -51,6 +53,7 @@ export const IDIOMAS_IG = {
       bio: "Link in bio",
       grafico: "last 30 days",
       sinConsejo: "News, not financial advice.",
+      foto: "Photo",
     },
   },
   pt: {
@@ -67,6 +70,7 @@ export const IDIOMAS_IG = {
       bio: "Link na bio",
       grafico: "últimos 30 dias",
       sinConsejo: "Informação, não recomendação de investimento.",
+      foto: "Foto",
     },
   },
 };

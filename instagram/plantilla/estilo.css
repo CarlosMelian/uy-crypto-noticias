@@ -57,6 +57,32 @@ body { background: #888; }
 .tipo-portada .imagen { height: 704px; flex: none; background: var(--linea); }
 .tipo-portada .imagen img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .tipo-portada .cuerpo { justify-content: center; padding-top: 24px; padding-bottom: 24px; }
+
+/* Con foto (portada y dato): la foto a sangre, un velo oscuro para que el texto se lea, texto claro. */
+.con-foto { background: var(--tinta); color: var(--papel); }
+.con-foto .foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.con-foto .velo { position: absolute; inset: 0; }
+.con-foto .cuerpo, .con-foto .pie-portada, .con-foto .firma { position: relative; }
+.tipo-portada.con-foto .velo {
+  background: linear-gradient(180deg, rgba(15, 31, 69, 0) 25%, rgba(15, 31, 69, 0.7) 55%, rgba(15, 31, 69, 0.95) 82%);
+}
+.tipo-portada.con-foto .cuerpo { justify-content: flex-end; padding-bottom: 40px; }
+.tipo-portada.con-foto .etiqueta {
+  align-self: flex-start;
+  background: var(--sol);
+  color: var(--tinta);
+  padding: 6px 18px;
+  border-radius: 4px;
+}
+.tipo-portada.con-foto .titular { font-size: calc(76px * var(--escala)); text-shadow: 0 2px 24px rgba(15, 31, 69, 0.35); }
+.pie-portada { display: flex; justify-content: space-between; align-items: baseline; padding: 0 var(--margen) 64px; }
+.pie-portada .marca { padding: 0; }
+.credito { font-family: var(--titulares); font-size: 22px; color: rgba(247, 249, 252, 0.7); }
+.tipo-dato.con-foto .velo { background: rgba(15, 31, 69, 0.78); }
+.tipo-dato.con-foto .pie { color: var(--papel); }
+.tipo-dato.con-foto .cifra { color: var(--sol); }
+.tipo-dato.con-foto .firma { color: #b8c4dc; }
+
 .etiqueta {
   font-family: var(--titulares);
   font-weight: 600;

@@ -177,6 +177,21 @@ News, not financial advice."; en portugués, "A notícia completa, com as fontes
 Informação, não recomendação de investimento.". De 3 a 6 hashtags, sin repetir los mismos todos los días.
 5. Mismas reglas de redacción que las notas: tuteo neutro en español, condicional en el ángulo, nunca consejo de inversión.
 
+**Foto de portada (Openverse).** La portada lleva una foto real a pantalla completa, con el titular encima; la misma foto, oscurecida, va de fondo en la placa `dato`. Es una sola para los tres idiomas. Nunca uses fotos de las fuentes: solo las de este script, que busca en Openverse (Wikimedia, Flickr y otros) y filtra por licencias libres (CC0, dominio público, CC BY).
+
+```bash
+node --env-file-if-exists=.env.local scripts/instagram/foto.mjs buscar 2026-12-02-slug "Quito Ecuador"
+# abre la hoja que indica (hasta 9 candidatas numeradas, recortadas como quedarían) y mírala
+node --env-file-if-exists=.env.local scripts/instagram/foto.mjs elegir 2026-12-02-slug 4
+```
+
+- **La búsqueda, en inglés y simple**: el lugar o la institución de la noticia ("Quito Ecuador", "Bogota Colombia", "US Capitol Washington", "Federal Reserve", "Buenos Aires"). Las búsquedas largas no traen nada. Las búsquedas por día son pocas: piensa bien la búsqueda y no hagas más de dos o tres por corrida.
+- **Elige** la que muestre algo de la noticia, con espacio abajo para el titular (el tercio inferior queda tapado por el texto). Mira el título de cada candidata: "Senate" puede ser el senado de un estado y no el de EE. UU. Evita: fotos viejas en blanco y negro, monedas de bitcoin doradas, gráficos de velas genéricos, personas reconocibles que no sean de la noticia, logos de otras marcas y cualquier foto que pueda hacer creer que muestra el hecho (una foto de archivo no es una foto del allanamiento).
+- **Si ninguna sirve, no elijas**: la portada sale con la ilustración de la nota. Mejor la ilustración que una foto que confunde. Para quitar una ya elegida: `foto.mjs quitar <id>`.
+- Si el script dice que se agotó la cuota, sigue sin foto y dilo en el reporte.
+
+El crédito (autor y licencia) lo pone el render solo, en la portada.
+
 ```bash
 node scripts/instagram/render.mjs 2026-12-02-slug      # renderiza las placas de los tres idiomas en public/instagram/
 node scripts/instagram/hoja.mjs 2026-12-02-slug es     # hoja con todas las placas; ábrela y mírala (también en y pt)
@@ -207,5 +222,5 @@ Termina con 3 a 7 líneas:
 - las notas publicadas (título e id);
 - cuántos candidatos se evaluaron;
 - qué se descartó que estuvo cerca, y por qué;
-- el carrusel de Instagram que quedó en cola (id y prioridad), o por qué no se hizo;
+- el carrusel de Instagram que quedó en cola (id y prioridad, y si salió con foto o con la ilustración), o por qué no se hizo;
 - cualquier fuente que dio error en `candidatos.mjs`.
