@@ -83,6 +83,30 @@ body { background: #888; }
 .tipo-dato.con-foto .cifra { color: var(--sol); }
 .tipo-dato.con-foto .firma { color: #b8c4dc; }
 
+/* Historia (1080×1920). Arriba y abajo quedan 250 px libres: ahí Instagram pone su barra y la caja de respuesta. */
+.slide.historia { height: 1920px; justify-content: space-between; }
+.historia .marca { position: relative; padding: 270px var(--margen) 0; font-size: 40px; }
+.historia .cuerpo { position: relative; flex: none; justify-content: flex-end; padding-bottom: 300px; }
+.historia .titular { font-size: 88px; }
+.historia .etiqueta {
+  align-self: flex-start; background: var(--sol); color: var(--tinta);
+  padding: 6px 18px; border-radius: 4px; font-size: 36px;
+}
+.historia .nuevo {
+  align-self: flex-start; margin-top: 44px; padding: 18px 30px; border-radius: 999px;
+  background: var(--celeste); color: var(--tinta);
+  font-family: var(--titulares); font-weight: 700; font-size: 38px;
+}
+.historia .credito { margin-top: 28px; }
+.historia.con-foto .velo {
+  background: linear-gradient(180deg, rgba(15, 31, 69, 0.55) 0%, rgba(15, 31, 69, 0) 22%, rgba(15, 31, 69, 0) 38%,
+    rgba(15, 31, 69, 0.75) 60%, rgba(15, 31, 69, 0.96) 85%);
+}
+/* Sin foto: la ilustración arriba, sobre el fondo de la marca, y el titular abajo. */
+.historia:not(.con-foto) { background: var(--tinta); color: var(--papel); }
+.historia .ilustracion { position: absolute; top: 380px; left: 0; right: 0; height: 720px; }
+.historia .ilustracion img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
 .etiqueta {
   font-family: var(--titulares);
   font-weight: 600;

@@ -9,13 +9,14 @@
 //     Decide por "¿cuántas llevo hoy y cuántas franjas ya empezaron?" y no por la hora exacta: se lo puede
 //     correr de más sin duplicar nada, y una corrida perdida la recupera la siguiente.
 //   · Sale el carrusel de mayor prioridad y, a igual prioridad, el de la nota más nueva.
+//   · Con cada carrusel sale su historia (render.mjs la dibuja); si la historia falla, el carrusel no se toca.
 //   · Un carrusel cuya nota tiene más de 36 horas se descarta: ya no es noticia.
 //   · Si las imágenes todavía no están en la web (el deploy no terminó), espera a la corrida siguiente.
 //   · Sin credenciales, simula: registra en el resumen qué habría publicado y no toca la cola.
 // La publicación la hace solo este script: publicar a mano desincroniza la cola y duplica posts.
 import { CUENTAS, HORAS, VIGENCIA_HORAS, ahoraLocal } from "./cuentas.mjs";
 import { leerCola, escribirCola } from "./cola.mjs";
-import { credenciales, publicarCarrusel, renovarToken } from "./api.mjs";
+import { credenciales, publicarCarrusel, publicarHistoria, renovarToken } from "./api.mjs";
 
 const simulacro = process.argv.includes("--simulacro");
 const ya = process.argv.includes("--ya");
@@ -71,6 +72,7 @@ for (const cuenta of CUENTAS) {
       ...(cred ? {} : { motivo: `faltan ${cuenta.envUsuario} y ${cuenta.envToken} (o IG_TOKEN)` }),
       id: siguiente.id,
       imagenes: siguiente.imagenes.length,
+      historia: Boolean(siguiente.historia),
       caption: siguiente.caption.slice(0, 120),
     });
     continue;
@@ -83,9 +85,20 @@ for (const cuenta of CUENTAS) {
     continue;
   }
   q.pendientes = q.pendientes.filter((p) => p.id !== siguiente.id);
-  q.publicados.push({ id: siguiente.id, fecha, mediaId: r.mediaId, publicadoEn: new Date().toISOString() });
+  const publicado = { id: siguiente.id, fecha, mediaId: r.mediaId, publicadoEn: new Date().toISOString() };
+  q.publicados.push(publicado);
   cambio = true;
-  anotar({ accion: "publicado", id: siguiente.id, mediaId: r.mediaId });
+
+  // La historia, justo después del carrusel. Si falla, el carrusel queda publicado igual y no se reintenta
+  // (reintentar arriesga duplicar la historia); el error queda en la cola y en el resumen.
+  let historia = { accion: "sin historia" };
+  if (siguiente.historia) {
+    const h = await publicarHistoria(cred, siguiente.historia);
+    if (h.ok) publicado.historiaId = h.mediaId;
+    else publicado.historiaError = h.error;
+    historia = h.ok ? { accion: "publicada", mediaId: h.mediaId } : { accion: "error", error: h.error };
+  }
+  anotar({ accion: "publicado", id: siguiente.id, mediaId: r.mediaId, historia });
 }
 
 // Cuántos carruseles vigentes le quedan a cada cuenta: con menos de los que faltan publicar, alguna franja va a quedar vacía.

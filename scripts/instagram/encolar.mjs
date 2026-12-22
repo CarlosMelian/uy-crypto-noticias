@@ -41,10 +41,12 @@ for (const id of ids) {
       encolado: new Date().toISOString(),
       imagenes: placas.map((f) => `${SITIO}/instagram/${lang}/${id}/${f}`),
       caption: captionFinal(carrusel),
+      // La historia que sale junto con el carrusel (la dibuja render.mjs).
+      ...(existsSync(path.join(DIR_PLACAS, lang, "historias", `${id}.jpg`)) ? { historia: `${SITIO}/instagram/${lang}/historias/${id}.jpg` } : {}),
     };
     q.pendientes = q.pendientes.filter((p) => p.id !== id);
     q.pendientes.push(entrada);
-    console.log(`✓ ${id} → @${usuario} (${lang}, ${placas.length} placas, prioridad ${entrada.prioridad})`);
+    console.log(`✓ ${id} → @${usuario} (${lang}, ${placas.length} placas${entrada.historia ? " + historia" : ", sin historia"}, prioridad ${entrada.prioridad})`);
   }
 }
 await escribirCola(cola);

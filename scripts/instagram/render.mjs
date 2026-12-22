@@ -2,7 +2,8 @@
 // Usa el Chrome instalado (puppeteer-core): no descarga un navegador ni paga una API de imágenes.
 //
 // Uso: node scripts/instagram/render.mjs <id> [<id>…]
-// Salida: public/instagram/<lang>/<id>/01.jpg… (JPEG: la API de Instagram no acepta PNG).
+// Salida: public/instagram/<lang>/<id>/01.jpg… (JPEG: la API de Instagram no acepta PNG)
+//         y la historia que sale con el carrusel, en public/instagram/<lang>/historias/<id>.jpg (1080×1920).
 // La web las sirve, y de ahí las baja Instagram al publicar.
 import fs from "node:fs/promises";
 import { existsSync } from "node:fs";
@@ -12,7 +13,7 @@ import sharp from "sharp";
 import { pathToFileURL } from "node:url";
 import { leerFrontmatter } from "../lib.mjs";
 import { IDIOMAS_IG, DIR_CARRUSELES, DIR_FOTOS, DIR_PLACAS, RAIZ } from "./cuentas.mjs";
-import { documentoHTML, revisar } from "../../instagram/plantilla/slides.mjs";
+import { documentoHTML, historiaHTML, revisar } from "../../instagram/plantilla/slides.mjs";
 
 const CHROMES = [
   process.env.CHROME_PATH,
@@ -49,13 +50,14 @@ async function portadaDe(id, lang) {
     try {
       credito = JSON.parse((await fs.readFile(path.join(DIR_FOTOS, `${id}.json`), "utf8")).replace(/^﻿/, ""));
     } catch {
-      console.warn(`  ⚠ ${id}: la foto no tiene crédito (instagram/fotos/${id}.json)`);
+      console.warn(`  ⚠ ${id}: la foto no tiene crédito (fotos/${id}.json)`);
     }
     // "Autor / CC BY 2.0" (la licencia CC BY exige el crédito); en CC0 o dominio público, solo el autor si se conoce.
     const partes = credito.autor ? [credito.autor, credito.licencia].filter(Boolean) : [];
-    // La foto se guarda entera: acá se recorta a 4:5 buscando la parte con más interés, no solo el centro.
-    const recorte = await sharp(foto).resize(1080, 1350, { fit: "cover", position: "attention" }).jpeg({ quality: 90 }).toBuffer();
-    return { foto: `data:image/jpeg;base64,${recorte.toString("base64")}`, credito: partes.length ? partes.join(" / ") : null };
+    // La foto se guarda entera: acá se recorta a 4:5 (carrusel) y a 9:16 (historia), buscando la parte con más interés.
+    const recorte = async (w, h) =>
+      `data:image/jpeg;base64,${(await sharp(foto).resize(w, h, { fit: "cover", position: "attention" }).jpeg({ quality: 90 }).toBuffer()).toString("base64")}`;
+    return { foto: await recorte(1080, 1350), historia: await recorte(1080, 1920), credito: partes.length ? partes.join(" / ") : null };
   }
   const png = imagen(`${id}-portada`, lang);
   if (png) return { portada: png };
@@ -126,6 +128,16 @@ for (const id of ids) {
       for (const [i, placa] of placas.entries()) {
         await placa.screenshot({ path: path.join(destino, `${String(i + 1).padStart(2, "0")}.jpg`), type: "jpeg", quality: 90 });
       }
+
+      // La historia que sale junto con el carrusel: public/instagram/<lang>/historias/<id>.jpg (fuera de la carpeta
+      // del carrusel, para que encolar.mjs no la tome como una placa más).
+      await pagina.setViewport({ width: 1080, height: 1920, deviceScaleFactor: 1 });
+      await fs.writeFile(vista, historiaHTML(carrusel, ctx), "utf8");
+      await pagina.goto(pathToFileURL(vista).href, { waitUntil: "networkidle0" });
+      await pagina.evaluate(() => document.fonts.ready);
+      const dirHistorias = path.join(DIR_PLACAS, lang, "historias");
+      await fs.mkdir(dirHistorias, { recursive: true });
+      await (await pagina.$(".historia")).screenshot({ path: path.join(dirHistorias, `${id}.jpg`), type: "jpeg", quality: 90 });
       await pagina.close();
 
       console.log(`✓ ${id} (${lang}): ${placas.length} placas → ${path.relative(RAIZ, destino)}`);

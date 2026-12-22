@@ -201,6 +201,8 @@ Informação, não recomendação de investimento.". De 3 a 6 hashtags, sin repe
 
 **Foto.** Si la nota tiene foto (paso 4b), el carrusel la usa solo: a pantalla completa en la portada, con el titular encima, y oscurecida de fondo en la placa `dato`. Si no tiene, la portada lleva la ilustración. No hay que hacer nada más.
 
+**Historia.** El render dibuja también una historia por idioma (`public/instagram/<lang>/historias/<id>.jpg`: foto o ilustración, titular y "Nuevo post"), y el publicador la sube a la historia de cada cuenta justo después del carrusel. Ábrela junto con la hoja: si el titular no entra o tapa algo, se corrige igual que el carrusel.
+
 ```bash
 node scripts/instagram/render.mjs 2026-12-02-slug      # renderiza las placas de los tres idiomas en public/instagram/
 node scripts/instagram/hoja.mjs 2026-12-02-slug es     # hoja con todas las placas; ábrela y mírala (también en y pt)

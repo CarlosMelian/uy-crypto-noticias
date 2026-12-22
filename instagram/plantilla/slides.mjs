@@ -106,6 +106,37 @@ ${placas}
 </html>`;
 }
 
+/** La historia que acompaña al carrusel (1080×1920): la foto o la ilustración, la etiqueta, el titular y
+ *  el aviso de que hay post nuevo. Todo el texto queda entre los 250 px de arriba y de abajo, que en
+ *  Instagram tapan la barra de progreso y la caja de respuesta. */
+export function historiaHTML(carrusel, ctx) {
+  const portada = carrusel.slides[0];
+  const imagen = ctx.historia
+    ? `<img class="foto" src="${ctx.historia}" alt=""><div class="velo"></div>`
+    : `<div class="ilustracion">${ctx.portada ? `<img src="${ctx.portada}" alt="">` : ""}</div>`;
+  return `<!doctype html>
+<html lang="${ctx.lang}">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="${archivo("node_modules/@fontsource-variable/schibsted-grotesk/index.css")}">
+<link rel="stylesheet" href="${archivo("node_modules/@fontsource-variable/literata/index.css")}">
+<link rel="stylesheet" href="${archivo("instagram/plantilla/estilo.css")}">
+</head>
+<body>
+<section class="slide historia${ctx.historia ? " con-foto" : ""}">
+  ${imagen}
+  <p class="marca">${esc(ctx.nombre)}</p>
+  <div class="cuerpo">
+    ${portada.etiqueta ? `<p class="etiqueta">${esc(portada.etiqueta)}</p>` : ""}
+    <h1 class="titular">${esc(portada.titulo)}</h1>
+    <p class="nuevo">${esc(ctx.textos.historia)}</p>
+    ${ctx.credito ? `<p class="credito">${esc(ctx.textos.foto)}: ${esc(ctx.credito)}</p>` : ""}
+  </div>
+</section>
+</body>
+</html>`;
+}
+
 /** Revisa un carrusel antes de renderizarlo. Devuelve { errores, avisos }. */
 export function revisar(carrusel, { tieneGrafico }) {
   const errores = [];

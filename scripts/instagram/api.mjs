@@ -62,6 +62,19 @@ export async function publicarCarrusel(cred, { imagenes, caption }) {
   }
 }
 
+/** Publica una historia de una imagen (JPEG, idealmente 1080×1920). Devuelve { ok, mediaId } o { ok: false, error }.
+ *  Por la API no se pueden poner stickers ni links: la historia solo avisa que hay post nuevo. */
+export async function publicarHistoria(cred, image_url) {
+  try {
+    const contenedor = await graph(cred, `/${cred.usuario}/media`, { image_url, media_type: "STORIES" }, "POST");
+    await esperar(cred, contenedor.id);
+    const publicado = await graph(cred, `/${cred.usuario}/media_publish`, { creation_id: contenedor.id }, "POST");
+    return { ok: true, mediaId: publicado.id };
+  } catch (e) {
+    return { ok: false, error: e instanceof Error ? e.message : String(e) };
+  }
+}
+
 /** Los tokens de Instagram Login duran 60 días: se refrescan en cada corrida. Los de System User no vencen. */
 export async function renovarToken(cred) {
   if (!esInstagramLogin()) return;

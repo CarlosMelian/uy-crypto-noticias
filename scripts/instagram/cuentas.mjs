@@ -37,6 +37,7 @@ export const IDIOMAS_IG = {
       grafico: "últimos 30 días",
       sinConsejo: "Información, no consejo financiero.",
       foto: "Foto",
+      historia: "Nuevo post: míralo en el perfil",
     },
   },
   en: {
@@ -54,6 +55,7 @@ export const IDIOMAS_IG = {
       grafico: "last 30 days",
       sinConsejo: "News, not financial advice.",
       foto: "Photo",
+      historia: "New post: see it on our profile",
     },
   },
   pt: {
@@ -71,6 +73,7 @@ export const IDIOMAS_IG = {
       grafico: "últimos 30 dias",
       sinConsejo: "Informação, não recomendação de investimento.",
       foto: "Foto",
+      historia: "Novo post: veja no perfil",
     },
   },
 };
