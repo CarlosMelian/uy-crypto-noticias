@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "2026-12-22-banco-masventas-suspendido-salta-jujuy",
+    "titulo": "Banco argentino Masventas suspende operaciones y deja a 8.000 cuentas sin acceso a sus ahorros",
+    "texto": "🏦 El Banco Central de Argentina suspendió por 30 días las operaciones del Banco Masventas, con sucursales en Salta y Jujuy. Unas 8.000 cuentas quedaron sin acceso a sus fondos. Galicia asumirá los depósitos, pero aún no hay fecha para que los clientes los recuperen.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/sucesos/banco-argentino-suspende-operaciones-deja-a-8-000/"
+    }
+  },
+  {
+    "id": "2026-12-22-bitcoin-peor-trimestre-desde-2022",
+    "titulo": "Bitcoin se acerca a su peor trimestre desde 2022: cae cerca de 46% y ronda los USD 45.000",
+    "texto": "📉 Bitcoin ronda los USD 45.000 y va camino de su peor trimestre desde 2022, con una caída cercana al 46% desde el 1 de octubre. La mayor parte de la pérdida llegó en diciembre, tras el llamado a pasar a criptografía resistente a la computación cuántica y con tasas altas en EE. UU.",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-holds-near-45000-heads"
+    }
+  },
+  {
+    "id": "2026-12-22-bridge-stripe-aprobacion-occ-stablecoins",
+    "titulo": "Bridge, de Stripe, recibe la aprobación final de EE. UU. para operar como banco fiduciario nacional de stablecoins",
+    "texto": "🏛️ Bridge, la empresa de stablecoins de Stripe, recibió la aprobación final de la OCC para operar como banco fiduciario nacional en EE. UU. Emitirá stablecoins en dólares y custodiará billeteras, bajo supervisión federal, antes de que la ley GENIUS entre en vigor el 18 de enero de 2027.",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/stripes-bridge-wins-final-occ-approval-for-national-trust-bank-to-issue-stablecoins"
+    }
+  }
+]

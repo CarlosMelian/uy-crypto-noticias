@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin caminha para o pior trimestre desde 2022, perto de US$ 45 mil" },
+    { "tipo": "pasó", "texto": "O bitcoin gira perto de US$ 45.100, 46% abaixo do preço de 1º de outubro (US$ 83.556). Seria a maior queda trimestral desde o segundo trimestre de 2022." },
+    { "tipo": "pasó", "texto": "Quase todo o golpe veio em dezembro: caiu 24,2% no mês e tocou a mínima de US$ 40.788 em 5 de dezembro, o nível mais baixo em três anos." },
+    { "tipo": "dato", "cifra": "-46%", "pie": "Queda em relação ao preço de 1º de outubro, segundo Coinbase e Bloomberg." },
+    { "tipo": "importa", "texto": "Para quem poupa em bitcoin em um país com inflação ou controle de capitais, uma queda assim poderia mostrar como ele é volátil como reserva de valor no curto prazo." },
+    { "tipo": "mirar", "texto": "Falta ver se o fechamento do trimestre, em 31 de dezembro, confirma a queda e se o volume volta depois das festas." }
+  ],
+  "caption": "O bitcoin gira perto de US$ 45 mil e caminha para o pior trimestre desde 2022, com queda de cerca de 46% desde 1º de outubro.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#Bitcoin", "#criptomoedas", "#BTC", "#mercado", "#AmericaLatina"]
+}

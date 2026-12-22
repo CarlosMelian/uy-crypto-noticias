@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin va camino a su peor trimestre desde 2022 y ronda los USD 45.000" },
+    { "tipo": "pasó", "texto": "Bitcoin cotiza cerca de USD 45.100, un 46% menos que su precio del 1 de octubre (USD 83.556). Sería su mayor caída trimestral desde el segundo trimestre de 2022." },
+    { "tipo": "pasó", "texto": "Casi todo el golpe llegó en diciembre: cayó 24,2% en el mes y tocó un mínimo de USD 40.788 el 5 de diciembre, su nivel más bajo en tres años." },
+    { "tipo": "dato", "cifra": "-46%", "pie": "Caída frente al precio del 1 de octubre, según Coinbase y Bloomberg." },
+    { "tipo": "importa", "texto": "Para quien ahorra en bitcoin en un país con inflación o controles de cambio, una caída así podría mostrar lo volátil que es como reserva de valor en el corto plazo." },
+    { "tipo": "mirar", "texto": "Habrá que ver si el cierre del trimestre, el 31 de diciembre, confirma la caída y si el volumen vuelve tras las fiestas." }
+  ],
+  "caption": "Bitcoin ronda los USD 45.000 y va camino a su peor trimestre desde 2022, con una caída cercana al 46% desde el 1 de octubre.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Bitcoin", "#criptomonedas", "#BTC", "#mercado", "#inversion"]
+}

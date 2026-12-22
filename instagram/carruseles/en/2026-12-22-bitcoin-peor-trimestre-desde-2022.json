@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin heads for its worst quarter since 2022, hovering near $45,000" },
+    { "tipo": "pasó", "texto": "Bitcoin trades near $45,100, down 46% from its Oct. 1 price ($83,556). It would be its steepest quarterly drop since the second quarter of 2022." },
+    { "tipo": "pasó", "texto": "Most of the hit came in December: it fell 24.2% in the month and touched a low of $40,788 on Dec. 5, its lowest level in three years." },
+    { "tipo": "dato", "cifra": "-46%", "pie": "Drop from the Oct. 1 price, per Coinbase and Bloomberg." },
+    { "tipo": "importa", "texto": "For people who save in bitcoin in a country with inflation or capital controls, a drop like this could show how volatile it is as a store of value in the short run." },
+    { "tipo": "mirar", "texto": "Watch whether the Dec. 31 quarter close confirms the drop and whether volume returns after the holidays." }
+  ],
+  "caption": "Bitcoin is hovering near $45,000 and heading for its worst quarter since 2022, down about 46% since Oct. 1.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Bitcoin", "#crypto", "#BTC", "#markets", "#LatinAmerica"]
+}
