@@ -18,24 +18,6 @@
         ],
         "caption": "El Departamento de Justicia de EE. UU. confiscó 48 dominios de un presunto esquema Ponzi cripto que cobraba comisiones de retiro de cerca del 20%.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#estafas #Ponzi #criptomonedas #seguridad #EEUU",
         "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-22-doj-cierra-48-dominios-esquema-ponzi.jpg"
-      },
-      {
-        "id": "2026-12-22-bitcoin-peor-trimestre-desde-2022",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-22T21:25:00.000Z",
-        "encolado": "2026-12-22T21:13:44.883Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-22-bitcoin-peor-trimestre-desde-2022/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-22-bitcoin-peor-trimestre-desde-2022/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-22-bitcoin-peor-trimestre-desde-2022/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-22-bitcoin-peor-trimestre-desde-2022/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-22-bitcoin-peor-trimestre-desde-2022/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-22-bitcoin-peor-trimestre-desde-2022/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-22-bitcoin-peor-trimestre-desde-2022/07.jpg"
-        ],
-        "caption": "Bitcoin ronda los USD 45.000 y va camino a su peor trimestre desde 2022, con una caída cercana al 46% desde el 1 de octubre.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Bitcoin #criptomonedas #BTC #mercado #inversion",
-        "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-22-bitcoin-peor-trimestre-desde-2022.jpg"
       }
     ],
     "publicados": [
@@ -188,6 +170,13 @@
         "fecha": "2026-12-22",
         "mediaId": "18233556349354055",
         "publicadoEn": "2026-12-22T19:54:10.439Z"
+      },
+      {
+        "id": "2026-12-22-bitcoin-peor-trimestre-desde-2022",
+        "fecha": "2026-12-22",
+        "mediaId": "18010617558009400",
+        "publicadoEn": "2026-12-23T00:24:38.881Z",
+        "historiaId": "18038632355919380"
       }
     ],
     "descartados": [
@@ -265,24 +254,6 @@
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-21-colombia-congreso-regularizacion-cripto-5",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-21T12:15:00.000Z",
-        "encolado": "2026-12-22T20:23:32.522Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-21-colombia-congreso-regularizacion-cripto-5/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-21-colombia-congreso-regularizacion-cripto-5/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-21-colombia-congreso-regularizacion-cripto-5/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-21-colombia-congreso-regularizacion-cripto-5/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-21-colombia-congreso-regularizacion-cripto-5/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-21-colombia-congreso-regularizacion-cripto-5/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-21-colombia-congreso-regularizacion-cripto-5/07.jpg"
-        ],
-        "caption": "Colombia's Congress approved a voluntary, one-time 5% payment to regularize undeclared crypto. Presidential signature is pending.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Colombia #DIAN #crypto #taxes #Bitcoin",
-        "historia": "https://uycryptonews.com/instagram/en/historias/2026-12-21-colombia-congreso-regularizacion-cripto-5.jpg"
-      },
       {
         "id": "2026-12-21-ecuador-reforma-stablecoins-pagos",
         "lang": "en",
@@ -524,29 +495,16 @@
         "id": "2026-12-20-senado-confirma-comisionados-sec-cftc",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-22"
+      },
+      {
+        "id": "2026-12-21-colombia-congreso-regularizacion-cripto-5",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-22"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-21-colombia-congreso-regularizacion-cripto-5",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-21T12:15:00.000Z",
-        "encolado": "2026-12-22T20:23:32.529Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-21-colombia-congreso-regularizacion-cripto-5/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-21-colombia-congreso-regularizacion-cripto-5/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-21-colombia-congreso-regularizacion-cripto-5/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-21-colombia-congreso-regularizacion-cripto-5/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-21-colombia-congreso-regularizacion-cripto-5/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-21-colombia-congreso-regularizacion-cripto-5/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-21-colombia-congreso-regularizacion-cripto-5/07.jpg"
-        ],
-        "caption": "O Congresso da Colômbia aprovou o pagamento único e voluntário de 5% para regularizar criptomoedas não declaradas. Falta a sanção presidencial.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Colombia #DIAN #criptomoedas #impostos #Bitcoin",
-        "historia": "https://uycryptonews.com/instagram/pt/historias/2026-12-21-colombia-congreso-regularizacion-cripto-5.jpg"
-      },
       {
         "id": "2026-12-21-ecuador-reforma-stablecoins-pagos",
         "lang": "pt",
@@ -786,6 +744,11 @@
       },
       {
         "id": "2026-12-20-senado-confirma-comisionados-sec-cftc",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-22"
+      },
+      {
+        "id": "2026-12-21-colombia-congreso-regularizacion-cripto-5",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-22"
       }
