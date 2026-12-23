@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin rebounds above $48,000 after Anthropic notes on quantum defenses" },
+    { "tipo": "pasó", "texto": "Bitcoin hit $48,336 on Tuesday, its highest since Dec. 13, 8.4% above the day's low. Traders tied the move to Anthropic research notes." },
+    { "tipo": "pasó", "texto": "Anthropic did not link the release to the price. The notes review a proposal and are not a finished upgrade. Liquidations of bearish bets also added to the climb." },
+    { "tipo": "dato", "cifra": "+8.4%", "pie": "From Tuesday's low ($44,587) to the peak ($48,337)." },
+    { "tipo": "importa", "texto": "For people who save in bitcoin because of inflation or currency controls, the price could react to security headlines as much as to rates or the dollar." },
+    { "tipo": "mirar", "texto": "Whether the price holds above $48,000 once normal volume returns after the holidays." }
+  ],
+  "caption": "Bitcoin cleared $48,000 on Tuesday, its highest level since Dec. 13, as traders pointed to Anthropic notes on quantum defenses.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Bitcoin", "#crypto", "#quantum", "#LatinAmerica"]
+}

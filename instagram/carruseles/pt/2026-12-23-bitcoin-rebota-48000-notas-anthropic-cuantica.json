@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin reage acima de US$ 48 mil após notas da Anthropic sobre defesas quânticas" },
+    { "tipo": "pasó", "texto": "O bitcoin chegou a US$ 48.336 na terça, o maior nível desde 13 de dezembro, 8,4% acima da mínima do dia. Operadores ligaram o movimento a notas de pesquisa da Anthropic." },
+    { "tipo": "pasó", "texto": "A Anthropic não relacionou a publicação ao preço. As notas analisam uma proposta e não são uma atualização pronta. Liquidações de apostas na baixa também ajudaram a alta." },
+    { "tipo": "dato", "cifra": "+8,4%", "pie": "Da mínima de terça (US$ 44.587) ao pico (US$ 48.337)." },
+    { "tipo": "importa", "texto": "Para quem poupa em bitcoin por causa da inflação ou de controles cambiais, o preço poderia reagir a manchetes de segurança tanto quanto a juros ou ao dólar." },
+    { "tipo": "mirar", "texto": "Se o preço se sustenta acima de US$ 48 mil quando o volume normal voltar depois das festas." }
+  ],
+  "caption": "O bitcoin superou US$ 48 mil na terça, o maior nível desde 13 de dezembro, enquanto operadores apontavam notas da Anthropic sobre defesas quânticas.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#Bitcoin", "#cripto", "#quântica", "#preço"]
+}

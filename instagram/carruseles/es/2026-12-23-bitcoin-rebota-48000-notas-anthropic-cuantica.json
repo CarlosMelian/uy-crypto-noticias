@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin rebota por encima de USD 48.000 tras unas notas de Anthropic sobre la cuántica" },
+    { "tipo": "pasó", "texto": "Bitcoin llegó a USD 48.336 el martes, su nivel más alto desde el 13 de diciembre, 8,4% sobre su mínimo del día. Operadores lo vincularon con notas de investigación de Anthropic." },
+    { "tipo": "pasó", "texto": "Anthropic no relacionó la publicación con el precio. Las notas analizan una propuesta y no son una mejora terminada. También hubo liquidaciones de apuestas a la baja." },
+    { "tipo": "dato", "cifra": "+8,4%", "pie": "Del mínimo del martes (USD 44.587) al máximo (USD 48.337)." },
+    { "tipo": "importa", "texto": "Para quien ahorra en bitcoin por la inflación o los controles de cambio, el precio podría reaccionar tanto a titulares de seguridad como a las tasas o al dólar." },
+    { "tipo": "mirar", "texto": "Si el precio se sostiene sobre USD 48.000 cuando vuelva el volumen normal tras las fiestas." }
+  ],
+  "caption": "Bitcoin superó los USD 48.000 el martes, su nivel más alto desde el 13 de diciembre, mientras operadores lo vinculaban con notas de Anthropic sobre defensas cuánticas.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Bitcoin", "#criptomonedas", "#cuántica", "#precio"]
+}
