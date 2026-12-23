@@ -18,24 +18,6 @@
         ],
         "caption": "El Departamento de Justicia de EE. UU. confiscó 48 dominios de un presunto esquema Ponzi cripto que cobraba comisiones de retiro de cerca del 20%.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#estafas #Ponzi #criptomonedas #seguridad #EEUU",
         "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-22-doj-cierra-48-dominios-esquema-ponzi.jpg"
-      },
-      {
-        "id": "2026-12-23-binance-falla-p2p-venezuela",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-23T21:10:00.000Z",
-        "encolado": "2026-12-23T21:10:52.245Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-23-binance-falla-p2p-venezuela/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-23-binance-falla-p2p-venezuela/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-23-binance-falla-p2p-venezuela/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-23-binance-falla-p2p-venezuela/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-23-binance-falla-p2p-venezuela/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-23-binance-falla-p2p-venezuela/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-23-binance-falla-p2p-venezuela/07.jpg"
-        ],
-        "caption": "Binance reconoció una falla en sus funciones P2P mientras usuarios, sobre todo de Venezuela, reportan bloqueos en retiros y en Binance Pay.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Binance #Venezuela #P2P #criptomonedas",
-        "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-23-binance-falla-p2p-venezuela.jpg"
       }
     ],
     "publicados": [
@@ -202,6 +184,13 @@
         "mediaId": "18123747136777870",
         "publicadoEn": "2026-12-23T19:33:47.006Z",
         "historiaId": "18150640807595881"
+      },
+      {
+        "id": "2026-12-23-binance-falla-p2p-venezuela",
+        "fecha": "2026-12-23",
+        "mediaId": "18149183863608191",
+        "publicadoEn": "2026-12-23T23:51:37.133Z",
+        "historiaId": "18423428896092969"
       }
     ],
     "descartados": [
