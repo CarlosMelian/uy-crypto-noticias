@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Binance", "titulo": "Binance reconoce una falla en P2P y usuarios reportan bloqueos en retiros" },
+    { "tipo": "pasó", "texto": "Usuarios empezaron a reportar este 23 de diciembre problemas para disponer de sus criptomonedas. Binance Latinoamérica reconoció en X una falla en las funciones de P2P." },
+    { "tipo": "pasó", "texto": "Los usuarios dicen que no pueden retirar a billeteras externas, usar Binance Pay ni liberar órdenes P2P. Binance no dio causa ni plazo de solución." },
+    { "tipo": "dato", "cifra": "83%", "pie": "De las divisas colocadas por el Banco Central de Venezuela entre junio y octubre, según Ecoanalítica, movió el P2P de Binance." },
+    { "tipo": "importa", "texto": "En Venezuela el P2P de Binance es una vía clave para cambiar USDT por bolívares. Un bloqueo prolongado podría afectar a quien cobra o paga por esa vía." },
+    { "tipo": "mirar", "texto": "Si Binance publica la causa y un plazo, y si el problema es regional o global." }
+  ],
+  "caption": "Binance reconoció una falla en sus funciones P2P mientras usuarios, sobre todo de Venezuela, reportan bloqueos en retiros y en Binance Pay.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Binance", "#Venezuela", "#P2P", "#criptomonedas"]
+}

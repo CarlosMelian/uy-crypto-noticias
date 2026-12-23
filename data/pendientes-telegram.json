@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "2026-12-23-binance-falla-p2p-venezuela",
+    "titulo": "Binance reconoce una falla en P2P y usuarios reportan bloqueos en retiros",
+    "texto": "⚠️ Binance reconoció una falla en sus funciones P2P y usuarios reportan problemas para retirar fondos y usar Binance Pay. Los reclamos vienen sobre todo de Venezuela. La empresa no dio causa ni plazo de solución.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/finanzas/binance-reconoce-falla-p2p-usuarios-reportan-bloqueos-retiros/"
+    }
+  },
+  {
+    "id": "2026-12-23-pce-inflacion-bitcoin-cae-fed",
+    "titulo": "Bitcoin cae hasta USD 46.073 tras una inflación de EE. UU. mayor a la esperada",
+    "texto": "📉 Bitcoin cayó hasta USD 46.073 tras conocerse que la inflación de EE. UU. en noviembre (3,8% anual) superó lo esperado. Los mercados ya descuentan otra suba de tasas de la Fed en enero.",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report"
+    }
+  },
+  {
+    "id": "2026-12-23-china-amplia-prohibicion-mineria-equipos",
+    "titulo": "China propone ampliar la prohibición de minería a la fabricación y venta de equipos",
+    "texto": "⛏️ China propone ampliar su prohibición de minería para incluir la fabricación, venta y reparación de máquinas, y los pools. Es un borrador abierto a comentarios hasta el 21 de enero de 2027.",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/china-proposes-wider-crypto-mining"
+    }
+  }
+]

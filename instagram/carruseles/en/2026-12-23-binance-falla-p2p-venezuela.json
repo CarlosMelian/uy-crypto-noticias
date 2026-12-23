@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Binance", "titulo": "Binance acknowledges a P2P failure as users report blocked withdrawals" },
+    { "tipo": "pasó", "texto": "On Dec. 23, users began reporting trouble accessing their crypto. Binance Latinoamérica acknowledged on X a failure in its P2P functions." },
+    { "tipo": "pasó", "texto": "Users say they cannot withdraw to external wallets, use Binance Pay or release P2P orders. Binance gave no cause or timeline for a fix." },
+    { "tipo": "dato", "cifra": "83%", "pie": "Share of the foreign currency sold by Venezuela's central bank from June to October that Binance P2P moved, per Ecoanalítica." },
+    { "tipo": "importa", "texto": "In Venezuela, Binance P2P is a key channel for exchanging USDT for bolívars. A prolonged outage could hit people who get paid or pay that way." },
+    { "tipo": "mirar", "texto": "Whether Binance publishes a cause and timeline, and whether the issue is regional or global." }
+  ],
+  "caption": "Binance acknowledged a failure in its P2P functions as users, mostly in Venezuela, report blocked withdrawals and Binance Pay problems.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Binance", "#Venezuela", "#P2P", "#crypto"]
+}
