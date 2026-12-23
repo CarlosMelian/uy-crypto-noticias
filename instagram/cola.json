@@ -18,24 +18,6 @@
         ],
         "caption": "El Departamento de Justicia de EE. UU. confiscó 48 dominios de un presunto esquema Ponzi cripto que cobraba comisiones de retiro de cerca del 20%.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#estafas #Ponzi #criptomonedas #seguridad #EEUU",
         "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-22-doj-cierra-48-dominios-esquema-ponzi.jpg"
-      },
-      {
-        "id": "2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-23T12:30:00.000Z",
-        "encolado": "2026-12-23T12:10:21.971Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica/07.jpg"
-        ],
-        "caption": "Bitcoin superó los USD 48.000 el martes, su nivel más alto desde el 13 de diciembre, mientras operadores lo vinculaban con notas de Anthropic sobre defensas cuánticas.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Bitcoin #criptomonedas #cuántica #precio",
-        "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica.jpg"
       }
     ],
     "publicados": [
@@ -195,6 +177,13 @@
         "mediaId": "18010617558009400",
         "publicadoEn": "2026-12-23T00:24:38.881Z",
         "historiaId": "18038632355919380"
+      },
+      {
+        "id": "2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica",
+        "fecha": "2026-12-23",
+        "mediaId": "18123747136777870",
+        "publicadoEn": "2026-12-23T19:33:47.006Z",
+        "historiaId": "18150640807595881"
       }
     ],
     "descartados": [
@@ -272,24 +261,6 @@
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-21-ecuador-reforma-stablecoins-pagos",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-21T21:20:00.000Z",
-        "encolado": "2026-12-22T20:23:32.536Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-21-ecuador-reforma-stablecoins-pagos/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-21-ecuador-reforma-stablecoins-pagos/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-21-ecuador-reforma-stablecoins-pagos/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-21-ecuador-reforma-stablecoins-pagos/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-21-ecuador-reforma-stablecoins-pagos/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-21-ecuador-reforma-stablecoins-pagos/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-21-ecuador-reforma-stablecoins-pagos/07.jpg"
-        ],
-        "caption": "Ecuador's National Assembly passed a financial reform that brings stablecoins into the payment system, with audited reserves and without replacing the dollar.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Ecuador #stablecoins #regulation #crypto #dollarization",
-        "historia": "https://uycryptonews.com/instagram/en/historias/2026-12-21-ecuador-reforma-stablecoins-pagos.jpg"
-      },
       {
         "id": "2026-12-22-doj-cierra-48-dominios-esquema-ponzi",
         "lang": "en",
@@ -536,29 +507,16 @@
         "id": "2026-12-21-colombia-congreso-regularizacion-cripto-5",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-22"
+      },
+      {
+        "id": "2026-12-21-ecuador-reforma-stablecoins-pagos",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-23"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-21-ecuador-reforma-stablecoins-pagos",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-21T21:20:00.000Z",
-        "encolado": "2026-12-22T20:23:32.542Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-21-ecuador-reforma-stablecoins-pagos/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-21-ecuador-reforma-stablecoins-pagos/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-21-ecuador-reforma-stablecoins-pagos/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-21-ecuador-reforma-stablecoins-pagos/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-21-ecuador-reforma-stablecoins-pagos/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-21-ecuador-reforma-stablecoins-pagos/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-21-ecuador-reforma-stablecoins-pagos/07.jpg"
-        ],
-        "caption": "A Assembleia Nacional do Equador aprovou uma reforma financeira que incorpora as stablecoins ao sistema de pagamentos, com reservas auditadas e sem substituir o dólar.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Equador #stablecoins #regulacao #criptomoedas #dolarizacao",
-        "historia": "https://uycryptonews.com/instagram/pt/historias/2026-12-21-ecuador-reforma-stablecoins-pagos.jpg"
-      },
       {
         "id": "2026-12-22-doj-cierra-48-dominios-esquema-ponzi",
         "lang": "pt",
@@ -805,6 +763,11 @@
         "id": "2026-12-21-colombia-congreso-regularizacion-cripto-5",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-22"
+      },
+      {
+        "id": "2026-12-21-ecuador-reforma-stablecoins-pagos",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-23"
       }
     ]
   }
