@@ -1,0 +1,38 @@
+{
+  "prioridad": 2,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Sanciones",
+      "titulo": "Récord de 73 sanciones a entidades cripto en 2026, según TRM Labs"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "EE. UU., Reino Unido y la UE sancionaron 73 entidades vinculadas a cripto en 2026, un 70% más que las 43 del año anterior."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Los flujos hacia sancionados cayeron 32%, a USD 59.900 millones. Las stablecoins fueron casi el 90% del total."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "73",
+      "pie": "Sanciones a entidades vinculadas a cripto en 2026, un récord."
+    },
+    {
+      "tipo": "importa",
+      "texto": "Quien ahorra en stablecoins o recibe remesas podría ver demoras si una plataforma que usa queda cerca de una sanción. También podría haber más controles de identidad en la región."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Si más exchanges restringen operaciones con plataformas sancionadas."
+    }
+  ],
+  "caption": "EE. UU., Reino Unido y la UE sancionaron un récord de 73 entidades vinculadas a cripto en 2026, según TRM Labs.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": [
+    "#sanciones",
+    "#stablecoins",
+    "#TRMLabs",
+    "#regulación"
+  ]
+}

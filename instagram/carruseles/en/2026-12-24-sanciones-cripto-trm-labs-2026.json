@@ -1,0 +1,38 @@
+{
+  "prioridad": 2,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Sanctions",
+      "titulo": "Record 73 sanctions on crypto-linked entities in 2026, TRM Labs says"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "The U.S., UK and EU sanctioned 73 crypto-linked entities in 2026, up 70% from 43 the year before."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Flows to sanctioned entities fell 32% to $59.9 billion. Stablecoins were nearly 90% of the total."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "73",
+      "pie": "Sanctions on crypto-linked entities in 2026, a record."
+    },
+    {
+      "tipo": "importa",
+      "texto": "People who save in stablecoins or receive remittances could face delays if a platform they use ends up near a sanction. More identity checks could also come to the region."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Whether more exchanges restrict transactions with sanctioned platforms."
+    }
+  ],
+  "caption": "The U.S., UK and EU sanctioned a record 73 crypto-linked entities in 2026, according to TRM Labs.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": [
+    "#sanctions",
+    "#stablecoins",
+    "#TRMLabs",
+    "#regulation"
+  ]
+}

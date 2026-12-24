@@ -1,0 +1,38 @@
+{
+  "prioridad": 2,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Tether",
+      "titulo": "Tether's USDT makes its first issuance on the Bitcoin network"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "UTEXO carried out the first mainnet issuance of USDT on Bitcoin. Its co-founder says the stablecoin \"needs to come back home\", where it started in 2014."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Approved institutions can use it now; deposits on Gate and other exchanges would arrive in about two weeks, and Lightning next year."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "2 weeks",
+      "pie": "Estimated wait for deposits and withdrawals on Gate and other exchanges."
+    },
+    {
+      "tipo": "importa",
+      "texto": "USDT is a common way to save in dollars and move remittances in Latin America. Lightning could mean cheaper, faster payments, but for now access would be institutional only."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Whether exchanges arrive within two weeks and when Lightning opens."
+    }
+  ],
+  "caption": "UTEXO carried out the first mainnet issuance of Tether's USDT on the Bitcoin network; for now only for approved institutions.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": [
+    "#USDT",
+    "#Tether",
+    "#stablecoins",
+    "#Bitcoin"
+  ]
+}
