@@ -2,24 +2,6 @@
   "uycryptonoticias": {
     "pendientes": [
       {
-        "id": "2026-12-24-usdt-red-bitcoin-utexo",
-        "lang": "es",
-        "prioridad": 2,
-        "fechaNota": "2026-12-24T12:30:00.000Z",
-        "encolado": "2026-12-24T12:13:41.051Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-24-usdt-red-bitcoin-utexo/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-24-usdt-red-bitcoin-utexo/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-24-usdt-red-bitcoin-utexo/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-24-usdt-red-bitcoin-utexo/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-24-usdt-red-bitcoin-utexo/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-24-usdt-red-bitcoin-utexo/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-24-usdt-red-bitcoin-utexo/07.jpg"
-        ],
-        "caption": "UTEXO realizó la primera emisión en mainnet del USDT de Tether sobre la red de Bitcoin; por ahora solo para instituciones aprobadas.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#USDT #Tether #stablecoins #Bitcoin",
-        "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-24-usdt-red-bitcoin-utexo.jpg"
-      },
-      {
         "id": "2026-12-24-sanciones-cripto-trm-labs-2026",
         "lang": "es",
         "prioridad": 2,
@@ -209,6 +191,13 @@
         "mediaId": "18149183863608191",
         "publicadoEn": "2026-12-23T23:51:37.133Z",
         "historiaId": "18423428896092969"
+      },
+      {
+        "id": "2026-12-24-usdt-red-bitcoin-utexo",
+        "fecha": "2026-12-24",
+        "mediaId": "17925840309467595",
+        "publicadoEn": "2026-12-24T19:30:15.817Z",
+        "historiaId": "18123166792806291"
       }
     ],
     "descartados": [
@@ -291,24 +280,6 @@
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-22-bitcoin-peor-trimestre-desde-2022",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-22T21:25:00.000Z",
-        "encolado": "2026-12-22T21:13:44.889Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-22-bitcoin-peor-trimestre-desde-2022/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-22-bitcoin-peor-trimestre-desde-2022/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-22-bitcoin-peor-trimestre-desde-2022/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-22-bitcoin-peor-trimestre-desde-2022/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-22-bitcoin-peor-trimestre-desde-2022/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-22-bitcoin-peor-trimestre-desde-2022/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-22-bitcoin-peor-trimestre-desde-2022/07.jpg"
-        ],
-        "caption": "Bitcoin is hovering near $45,000 and heading for its worst quarter since 2022, down about 46% since Oct. 1.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Bitcoin #crypto #BTC #markets #LatinAmerica",
-        "historia": "https://uycryptonews.com/instagram/en/historias/2026-12-22-bitcoin-peor-trimestre-desde-2022.jpg"
-      },
       {
         "id": "2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica",
         "lang": "en",
@@ -583,29 +554,16 @@
         "id": "2026-12-22-doj-cierra-48-dominios-esquema-ponzi",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-24"
+      },
+      {
+        "id": "2026-12-22-bitcoin-peor-trimestre-desde-2022",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-24"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-22-bitcoin-peor-trimestre-desde-2022",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-22T21:25:00.000Z",
-        "encolado": "2026-12-22T21:13:44.891Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-22-bitcoin-peor-trimestre-desde-2022/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-22-bitcoin-peor-trimestre-desde-2022/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-22-bitcoin-peor-trimestre-desde-2022/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-22-bitcoin-peor-trimestre-desde-2022/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-22-bitcoin-peor-trimestre-desde-2022/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-22-bitcoin-peor-trimestre-desde-2022/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-22-bitcoin-peor-trimestre-desde-2022/07.jpg"
-        ],
-        "caption": "O bitcoin gira perto de US$ 45 mil e caminha para o pior trimestre desde 2022, com queda de cerca de 46% desde 1º de outubro.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Bitcoin #criptomoedas #BTC #mercado #AmericaLatina",
-        "historia": "https://uycryptonews.com/instagram/pt/historias/2026-12-22-bitcoin-peor-trimestre-desde-2022.jpg"
-      },
       {
         "id": "2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica",
         "lang": "pt",
@@ -878,6 +836,11 @@
       },
       {
         "id": "2026-12-22-doj-cierra-48-dominios-esquema-ponzi",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-24"
+      },
+      {
+        "id": "2026-12-22-bitcoin-peor-trimestre-desde-2022",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-24"
       }
