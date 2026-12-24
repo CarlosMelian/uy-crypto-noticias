@@ -18,24 +18,6 @@
         ],
         "caption": "EE. UU., Reino Unido y la UE sancionaron un récord de 73 entidades vinculadas a cripto en 2026, según TRM Labs.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#sanciones #stablecoins #TRMLabs #regulación",
         "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-24-sanciones-cripto-trm-labs-2026.jpg"
-      },
-      {
-        "id": "2026-12-24-argentina-arca-cripto-2027",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-24T21:10:00.000Z",
-        "encolado": "2026-12-24T21:09:52.740Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-24-argentina-arca-cripto-2027/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-24-argentina-arca-cripto-2027/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-24-argentina-arca-cripto-2027/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-24-argentina-arca-cripto-2027/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-24-argentina-arca-cripto-2027/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-24-argentina-arca-cripto-2027/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-24-argentina-arca-cripto-2027/07.jpg"
-        ],
-        "caption": "Argentina incorporará criptoactivos a su intercambio automático de información fiscal desde 2027; la obligación recae en las entidades, no en cada usuario.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Argentina #ARCA #criptomonedas #impuestos",
-        "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-24-argentina-arca-cripto-2027.jpg"
       }
     ],
     "publicados": [
@@ -216,6 +198,13 @@
         "mediaId": "17925840309467595",
         "publicadoEn": "2026-12-24T19:30:15.817Z",
         "historiaId": "18123166792806291"
+      },
+      {
+        "id": "2026-12-24-argentina-arca-cripto-2027",
+        "fecha": "2026-12-24",
+        "mediaId": "18116846273192047",
+        "publicadoEn": "2026-12-24T23:45:44.409Z",
+        "historiaId": "18041198783905626"
       }
     ],
     "descartados": [
