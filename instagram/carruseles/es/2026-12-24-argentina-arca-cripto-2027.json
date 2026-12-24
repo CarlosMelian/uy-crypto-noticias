@@ -1,0 +1,38 @@
+{
+  "prioridad": 3,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Argentina",
+      "titulo": "Argentina sumará criptoactivos a su intercambio de información fiscal desde 2027"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "ARCA publicó la Resolución 5938/2026: bancos, proveedores de pago y plataformas cripto deberán identificar a sus clientes y reportar datos de cuentas."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "No se exige que cada usuario declare sus criptomonedas: la obligación recae en las entidades. Las wallets autocustodiadas figuran entre las exclusiones."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "10 años",
+      "pie": "Plazo en que las entidades deben conservar los registros de debida diligencia."
+    },
+    {
+      "tipo": "importa",
+      "texto": "Si usas un exchange con cuenta en Argentina, tus datos fiscales podrían llegar a ARCA a través de la plataforma, sin una declaración adicional por tus criptomonedas."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Cuándo ARCA habilita el nuevo padrón y cómo responden las plataformas."
+    }
+  ],
+  "caption": "Argentina incorporará criptoactivos a su intercambio automático de información fiscal desde 2027; la obligación recae en las entidades, no en cada usuario.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": [
+    "#Argentina",
+    "#ARCA",
+    "#criptomonedas",
+    "#impuestos"
+  ]
+}

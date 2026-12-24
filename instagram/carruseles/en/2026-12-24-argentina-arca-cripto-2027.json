@@ -1,0 +1,38 @@
+{
+  "prioridad": 3,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Argentina",
+      "titulo": "Argentina will add crypto assets to its tax information exchange from 2027"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "ARCA published Resolution 5938/2026: banks, payment providers and crypto platforms must identify clients and report account data."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Each user is not required to declare their crypto: the obligation falls on the entities. Self-custodied wallets are among the exclusions."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "10 years",
+      "pie": "How long entities must keep due diligence records."
+    },
+    {
+      "tipo": "importa",
+      "texto": "If you use an exchange with an account in Argentina, your tax data could reach ARCA through the platform, without a separate crypto declaration."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "When ARCA opens the new registry and how platforms respond."
+    }
+  ],
+  "caption": "Argentina will add crypto assets to its automatic tax information exchange from 2027; the obligation falls on entities, not on each user.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": [
+    "#Argentina",
+    "#ARCA",
+    "#crypto",
+    "#taxes"
+  ]
+}

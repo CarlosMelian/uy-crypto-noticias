@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "2026-12-24-argentina-arca-cripto-2027",
+    "titulo": "Argentina sumará criptoactivos a su intercambio de información fiscal desde 2027",
+    "texto": "🇦🇷 Argentina incorporará criptoactivos a su intercambio automático de información fiscal desde 2027. La obligación recae en bancos, proveedores de pago y plataformas cripto, no en cada usuario.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/regulacion/argentina-incorporara-criptomonedas-wallets-controles-fiscales/"
+    }
+  },
+  {
+    "id": "2026-12-24-genius-tesoro-regla-estatal",
+    "titulo": "EE. UU. define cuándo los estados podrán supervisar stablecoins bajo la ley Genius",
+    "texto": "🏛️ El Tesoro de EE. UU. publicó la regla que define cuándo un estado puede supervisar stablecoins bajo la ley Genius. Los emisores de hasta USD 10.000 millones podrán elegir la vía estatal.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/regulacion/ee-uu-finalmente-concreta-como-se-regularan-stablecoins/"
+    }
+  }
+]
