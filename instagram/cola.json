@@ -36,24 +36,6 @@
         ],
         "caption": "La UE, EE. UU. y Brasil fijaron en 2026 licencias y plazos para las empresas cripto. En Europa, más de 380 firmas ya tienen licencia MiCA.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#MiCA #regulación #criptomonedas #Brasil",
         "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-25-mica-plazos-2026-regulacion.jpg"
-      },
-      {
-        "id": "2026-12-25-coinbase-robo-error-depositos",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-25T21:30:00.000Z",
-        "encolado": "2026-12-25T21:11:39.373Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-25-coinbase-robo-error-depositos/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-25-coinbase-robo-error-depositos/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-25-coinbase-robo-error-depositos/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-25-coinbase-robo-error-depositos/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-25-coinbase-robo-error-depositos/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-25-coinbase-robo-error-depositos/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-25-coinbase-robo-error-depositos/07.jpg"
-        ],
-        "caption": "Coinbase confirmó un incidente por un error en el procesamiento de depósitos; analistas rastrean cerca de USD 80 millones.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Coinbase #seguridad #hackeo #criptomonedas #exchange",
-        "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-25-coinbase-robo-error-depositos.jpg"
       }
     ],
     "publicados": [
@@ -241,6 +223,13 @@
         "mediaId": "18116846273192047",
         "publicadoEn": "2026-12-24T23:45:44.409Z",
         "historiaId": "18041198783905626"
+      },
+      {
+        "id": "2026-12-25-coinbase-robo-error-depositos",
+        "fecha": "2026-12-25",
+        "mediaId": "18668532964041714",
+        "publicadoEn": "2026-12-25T23:33:34.062Z",
+        "historiaId": "18104227253103595"
       }
     ],
     "descartados": [
