@@ -288,24 +288,6 @@
   "uycryptonews": {
     "pendientes": [
       {
-        "id": "2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-23T12:30:00.000Z",
-        "encolado": "2026-12-23T12:10:21.973Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica/07.jpg"
-        ],
-        "caption": "Bitcoin cleared $48,000 on Tuesday, its highest level since Dec. 13, as traders pointed to Anthropic notes on quantum defenses.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Bitcoin #crypto #quantum #LatinAmerica",
-        "historia": "https://uycryptonews.com/instagram/en/historias/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica.jpg"
-      },
-      {
         "id": "2026-12-23-binance-falla-p2p-venezuela",
         "lang": "en",
         "prioridad": 3,
@@ -584,29 +566,16 @@
         "id": "2026-12-22-bitcoin-peor-trimestre-desde-2022",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-24"
+      },
+      {
+        "id": "2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-25"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-23T12:30:00.000Z",
-        "encolado": "2026-12-23T12:10:21.974Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica/07.jpg"
-        ],
-        "caption": "O bitcoin superou US$ 48 mil na terça, o maior nível desde 13 de dezembro, enquanto operadores apontavam notas da Anthropic sobre defesas quânticas.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Bitcoin #cripto #quântica #preço",
-        "historia": "https://uycryptonews.com/instagram/pt/historias/2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica.jpg"
-      },
       {
         "id": "2026-12-23-binance-falla-p2p-venezuela",
         "lang": "pt",
@@ -886,6 +855,11 @@
         "id": "2026-12-22-bitcoin-peor-trimestre-desde-2022",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-24"
+      },
+      {
+        "id": "2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-25"
       }
     ]
   }
