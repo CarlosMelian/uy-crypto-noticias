@@ -1,0 +1,38 @@
+{
+  "prioridad": 2,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Regulation",
+      "titulo": "2026 ends with crypto regulation set in deadlines: MiCA, the US and Brazil"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "The EU, the US and Brazil put licenses, tax rules and authorization deadlines in place for crypto firms in 2026."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "On July 1 the MiCA transition ended: since then only firms with formal authorization or an EU passport can serve European clients."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "380+",
+      "pie": "Firms that obtained a MiCA license in 2026, versus about 1,300 operators registered under national regimes."
+    },
+    {
+      "tipo": "importa",
+      "texto": "Mandatory licensing could change which platforms serve which customers in the region, and US stablecoin rules could be felt in savings and remittances."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "The 2027 deadlines in the US and Brazil, and Spain's pending measures."
+    }
+  ],
+  "caption": "The EU, the US and Brazil set licenses and deadlines for crypto firms in 2026. In Europe, more than 380 firms now hold a MiCA license.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": [
+    "#MiCA",
+    "#cryptoregulation",
+    "#crypto",
+    "#Brazil"
+  ]
+}
