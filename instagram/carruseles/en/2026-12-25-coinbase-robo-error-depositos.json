@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Coinbase", "titulo": "Coinbase confirms a deposit-processing bug incident; analysts trace about $80 million" },
+    { "tipo": "pasó", "texto": "Coinbase confirmed a security incident that let third parties take corporate funds through a deposit-processing error." },
+    { "tipo": "pasó", "texto": "The company says no private keys were stolen and customer wallets were not accessed. It says the flaw has been fixed." },
+    { "tipo": "dato", "cifra": "$85.6M", "pie": "Withdrawals Lookonchain spotted across about 40 addresses, mainly in USDC and cbBTC." },
+    { "tipo": "importa", "texto": "People in Latin America who keep dollar savings on an exchange might note that risk also lies in a platform's internal logic, not only in stolen keys." },
+    { "tipo": "mirar", "texto": "Whether Coinbase publishes a technical report, confirms the real loss and recovers funds already converted to ETH and DAI." }
+  ],
+  "caption": "Coinbase confirmed an incident tied to a deposit-processing bug; analysts trace about $80 million.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Coinbase", "#cryptosecurity", "#hack", "#crypto", "#exchange"]
+}

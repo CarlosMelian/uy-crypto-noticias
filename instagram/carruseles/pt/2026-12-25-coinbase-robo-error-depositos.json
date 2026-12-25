@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Coinbase", "titulo": "Coinbase confirma incidente por erro em depósitos; analistas rastreiam cerca de US$ 80 milhões" },
+    { "tipo": "pasó", "texto": "A Coinbase confirmou um incidente de segurança que permitiu a terceiros retirar fundos corporativos por um erro no processamento de depósitos." },
+    { "tipo": "pasó", "texto": "Segundo a empresa, não houve roubo de chaves privadas nem acesso às carteiras dos clientes. Ela diz que a falha foi corrigida." },
+    { "tipo": "dato", "cifra": "US$ 85,6 mi", "pie": "Retiradas que a Lookonchain detectou em cerca de 40 endereços, principalmente em USDC e cbBTC." },
+    { "tipo": "importa", "texto": "Quem guarda poupança em dólares digitais numa corretora poderia lembrar que o risco também está na lógica interna da plataforma, não só em chaves roubadas." },
+    { "tipo": "mirar", "texto": "Se a Coinbase publica um relatório técnico, confirma a perda real e recupera fundos já convertidos em ETH e DAI." }
+  ],
+  "caption": "A Coinbase confirmou um incidente por erro no processamento de depósitos; analistas rastreiam cerca de US$ 80 milhões.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#Coinbase", "#segurança", "#hacker", "#criptomoedas", "#corretora"]
+}

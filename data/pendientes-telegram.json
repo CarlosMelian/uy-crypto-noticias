@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "2026-12-25-coinbase-robo-error-depositos",
+    "titulo": "Coinbase confirma un incidente por un error de depósitos; analistas rastrean unos USD 80 millones",
+    "texto": "🚨 Coinbase confirmó un incidente de seguridad: un error en el procesamiento de depósitos permitió a terceros llevarse fondos corporativos. Analistas on-chain rastrean cerca de USD 80 millones. La empresa dice que el fallo ya se corrigió y que los fondos de clientes no fueron afectados.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/seguridad-bitcoin/coinbase-sufre-robo-mas-usd-80-millones-error-plataforma/"
+    }
+  },
+  {
+    "id": "2026-12-25-lido-launchnodes-validadores",
+    "titulo": "Lido retira los validadores de Launchnodes tras una brecha y prevé hasta 20 días de espera",
+    "texto": "🔐 Lido empezó a retirar todos los validadores de Launchnodes tras una brecha en la infraestructura de esa empresa. No hay señales de acceso a las claves y quienes tienen stETH no deben hacer nada. El traslado de la mayor parte del ETH podría tardar unos 20 días.",
+    "fuente": {
+      "nombre": "DiarioBitcoin",
+      "url": "https://www.diariobitcoin.com/criptomonedas/lido-inicia-la-salida-de-validadores-de-launchnodes-y-preve-hasta-20-dias-de-espera/"
+    }
+  }
+]
