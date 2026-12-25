@@ -306,24 +306,6 @@
   "uycryptonews": {
     "pendientes": [
       {
-        "id": "2026-12-23-binance-falla-p2p-venezuela",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-23T21:10:00.000Z",
-        "encolado": "2026-12-23T21:10:52.247Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-23-binance-falla-p2p-venezuela/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-23-binance-falla-p2p-venezuela/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-23-binance-falla-p2p-venezuela/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-23-binance-falla-p2p-venezuela/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-23-binance-falla-p2p-venezuela/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-23-binance-falla-p2p-venezuela/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-23-binance-falla-p2p-venezuela/07.jpg"
-        ],
-        "caption": "Binance acknowledged a failure in its P2P functions as users, mostly in Venezuela, report blocked withdrawals and Binance Pay problems.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Binance #Venezuela #P2P #crypto",
-        "historia": "https://uycryptonews.com/instagram/en/historias/2026-12-23-binance-falla-p2p-venezuela.jpg"
-      },
-      {
         "id": "2026-12-24-usdt-red-bitcoin-utexo",
         "lang": "en",
         "prioridad": 2,
@@ -607,29 +589,16 @@
         "id": "2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-25"
+      },
+      {
+        "id": "2026-12-23-binance-falla-p2p-venezuela",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-25"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-23-binance-falla-p2p-venezuela",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-23T21:10:00.000Z",
-        "encolado": "2026-12-23T21:10:52.248Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-23-binance-falla-p2p-venezuela/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-23-binance-falla-p2p-venezuela/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-23-binance-falla-p2p-venezuela/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-23-binance-falla-p2p-venezuela/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-23-binance-falla-p2p-venezuela/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-23-binance-falla-p2p-venezuela/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-23-binance-falla-p2p-venezuela/07.jpg"
-        ],
-        "caption": "A Binance reconheceu uma falha nas funções de P2P enquanto usuários, sobretudo da Venezuela, relatam bloqueios em saques e no Binance Pay.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Binance #Venezuela #P2P #cripto",
-        "historia": "https://uycryptonews.com/instagram/pt/historias/2026-12-23-binance-falla-p2p-venezuela.jpg"
-      },
       {
         "id": "2026-12-24-usdt-red-bitcoin-utexo",
         "lang": "pt",
@@ -912,6 +881,11 @@
       },
       {
         "id": "2026-12-23-bitcoin-rebota-48000-notas-anthropic-cuantica",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-25"
+      },
+      {
+        "id": "2026-12-23-binance-falla-p2p-venezuela",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-25"
       }
