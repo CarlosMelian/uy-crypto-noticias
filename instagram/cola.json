@@ -2,24 +2,6 @@
   "uycryptonoticias": {
     "pendientes": [
       {
-        "id": "2026-12-24-sanciones-cripto-trm-labs-2026",
-        "lang": "es",
-        "prioridad": 2,
-        "fechaNota": "2026-12-24T12:30:00.000Z",
-        "encolado": "2026-12-24T12:13:41.126Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-24-sanciones-cripto-trm-labs-2026/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-24-sanciones-cripto-trm-labs-2026/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-24-sanciones-cripto-trm-labs-2026/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-24-sanciones-cripto-trm-labs-2026/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-24-sanciones-cripto-trm-labs-2026/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-24-sanciones-cripto-trm-labs-2026/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-24-sanciones-cripto-trm-labs-2026/07.jpg"
-        ],
-        "caption": "EE. UU., Reino Unido y la UE sancionaron un récord de 73 entidades vinculadas a cripto en 2026, según TRM Labs.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#sanciones #stablecoins #TRMLabs #regulación",
-        "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-24-sanciones-cripto-trm-labs-2026.jpg"
-      },
-      {
         "id": "2026-12-25-mica-plazos-2026-regulacion",
         "lang": "es",
         "prioridad": 2,
@@ -307,47 +289,16 @@
         "id": "2026-12-22-doj-cierra-48-dominios-esquema-ponzi",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-24"
+      },
+      {
+        "id": "2026-12-24-sanciones-cripto-trm-labs-2026",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-26"
       }
     ]
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-24-usdt-red-bitcoin-utexo",
-        "lang": "en",
-        "prioridad": 2,
-        "fechaNota": "2026-12-24T12:30:00.000Z",
-        "encolado": "2026-12-24T12:13:41.054Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-24-usdt-red-bitcoin-utexo/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-24-usdt-red-bitcoin-utexo/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-24-usdt-red-bitcoin-utexo/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-24-usdt-red-bitcoin-utexo/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-24-usdt-red-bitcoin-utexo/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-24-usdt-red-bitcoin-utexo/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-24-usdt-red-bitcoin-utexo/07.jpg"
-        ],
-        "caption": "UTEXO carried out the first mainnet issuance of Tether's USDT on the Bitcoin network; for now only for approved institutions.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#USDT #Tether #stablecoins #Bitcoin",
-        "historia": "https://uycryptonews.com/instagram/en/historias/2026-12-24-usdt-red-bitcoin-utexo.jpg"
-      },
-      {
-        "id": "2026-12-24-sanciones-cripto-trm-labs-2026",
-        "lang": "en",
-        "prioridad": 2,
-        "fechaNota": "2026-12-24T12:30:00.000Z",
-        "encolado": "2026-12-24T12:13:41.129Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-24-sanciones-cripto-trm-labs-2026/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-24-sanciones-cripto-trm-labs-2026/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-24-sanciones-cripto-trm-labs-2026/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-24-sanciones-cripto-trm-labs-2026/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-24-sanciones-cripto-trm-labs-2026/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-24-sanciones-cripto-trm-labs-2026/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-24-sanciones-cripto-trm-labs-2026/07.jpg"
-        ],
-        "caption": "The U.S., UK and EU sanctioned a record 73 crypto-linked entities in 2026, according to TRM Labs.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#sanctions #stablecoins #TRMLabs #regulation",
-        "historia": "https://uycryptonews.com/instagram/en/historias/2026-12-24-sanciones-cripto-trm-labs-2026.jpg"
-      },
       {
         "id": "2026-12-24-argentina-arca-cripto-2027",
         "lang": "en",
@@ -619,47 +570,21 @@
         "id": "2026-12-23-binance-falla-p2p-venezuela",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-25"
+      },
+      {
+        "id": "2026-12-24-usdt-red-bitcoin-utexo",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-26"
+      },
+      {
+        "id": "2026-12-24-sanciones-cripto-trm-labs-2026",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-26"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-24-usdt-red-bitcoin-utexo",
-        "lang": "pt",
-        "prioridad": 2,
-        "fechaNota": "2026-12-24T12:30:00.000Z",
-        "encolado": "2026-12-24T12:13:41.055Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-24-usdt-red-bitcoin-utexo/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-24-usdt-red-bitcoin-utexo/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-24-usdt-red-bitcoin-utexo/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-24-usdt-red-bitcoin-utexo/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-24-usdt-red-bitcoin-utexo/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-24-usdt-red-bitcoin-utexo/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-24-usdt-red-bitcoin-utexo/07.jpg"
-        ],
-        "caption": "A UTEXO fez a primeira emissão em mainnet do USDT da Tether sobre a rede do Bitcoin; por ora só para instituições aprovadas.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#USDT #Tether #stablecoins #Bitcoin",
-        "historia": "https://uycryptonews.com/instagram/pt/historias/2026-12-24-usdt-red-bitcoin-utexo.jpg"
-      },
-      {
-        "id": "2026-12-24-sanciones-cripto-trm-labs-2026",
-        "lang": "pt",
-        "prioridad": 2,
-        "fechaNota": "2026-12-24T12:30:00.000Z",
-        "encolado": "2026-12-24T12:13:41.130Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-24-sanciones-cripto-trm-labs-2026/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-24-sanciones-cripto-trm-labs-2026/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-24-sanciones-cripto-trm-labs-2026/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-24-sanciones-cripto-trm-labs-2026/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-24-sanciones-cripto-trm-labs-2026/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-24-sanciones-cripto-trm-labs-2026/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-24-sanciones-cripto-trm-labs-2026/07.jpg"
-        ],
-        "caption": "EUA, Reino Unido e UE sancionaram um recorde de 73 entidades ligadas a cripto em 2026, segundo a TRM Labs.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#sanções #stablecoins #TRMLabs #regulação",
-        "historia": "https://uycryptonews.com/instagram/pt/historias/2026-12-24-sanciones-cripto-trm-labs-2026.jpg"
-      },
       {
         "id": "2026-12-24-argentina-arca-cripto-2027",
         "lang": "pt",
@@ -931,6 +856,16 @@
         "id": "2026-12-23-binance-falla-p2p-venezuela",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-25"
+      },
+      {
+        "id": "2026-12-24-usdt-red-bitcoin-utexo",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-26"
+      },
+      {
+        "id": "2026-12-24-sanciones-cripto-trm-labs-2026",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-26"
       }
     ]
   }
