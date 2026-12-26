@@ -1,0 +1,38 @@
+{
+  "prioridad": 3,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Colombia",
+      "titulo": "Colombia sanciona la Ley 2646: pago único del 5% para regularizar cripto"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "El presidente sancionó el 24 de diciembre la ley que permite regularizar criptomonedas y otros activos digitales no declarados antes."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Se paga un 5% único sobre el valor de mercado de los activos, no sobre las ganancias, hasta el 30 de junio de 2027."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "5%",
+      "pie": "Pago único sobre el valor de mercado de los activos omitidos."
+    },
+    {
+      "tipo": "importa",
+      "texto": "Quien compró cripto y nunca la declaró podría ver aquí una salida con costo conocido. La DIAN no puede pedir claves privadas."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Falta que la DIAN publique el formulario y las reglas técnicas."
+    }
+  ],
+  "caption": "Colombia sancionó la Ley 2646: un pago único del 5% sobre el valor de mercado permite regularizar cripto no declarada hasta el 30 de junio de 2027.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": [
+    "#Colombia",
+    "#criptomonedas",
+    "#DIAN",
+    "#impuestos"
+  ]
+}

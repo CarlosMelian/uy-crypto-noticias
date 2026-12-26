@@ -1,0 +1,38 @@
+{
+  "prioridad": 3,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Colombia",
+      "titulo": "Colombia signs Law 2646: a one-time 5% payment to regularize crypto"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "The president signed the law on December 24, allowing holders to regularize cryptocurrencies and other digital assets not declared before."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "The payment is a one-time 5% of the assets' market value, not of the gains, available until June 30, 2027."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "5%",
+      "pie": "One-time payment on the market value of omitted assets."
+    },
+    {
+      "tipo": "importa",
+      "texto": "Someone who bought crypto and never declared it could see a way out at a known cost. The DIAN cannot demand private keys."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Watch for the DIAN to publish the form and technical rules."
+    }
+  ],
+  "caption": "Colombia signed Law 2646: a one-time 5% payment on market value lets holders regularize undeclared crypto until June 30, 2027.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": [
+    "#Colombia",
+    "#crypto",
+    "#taxes",
+    "#LatAm"
+  ]
+}
