@@ -1,25 +1,6 @@
 {
   "uycryptonoticias": {
-    "pendientes": [
-      {
-        "id": "2026-12-25-mica-plazos-2026-regulacion",
-        "lang": "es",
-        "prioridad": 2,
-        "fechaNota": "2026-12-25T12:20:00.000Z",
-        "encolado": "2026-12-25T12:15:55.260Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-25-mica-plazos-2026-regulacion/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-25-mica-plazos-2026-regulacion/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-25-mica-plazos-2026-regulacion/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-25-mica-plazos-2026-regulacion/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-25-mica-plazos-2026-regulacion/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-25-mica-plazos-2026-regulacion/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-25-mica-plazos-2026-regulacion/07.jpg"
-        ],
-        "caption": "La UE, EE. UU. y Brasil fijaron en 2026 licencias y plazos para las empresas cripto. En Europa, más de 380 firmas ya tienen licencia MiCA.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#MiCA #regulación #criptomonedas #Brasil",
-        "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-25-mica-plazos-2026-regulacion.jpg"
-      }
-    ],
+    "pendientes": [],
     "publicados": [
       {
         "id": "2026-12-03-bitcoin-cae-alerta-nsa-criptografia-cuantica",
@@ -212,6 +193,13 @@
         "mediaId": "18668532964041714",
         "publicadoEn": "2026-12-25T23:33:34.062Z",
         "historiaId": "18104227253103595"
+      },
+      {
+        "id": "2026-12-25-mica-plazos-2026-regulacion",
+        "fecha": "2026-12-26",
+        "mediaId": "18198329284414605",
+        "publicadoEn": "2026-12-26T18:01:18.544Z",
+        "historiaId": "18487012675190796"
       }
     ],
     "descartados": [
@@ -299,24 +287,6 @@
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-24-argentina-arca-cripto-2027",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-24T21:10:00.000Z",
-        "encolado": "2026-12-24T21:09:52.742Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-24-argentina-arca-cripto-2027/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-24-argentina-arca-cripto-2027/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-24-argentina-arca-cripto-2027/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-24-argentina-arca-cripto-2027/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-24-argentina-arca-cripto-2027/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-24-argentina-arca-cripto-2027/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-24-argentina-arca-cripto-2027/07.jpg"
-        ],
-        "caption": "Argentina will add crypto assets to its automatic tax information exchange from 2027; the obligation falls on entities, not on each user.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Argentina #ARCA #crypto #taxes",
-        "historia": "https://uycryptonews.com/instagram/en/historias/2026-12-24-argentina-arca-cripto-2027.jpg"
-      },
       {
         "id": "2026-12-25-mica-plazos-2026-regulacion",
         "lang": "en",
@@ -580,29 +550,16 @@
         "id": "2026-12-24-sanciones-cripto-trm-labs-2026",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-26"
+      },
+      {
+        "id": "2026-12-24-argentina-arca-cripto-2027",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-26"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-24-argentina-arca-cripto-2027",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-24T21:10:00.000Z",
-        "encolado": "2026-12-24T21:09:52.743Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-24-argentina-arca-cripto-2027/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-24-argentina-arca-cripto-2027/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-24-argentina-arca-cripto-2027/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-24-argentina-arca-cripto-2027/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-24-argentina-arca-cripto-2027/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-24-argentina-arca-cripto-2027/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-24-argentina-arca-cripto-2027/07.jpg"
-        ],
-        "caption": "A Argentina vai incluir criptoativos na troca automática de informações fiscais a partir de 2027; a obrigação recai sobre as entidades, não sobre cada usuário.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Argentina #ARCA #criptomoedas #impostos",
-        "historia": "https://uycryptonews.com/instagram/pt/historias/2026-12-24-argentina-arca-cripto-2027.jpg"
-      },
       {
         "id": "2026-12-25-mica-plazos-2026-regulacion",
         "lang": "pt",
@@ -864,6 +821,11 @@
       },
       {
         "id": "2026-12-24-sanciones-cripto-trm-labs-2026",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-26"
+      },
+      {
+        "id": "2026-12-24-argentina-arca-cripto-2027",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-26"
       }
