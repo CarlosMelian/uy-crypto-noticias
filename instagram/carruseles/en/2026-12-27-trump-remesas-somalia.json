@@ -1,0 +1,34 @@
+{
+  "prioridad": 3,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Remittances",
+      "titulo": "Trump says he will ban U.S. remittances to Somalia, with no details"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Trump said he will soon issue an executive order banning remittances from the United States to Somalia."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "He claimed part of the money reaches criminals and terrorists. According to Reuters, he gave no evidence. No date or scope was given."
+    },
+    {
+      "tipo": "importa",
+      "texto": "In a region where remittances support millions of households, it could signal that oversight of these transfers may tighten by political decision. The announcement refers only to Somalia."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Whether Trump signs the order and which transfers it covers."
+    }
+  ],
+  "caption": "Trump said he will ban remittances from the U.S. to Somalia by executive order. It is not in force yet and he gave no details.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": [
+    "#remittances",
+    "#Trump",
+    "#USA",
+    "#crypto",
+    "#Somalia"
+  ]
+}

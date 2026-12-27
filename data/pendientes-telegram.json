@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "2026-12-27-trump-remesas-somalia",
+    "titulo": "Trump anuncia que prohibirá las remesas desde EE. UU. a Somalia, sin dar detalles",
+    "texto": "💸 Trump anunció que prohibirá por orden ejecutiva las remesas desde EE. UU. hacia Somalia, alegando que parte del dinero llega a criminales y terroristas. Según Reuters, no presentó pruebas. No dio fecha ni alcance: por ahora es solo un anuncio.",
+    "fuente": {
+      "nombre": "DiarioBitcoin",
+      "url": "https://www.diariobitcoin.com/estados-unidos/trump-anuncia-una-futura-prohibicion-de-remesas-de-ee-uu-a-somalia/"
+    }
+  },
+  {
+    "id": "2026-12-27-debank-error-mensajes-hi",
+    "titulo": "Un error de DeBank envió mensajes «hi» y vació saldos de 1.511 direcciones",
+    "texto": "⚠️ DeBank reconoció un error en su chat «Hi» que sacó USD 21.128 de los saldos L2 de 1.511 direcciones. Dice que reembolsó a todos y que los retiros volvieron a la normalidad, pero no explicó la causa.",
+    "fuente": {
+      "nombre": "DiarioBitcoin",
+      "url": "https://www.diariobitcoin.com/seguridad/un-error-de-debank-envio-mensajes-hi-y-vacio-saldos-de-ethereum/"
+    }
+  },
+  {
+    "id": "2026-12-27-el-salvador-carf-intercambio-fiscal",
+    "titulo": "El Salvador sigue sin comprometerse con el intercambio fiscal de criptoactivos de la OCDE",
+    "texto": "🇸🇻 El Salvador sigue sin comprometerse con el CARF, el marco de la OCDE para que los países intercambien datos fiscales de criptoactivos. Está junto a Georgia e India entre las jurisdicciones sin compromiso formal. EE. UU. figura con inicio en 2029.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/regulacion/salvador-estados-unidos-aun-no-ponen-marcha-intercambio/"
+    }
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "prioridad": 3,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Remesas",
+      "titulo": "Trump anuncia que prohibirá las remesas de EE. UU. a Somalia, sin dar detalles"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Trump dijo que pronto emitirá una orden ejecutiva para prohibir las remesas desde Estados Unidos hacia Somalia."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Alegó que parte del dinero llega a criminales y terroristas. Según Reuters, no presentó pruebas. No dio fecha ni alcance."
+    },
+    {
+      "tipo": "importa",
+      "texto": "Para una región donde las remesas sostienen a millones de hogares, podría ser una señal de que el control sobre estos envíos se endurezca por decisión política. El anuncio se refiere solo a Somalia."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Si Trump firma la orden y qué transferencias alcanza."
+    }
+  ],
+  "caption": "Trump anunció que prohibirá por orden ejecutiva las remesas desde EE. UU. a Somalia. Aún no está vigente y no dio detalles.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": [
+    "#remesas",
+    "#Trump",
+    "#EEUU",
+    "#criptomonedas",
+    "#Somalia"
+  ]
+}

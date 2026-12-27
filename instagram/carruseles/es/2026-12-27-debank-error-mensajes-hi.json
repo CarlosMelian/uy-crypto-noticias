@@ -1,0 +1,39 @@
+{
+  "prioridad": 2,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "DeBank",
+      "titulo": "Un error de DeBank envió mensajes «hi» y vació saldos de 1.511 direcciones"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "DeBank atribuyó a un error de su chat «Hi» el envío inesperado de fondos desde saldos L2."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Según la empresa, fueron USD 21.128 en 1.511 direcciones, y todas las personas afectadas fueron reembolsadas."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "US$ 21.128",
+      "pie": "Monto involucrado en 1.511 direcciones, según DeBank."
+    },
+    {
+      "tipo": "importa",
+      "texto": "Un error de aplicación también puede mover fondos sin que el usuario lo ordene. Quien deja saldos en servicios de terceros podría revisar su historial con regularidad."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Falta que DeBank explique qué falló y si la protección con contraseña sigue vigente."
+    }
+  ],
+  "caption": "DeBank reconoció un error que sacó USD 21.128 de saldos L2 en 1.511 direcciones. Dice que reembolsó a todos, pero no explicó la causa.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": [
+    "#DeBank",
+    "#seguridad",
+    "#Ethereum",
+    "#wallets",
+    "#cripto"
+  ]
+}

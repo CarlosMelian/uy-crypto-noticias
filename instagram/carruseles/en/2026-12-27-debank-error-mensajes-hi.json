@@ -1,0 +1,39 @@
+{
+  "prioridad": 2,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "DeBank",
+      "titulo": "A DeBank bug sent \"hi\" messages and drained balances at 1,511 addresses"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "DeBank blamed a bug in its \"Hi\" chat for the unexpected sending of funds from L2 balances."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "According to the company, it was $21,128 across 1,511 addresses, and everyone affected was refunded."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "$21,128",
+      "pie": "Amount involved across 1,511 addresses, according to DeBank."
+    },
+    {
+      "tipo": "importa",
+      "texto": "An app bug can also move funds without the user's order. People who keep balances in third-party services might check their history regularly."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "DeBank still has to explain what failed and whether password protection is still in place."
+    }
+  ],
+  "caption": "DeBank acknowledged a bug that took $21,128 from L2 balances at 1,511 addresses. It says everyone was refunded but has not explained the cause.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": [
+    "#DeBank",
+    "#security",
+    "#Ethereum",
+    "#wallets",
+    "#crypto"
+  ]
+}

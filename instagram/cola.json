@@ -1,6 +1,42 @@
 {
   "uycryptonoticias": {
-    "pendientes": [],
+    "pendientes": [
+      {
+        "id": "2026-12-27-trump-remesas-somalia",
+        "lang": "es",
+        "prioridad": 3,
+        "fechaNota": "2026-12-27T21:20:00.000Z",
+        "encolado": "2026-12-27T21:14:53.624Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/es/2026-12-27-trump-remesas-somalia/01.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-27-trump-remesas-somalia/02.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-27-trump-remesas-somalia/03.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-27-trump-remesas-somalia/04.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-27-trump-remesas-somalia/05.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-27-trump-remesas-somalia/06.jpg"
+        ],
+        "caption": "Trump anunció que prohibirá por orden ejecutiva las remesas desde EE. UU. a Somalia. Aún no está vigente y no dio detalles.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#remesas #Trump #EEUU #criptomonedas #Somalia",
+        "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-27-trump-remesas-somalia.jpg"
+      },
+      {
+        "id": "2026-12-27-debank-error-mensajes-hi",
+        "lang": "es",
+        "prioridad": 2,
+        "fechaNota": "2026-12-27T21:20:00.000Z",
+        "encolado": "2026-12-27T21:15:00.467Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/es/2026-12-27-debank-error-mensajes-hi/01.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-27-debank-error-mensajes-hi/02.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-27-debank-error-mensajes-hi/03.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-27-debank-error-mensajes-hi/04.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-27-debank-error-mensajes-hi/05.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-27-debank-error-mensajes-hi/06.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-27-debank-error-mensajes-hi/07.jpg"
+        ],
+        "caption": "DeBank reconoció un error que sacó USD 21.128 de saldos L2 en 1.511 direcciones. Dice que reembolsó a todos, pero no explicó la causa.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#DeBank #seguridad #Ethereum #wallets #cripto",
+        "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-27-debank-error-mensajes-hi.jpg"
+      }
+    ],
     "publicados": [
       {
         "id": "2026-12-03-bitcoin-cae-alerta-nsa-criptografia-cuantica",
@@ -336,6 +372,41 @@
         ],
         "caption": "Thefts from crypto exchanges and services top $8.96 billion in 2026, more than triple 2025, according to Chainalysis.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Chainalysis #cryptohacks #exchanges #crypto",
         "historia": "https://uycryptonews.com/instagram/en/historias/2026-12-26-chainalysis-robos-exchanges-2026.jpg"
+      },
+      {
+        "id": "2026-12-27-trump-remesas-somalia",
+        "lang": "en",
+        "prioridad": 3,
+        "fechaNota": "2026-12-27T21:20:00.000Z",
+        "encolado": "2026-12-27T21:14:53.626Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/en/2026-12-27-trump-remesas-somalia/01.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-27-trump-remesas-somalia/02.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-27-trump-remesas-somalia/03.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-27-trump-remesas-somalia/04.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-27-trump-remesas-somalia/05.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-27-trump-remesas-somalia/06.jpg"
+        ],
+        "caption": "Trump said he will ban remittances from the U.S. to Somalia by executive order. It is not in force yet and he gave no details.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#remittances #Trump #USA #crypto #Somalia",
+        "historia": "https://uycryptonews.com/instagram/en/historias/2026-12-27-trump-remesas-somalia.jpg"
+      },
+      {
+        "id": "2026-12-27-debank-error-mensajes-hi",
+        "lang": "en",
+        "prioridad": 2,
+        "fechaNota": "2026-12-27T21:20:00.000Z",
+        "encolado": "2026-12-27T21:15:00.469Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/en/2026-12-27-debank-error-mensajes-hi/01.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-27-debank-error-mensajes-hi/02.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-27-debank-error-mensajes-hi/03.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-27-debank-error-mensajes-hi/04.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-27-debank-error-mensajes-hi/05.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-27-debank-error-mensajes-hi/06.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-27-debank-error-mensajes-hi/07.jpg"
+        ],
+        "caption": "DeBank acknowledged a bug that took $21,128 from L2 balances at 1,511 addresses. It says everyone was refunded but has not explained the cause.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#DeBank #security #Ethereum #wallets #crypto",
+        "historia": "https://uycryptonews.com/instagram/en/historias/2026-12-27-debank-error-mensajes-hi.jpg"
       }
     ],
     "publicados": [],
@@ -619,6 +690,41 @@
         ],
         "caption": "Os roubos a corretoras e serviços cripto passam de US$ 8,96 bilhões em 2026, mais que o triplo de 2025, segundo a Chainalysis.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Chainalysis #hacks #corretoras #criptomoedas",
         "historia": "https://uycryptonews.com/instagram/pt/historias/2026-12-26-chainalysis-robos-exchanges-2026.jpg"
+      },
+      {
+        "id": "2026-12-27-trump-remesas-somalia",
+        "lang": "pt",
+        "prioridad": 3,
+        "fechaNota": "2026-12-27T21:20:00.000Z",
+        "encolado": "2026-12-27T21:14:53.627Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/pt/2026-12-27-trump-remesas-somalia/01.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-27-trump-remesas-somalia/02.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-27-trump-remesas-somalia/03.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-27-trump-remesas-somalia/04.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-27-trump-remesas-somalia/05.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-27-trump-remesas-somalia/06.jpg"
+        ],
+        "caption": "Trump anunciou que vai proibir remessas dos EUA para a Somália por ordem executiva. Ainda não está em vigor e ele não deu detalhes.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#remessas #Trump #EUA #cripto #Somalia",
+        "historia": "https://uycryptonews.com/instagram/pt/historias/2026-12-27-trump-remesas-somalia.jpg"
+      },
+      {
+        "id": "2026-12-27-debank-error-mensajes-hi",
+        "lang": "pt",
+        "prioridad": 2,
+        "fechaNota": "2026-12-27T21:20:00.000Z",
+        "encolado": "2026-12-27T21:15:00.469Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/pt/2026-12-27-debank-error-mensajes-hi/01.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-27-debank-error-mensajes-hi/02.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-27-debank-error-mensajes-hi/03.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-27-debank-error-mensajes-hi/04.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-27-debank-error-mensajes-hi/05.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-27-debank-error-mensajes-hi/06.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-27-debank-error-mensajes-hi/07.jpg"
+        ],
+        "caption": "A DeBank reconheceu um erro que tirou US$ 21.128 de saldos L2 em 1.511 endereços. Diz que reembolsou todos, mas não explicou a causa.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#DeBank #seguranca #Ethereum #carteiras #cripto",
+        "historia": "https://uycryptonews.com/instagram/pt/historias/2026-12-27-debank-error-mensajes-hi.jpg"
       }
     ],
     "publicados": [],
