@@ -1,25 +1,6 @@
 {
   "uycryptonoticias": {
-    "pendientes": [
-      {
-        "id": "2026-12-26-chainalysis-robos-exchanges-2026",
-        "lang": "es",
-        "prioridad": 2,
-        "fechaNota": "2026-12-26T21:30:00.000Z",
-        "encolado": "2026-12-27T12:12:32.227Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-26-chainalysis-robos-exchanges-2026/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-26-chainalysis-robos-exchanges-2026/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-26-chainalysis-robos-exchanges-2026/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-26-chainalysis-robos-exchanges-2026/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-26-chainalysis-robos-exchanges-2026/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-26-chainalysis-robos-exchanges-2026/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-26-chainalysis-robos-exchanges-2026/07.jpg"
-        ],
-        "caption": "Los robos a exchanges y servicios cripto superan los USD 8.960 millones en 2026, más del triple que en 2025, según Chainalysis.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Chainalysis #hackeos #exchanges #criptomonedas",
-        "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-26-chainalysis-robos-exchanges-2026.jpg"
-      }
-    ],
+    "pendientes": [],
     "publicados": [
       {
         "id": "2026-12-03-bitcoin-cae-alerta-nsa-criptografia-cuantica",
@@ -226,6 +207,13 @@
         "mediaId": "18149621248582211",
         "publicadoEn": "2026-12-27T01:25:56.567Z",
         "historiaId": "17896474701459109"
+      },
+      {
+        "id": "2026-12-26-chainalysis-robos-exchanges-2026",
+        "fecha": "2026-12-27",
+        "mediaId": "18125686183987406",
+        "publicadoEn": "2026-12-27T18:27:21.083Z",
+        "historiaId": "18145448338732166"
       }
     ],
     "descartados": [
@@ -313,24 +301,6 @@
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-25-coinbase-robo-error-depositos",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-25T21:30:00.000Z",
-        "encolado": "2026-12-25T21:11:39.376Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-25-coinbase-robo-error-depositos/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-25-coinbase-robo-error-depositos/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-25-coinbase-robo-error-depositos/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-25-coinbase-robo-error-depositos/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-25-coinbase-robo-error-depositos/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-25-coinbase-robo-error-depositos/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-25-coinbase-robo-error-depositos/07.jpg"
-        ],
-        "caption": "Coinbase confirmed an incident tied to a deposit-processing bug; analysts trace about $80 million.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Coinbase #cryptosecurity #hack #crypto #exchange",
-        "historia": "https://uycryptonews.com/instagram/en/historias/2026-12-25-coinbase-robo-error-depositos.jpg"
-      },
       {
         "id": "2026-12-26-colombia-ley-2646-cripto-5",
         "lang": "en",
@@ -604,29 +574,16 @@
         "id": "2026-12-25-mica-plazos-2026-regulacion",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-26"
+      },
+      {
+        "id": "2026-12-25-coinbase-robo-error-depositos",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-27"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-25-coinbase-robo-error-depositos",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-25T21:30:00.000Z",
-        "encolado": "2026-12-25T21:11:39.376Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-25-coinbase-robo-error-depositos/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-25-coinbase-robo-error-depositos/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-25-coinbase-robo-error-depositos/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-25-coinbase-robo-error-depositos/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-25-coinbase-robo-error-depositos/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-25-coinbase-robo-error-depositos/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-25-coinbase-robo-error-depositos/07.jpg"
-        ],
-        "caption": "A Coinbase confirmou um incidente por erro no processamento de depósitos; analistas rastreiam cerca de US$ 80 milhões.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Coinbase #segurança #hacker #criptomoedas #corretora",
-        "historia": "https://uycryptonews.com/instagram/pt/historias/2026-12-25-coinbase-robo-error-depositos.jpg"
-      },
       {
         "id": "2026-12-26-colombia-ley-2646-cripto-5",
         "lang": "pt",
@@ -900,6 +857,11 @@
         "id": "2026-12-25-mica-plazos-2026-regulacion",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-26"
+      },
+      {
+        "id": "2026-12-25-coinbase-robo-error-depositos",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-27"
       }
     ]
   }
