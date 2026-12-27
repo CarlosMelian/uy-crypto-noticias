@@ -2,23 +2,6 @@
   "uycryptonoticias": {
     "pendientes": [
       {
-        "id": "2026-12-27-trump-remesas-somalia",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-27T21:20:00.000Z",
-        "encolado": "2026-12-27T21:14:53.624Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-27-trump-remesas-somalia/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-27-trump-remesas-somalia/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-27-trump-remesas-somalia/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-27-trump-remesas-somalia/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-27-trump-remesas-somalia/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-27-trump-remesas-somalia/06.jpg"
-        ],
-        "caption": "Trump anunció que prohibirá por orden ejecutiva las remesas desde EE. UU. a Somalia. Aún no está vigente y no dio detalles.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#remesas #Trump #EEUU #criptomonedas #Somalia",
-        "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-27-trump-remesas-somalia.jpg"
-      },
-      {
         "id": "2026-12-27-debank-error-mensajes-hi",
         "lang": "es",
         "prioridad": 2,
@@ -250,6 +233,13 @@
         "mediaId": "18125686183987406",
         "publicadoEn": "2026-12-27T18:27:21.083Z",
         "historiaId": "18145448338732166"
+      },
+      {
+        "id": "2026-12-27-trump-remesas-somalia",
+        "fecha": "2026-12-27",
+        "mediaId": "18140433223584066",
+        "publicadoEn": "2026-12-27T22:38:02.346Z",
+        "historiaId": "18022808216748519"
       }
     ],
     "descartados": [
