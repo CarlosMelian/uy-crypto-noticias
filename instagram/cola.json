@@ -1,25 +1,6 @@
 {
   "uycryptonoticias": {
-    "pendientes": [
-      {
-        "id": "2026-12-26-colombia-ley-2646-cripto-5",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-26T21:30:00.000Z",
-        "encolado": "2026-12-26T21:11:49.179Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-26-colombia-ley-2646-cripto-5/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-26-colombia-ley-2646-cripto-5/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-26-colombia-ley-2646-cripto-5/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-26-colombia-ley-2646-cripto-5/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-26-colombia-ley-2646-cripto-5/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-26-colombia-ley-2646-cripto-5/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-26-colombia-ley-2646-cripto-5/07.jpg"
-        ],
-        "caption": "Colombia sancionó la Ley 2646: un pago único del 5% sobre el valor de mercado permite regularizar cripto no declarada hasta el 30 de junio de 2027.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Colombia #criptomonedas #DIAN #impuestos",
-        "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-26-colombia-ley-2646-cripto-5.jpg"
-      }
-    ],
+    "pendientes": [],
     "publicados": [
       {
         "id": "2026-12-03-bitcoin-cae-alerta-nsa-criptografia-cuantica",
@@ -219,6 +200,13 @@
         "mediaId": "18198329284414605",
         "publicadoEn": "2026-12-26T18:01:18.544Z",
         "historiaId": "18487012675190796"
+      },
+      {
+        "id": "2026-12-26-colombia-ley-2646-cripto-5",
+        "fecha": "2026-12-26",
+        "mediaId": "18149621248582211",
+        "publicadoEn": "2026-12-27T01:25:56.567Z",
+        "historiaId": "17896474701459109"
       }
     ],
     "descartados": [
@@ -306,24 +294,6 @@
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-25-mica-plazos-2026-regulacion",
-        "lang": "en",
-        "prioridad": 2,
-        "fechaNota": "2026-12-25T12:20:00.000Z",
-        "encolado": "2026-12-25T12:15:55.263Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-25-mica-plazos-2026-regulacion/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-25-mica-plazos-2026-regulacion/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-25-mica-plazos-2026-regulacion/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-25-mica-plazos-2026-regulacion/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-25-mica-plazos-2026-regulacion/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-25-mica-plazos-2026-regulacion/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-25-mica-plazos-2026-regulacion/07.jpg"
-        ],
-        "caption": "The EU, the US and Brazil set licenses and deadlines for crypto firms in 2026. In Europe, more than 380 firms now hold a MiCA license.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#MiCA #cryptoregulation #crypto #Brazil",
-        "historia": "https://uycryptonews.com/instagram/en/historias/2026-12-25-mica-plazos-2026-regulacion.jpg"
-      },
       {
         "id": "2026-12-25-coinbase-robo-error-depositos",
         "lang": "en",
@@ -592,29 +562,16 @@
         "id": "2026-12-24-argentina-arca-cripto-2027",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-26"
+      },
+      {
+        "id": "2026-12-25-mica-plazos-2026-regulacion",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-26"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-25-mica-plazos-2026-regulacion",
-        "lang": "pt",
-        "prioridad": 2,
-        "fechaNota": "2026-12-25T12:20:00.000Z",
-        "encolado": "2026-12-25T12:15:55.264Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-25-mica-plazos-2026-regulacion/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-25-mica-plazos-2026-regulacion/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-25-mica-plazos-2026-regulacion/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-25-mica-plazos-2026-regulacion/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-25-mica-plazos-2026-regulacion/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-25-mica-plazos-2026-regulacion/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-25-mica-plazos-2026-regulacion/07.jpg"
-        ],
-        "caption": "UE, EUA e Brasil fixaram em 2026 licenças e prazos para as empresas cripto. Na Europa, mais de 380 empresas já têm licença MiCA.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#MiCA #regulação #cripto #Brasil",
-        "historia": "https://uycryptonews.com/instagram/pt/historias/2026-12-25-mica-plazos-2026-regulacion.jpg"
-      },
       {
         "id": "2026-12-25-coinbase-robo-error-depositos",
         "lang": "pt",
@@ -881,6 +838,11 @@
       },
       {
         "id": "2026-12-24-argentina-arca-cripto-2027",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-26"
+      },
+      {
+        "id": "2026-12-25-mica-plazos-2026-regulacion",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-26"
       }
