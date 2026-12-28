@@ -18,24 +18,6 @@
         ],
         "caption": "DeBank reconoció un error que sacó USD 21.128 de saldos L2 en 1.511 direcciones. Dice que reembolsó a todos, pero no explicó la causa.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#DeBank #seguridad #Ethereum #wallets #cripto",
         "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-27-debank-error-mensajes-hi.jpg"
-      },
-      {
-        "id": "2026-12-28-mt-gox-mueve-34000-bitcoin",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-28T12:20:00.000Z",
-        "encolado": "2026-12-28T12:13:00.650Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-28-mt-gox-mueve-34000-bitcoin/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-28-mt-gox-mueve-34000-bitcoin/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-28-mt-gox-mueve-34000-bitcoin/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-28-mt-gox-mueve-34000-bitcoin/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-28-mt-gox-mueve-34000-bitcoin/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-28-mt-gox-mueve-34000-bitcoin/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-28-mt-gox-mueve-34000-bitcoin/07.jpg"
-        ],
-        "caption": "Mt. Gox movió unos 34.000 bitcoin a direcciones nuevas, su primer movimiento desde junio. No está claro si siguen bajo su control.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#MtGox #Bitcoin #criptomonedas #acreedores",
-        "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-28-mt-gox-mueve-34000-bitcoin.jpg"
       }
     ],
     "publicados": [
@@ -258,6 +240,13 @@
         "mediaId": "18140433223584066",
         "publicadoEn": "2026-12-27T22:38:02.346Z",
         "historiaId": "18022808216748519"
+      },
+      {
+        "id": "2026-12-28-mt-gox-mueve-34000-bitcoin",
+        "fecha": "2026-12-28",
+        "mediaId": "18151333912586082",
+        "publicadoEn": "2026-12-28T23:19:54.475Z",
+        "historiaId": "18006790530044151"
       }
     ],
     "descartados": [
@@ -345,42 +334,6 @@
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-26-colombia-ley-2646-cripto-5",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-26T21:30:00.000Z",
-        "encolado": "2026-12-26T21:11:49.181Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-26-colombia-ley-2646-cripto-5/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-26-colombia-ley-2646-cripto-5/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-26-colombia-ley-2646-cripto-5/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-26-colombia-ley-2646-cripto-5/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-26-colombia-ley-2646-cripto-5/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-26-colombia-ley-2646-cripto-5/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-26-colombia-ley-2646-cripto-5/07.jpg"
-        ],
-        "caption": "Colombia signed Law 2646: a one-time 5% payment on market value lets holders regularize undeclared crypto until June 30, 2027.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Colombia #crypto #taxes #LatAm",
-        "historia": "https://uycryptonews.com/instagram/en/historias/2026-12-26-colombia-ley-2646-cripto-5.jpg"
-      },
-      {
-        "id": "2026-12-26-chainalysis-robos-exchanges-2026",
-        "lang": "en",
-        "prioridad": 2,
-        "fechaNota": "2026-12-26T21:30:00.000Z",
-        "encolado": "2026-12-27T12:12:32.229Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-26-chainalysis-robos-exchanges-2026/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-26-chainalysis-robos-exchanges-2026/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-26-chainalysis-robos-exchanges-2026/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-26-chainalysis-robos-exchanges-2026/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-26-chainalysis-robos-exchanges-2026/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-26-chainalysis-robos-exchanges-2026/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-26-chainalysis-robos-exchanges-2026/07.jpg"
-        ],
-        "caption": "Thefts from crypto exchanges and services top $8.96 billion in 2026, more than triple 2025, according to Chainalysis.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Chainalysis #cryptohacks #exchanges #crypto",
-        "historia": "https://uycryptonews.com/instagram/en/historias/2026-12-26-chainalysis-robos-exchanges-2026.jpg"
-      },
       {
         "id": "2026-12-27-trump-remesas-somalia",
         "lang": "en",
@@ -676,47 +629,21 @@
         "id": "2026-12-25-coinbase-robo-error-depositos",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-27"
+      },
+      {
+        "id": "2026-12-26-colombia-ley-2646-cripto-5",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-28"
+      },
+      {
+        "id": "2026-12-26-chainalysis-robos-exchanges-2026",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-28"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-26-colombia-ley-2646-cripto-5",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-26T21:30:00.000Z",
-        "encolado": "2026-12-26T21:11:49.182Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-26-colombia-ley-2646-cripto-5/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-26-colombia-ley-2646-cripto-5/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-26-colombia-ley-2646-cripto-5/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-26-colombia-ley-2646-cripto-5/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-26-colombia-ley-2646-cripto-5/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-26-colombia-ley-2646-cripto-5/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-26-colombia-ley-2646-cripto-5/07.jpg"
-        ],
-        "caption": "A Colômbia sancionou a Lei 2646: um pagamento único de 5% sobre o valor de mercado permite regularizar cripto não declarada até 30 de junho de 2027.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Colômbia #criptomoedas #impostos #AméricaLatina",
-        "historia": "https://uycryptonews.com/instagram/pt/historias/2026-12-26-colombia-ley-2646-cripto-5.jpg"
-      },
-      {
-        "id": "2026-12-26-chainalysis-robos-exchanges-2026",
-        "lang": "pt",
-        "prioridad": 2,
-        "fechaNota": "2026-12-26T21:30:00.000Z",
-        "encolado": "2026-12-27T12:12:32.230Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-26-chainalysis-robos-exchanges-2026/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-26-chainalysis-robos-exchanges-2026/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-26-chainalysis-robos-exchanges-2026/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-26-chainalysis-robos-exchanges-2026/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-26-chainalysis-robos-exchanges-2026/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-26-chainalysis-robos-exchanges-2026/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-26-chainalysis-robos-exchanges-2026/07.jpg"
-        ],
-        "caption": "Os roubos a corretoras e serviços cripto passam de US$ 8,96 bilhões em 2026, mais que o triplo de 2025, segundo a Chainalysis.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Chainalysis #hacks #corretoras #criptomoedas",
-        "historia": "https://uycryptonews.com/instagram/pt/historias/2026-12-26-chainalysis-robos-exchanges-2026.jpg"
-      },
       {
         "id": "2026-12-27-trump-remesas-somalia",
         "lang": "pt",
@@ -1012,6 +939,16 @@
         "id": "2026-12-25-coinbase-robo-error-depositos",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-27"
+      },
+      {
+        "id": "2026-12-26-colombia-ley-2646-cripto-5",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-28"
+      },
+      {
+        "id": "2026-12-26-chainalysis-robos-exchanges-2026",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-28"
       }
     ]
   }
