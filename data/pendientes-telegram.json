@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "2026-12-28-bitcoin-cae-ataque-eeuu-cuba",
+    "titulo": "Bitcoin cae a USD 47.646 tras el ataque de EE. UU. a Cuba y nuevas trabas a chips de China",
+    "texto": "📉 Bitcoin cayó hasta USD 47.646 este lunes, tras el ataque de EE. UU. a Cuba y la decisión de Trump de dejar pasar una ley que endurece las exportaciones de chips a China. Pierde el avance de Navidad sobre USD 50.000.",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike"
+    }
+  },
+  {
+    "id": "2026-12-28-strategy-pausa-compras-bitcoin",
+    "titulo": "Strategy no compró bitcoin esta semana y gastó USD 242,6 millones en recomprar acciones preferentes",
+    "texto": "⏸️ Strategy no compró bitcoin entre el 21 y el 27 de diciembre. Usó USD 242,6 millones para recomprar sus acciones preferentes STRC y mantiene 855.000 BTC.",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases"
+    }
+  }
+]
