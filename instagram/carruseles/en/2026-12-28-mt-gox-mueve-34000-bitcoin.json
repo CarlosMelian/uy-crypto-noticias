@@ -1,0 +1,38 @@
+{
+  "prioridad": 3,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Mt. Gox",
+      "titulo": "Mt. Gox moves 34,000 bitcoin to fresh addresses after six quiet months"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Mt. Gox moved about 34,358 bitcoin, roughly $1.66 billion, to new addresses. It is its first move since June."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "The receiving wallets forwarded the funds to other addresses with no history. Arkham has not identified who controls them."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "$1.66B",
+      "pie": "In bitcoin moved by Mt. Gox, about 34,358 BTC."
+    },
+    {
+      "tipo": "importa",
+      "texto": "If coins were sold, it could add price pressure and volatility for people in Latin America saving in bitcoin. There is no evidence of sales so far."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Whether the funds reach exchanges or creditors."
+    }
+  ],
+  "caption": "Mt. Gox moved about 34,000 bitcoin to fresh addresses, its first move since June. It is unclear whether it still controls them.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": [
+    "#MtGox",
+    "#Bitcoin",
+    "#crypto",
+    "#LatAm"
+  ]
+}

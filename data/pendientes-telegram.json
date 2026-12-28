@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "2026-12-28-mt-gox-mueve-34000-bitcoin",
+    "titulo": "Mt. Gox mueve 34.000 bitcoin a direcciones nuevas tras seis meses quieto",
+    "texto": "🔔 Mt. Gox movió unos 34.000 bitcoin (cerca de USD 1.660 millones) a direcciones nuevas, su primer movimiento desde junio. Aún no se sabe si los fondos siguen en manos del exchange o si pasaron a otra entidad.",
+    "fuente": {
+      "nombre": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896"
+    }
+  },
+  {
+    "id": "2026-12-28-dificultad-mineria-bitcoin-cae",
+    "titulo": "La dificultad de minar bitcoin cae 5,9% y 2026 sería el primer año a la baja",
+    "texto": "⛏️ La dificultad de minería de Bitcoin bajó 5,9% y 2026 sería el primer año que termina por debajo de donde empezó. Los mineros vendieron 17.021 BTC entre el 1 y el 22 de diciembre, un máximo desde 2018.",
+    "fuente": {
+      "nombre": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880"
+    }
+  },
+  {
+    "id": "2026-12-28-stablecoins-2026-oferta-cae",
+    "titulo": "Stablecoins 2026: los bancos se suman, pero la oferta total se encogió 8%",
+    "texto": "💵 Balance 2026 de las stablecoins: la oferta total cayó cerca de 8% en el año, a USD 277.400 millones, aunque los grandes bancos de EE. UU. preparan su propia moneda y la ley GENIUS entra en vigor el 18 de enero de 2027.",
+    "fuente": {
+      "nombre": "Decrypt",
+      "url": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks"
+    }
+  }
+]

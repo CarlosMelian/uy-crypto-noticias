@@ -1,0 +1,38 @@
+{
+  "prioridad": 3,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Mt. Gox",
+      "titulo": "Mt. Gox mueve 34.000 bitcoin a direcciones nuevas tras seis meses quieto"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Mt. Gox movió cerca de 34.358 bitcoin, unos USD 1.660 millones, a direcciones nuevas. Es su primer movimiento desde junio."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Las billeteras de destino reenviaron los fondos a otras direcciones sin historial. Arkham no sabe a quién pertenecen."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "USD 1.660 M",
+      "pie": "En bitcoin movidos por Mt. Gox, unos 34.358 BTC."
+    },
+    {
+      "tipo": "importa",
+      "texto": "Si hubiera ventas, podrían sumar presión al precio y más volatilidad para quien ahorra en bitcoin. Por ahora no hay evidencia de ventas."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Si los fondos llegan a exchanges o a los acreedores."
+    }
+  ],
+  "caption": "Mt. Gox movió unos 34.000 bitcoin a direcciones nuevas, su primer movimiento desde junio. No está claro si siguen bajo su control.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": [
+    "#MtGox",
+    "#Bitcoin",
+    "#criptomonedas",
+    "#acreedores"
+  ]
+}

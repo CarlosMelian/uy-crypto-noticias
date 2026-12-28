@@ -1,0 +1,38 @@
+{
+  "prioridad": 3,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Mt. Gox",
+      "titulo": "Mt. Gox move 34 mil bitcoins para endereços novos após seis meses parada"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "A Mt. Gox moveu cerca de 34.358 bitcoins, uns US$ 1,66 bilhão, para endereços novos. É a primeira movimentação desde junho."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "As carteiras de destino repassaram os fundos a outros endereços sem histórico. A Arkham não sabe a quem pertencem."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "US$ 1,66 bi",
+      "pie": "Em bitcoin movidos pela Mt. Gox, cerca de 34.358 BTC."
+    },
+    {
+      "tipo": "importa",
+      "texto": "Se houvesse vendas, poderiam somar pressão no preço e volatilidade para quem poupa em bitcoin. Até agora não há evidência de vendas."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Se os fundos chegam a corretoras ou a credores."
+    }
+  ],
+  "caption": "A Mt. Gox moveu cerca de 34 mil bitcoins para endereços novos, sua primeira movimentação desde junho. Não está claro se ainda os controla.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": [
+    "#MtGox",
+    "#Bitcoin",
+    "#criptomoedas",
+    "#credores"
+  ]
+}
