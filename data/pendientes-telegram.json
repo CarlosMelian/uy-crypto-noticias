@@ -7,23 +7,5 @@
       "nombre": "Bitcoin Magazine",
       "url": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase"
     }
-  },
-  {
-    "id": "2026-12-29-corea-norte-robo-record-2026",
-    "titulo": "Corea del Norte robó un récord de USD 6.960 millones en cripto en 2026, según inteligencia surcoreana",
-    "texto": "🚨 Inteligencia de Corea del Sur afirma que Corea del Norte robó un récord de USD 6.960 millones en cripto en 2026. El hackeo a Binance de octubre, de USD 6.300 millones, explica el 91% del total.",
-    "fuente": {
-      "nombre": "Bitcoin Magazine",
-      "url": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026"
-    }
-  },
-  {
-    "id": "2026-12-29-opositor-bukele-vender-bitcoin",
-    "titulo": "Opositor a Bukele promete vender los bitcoin de El Salvador si gana la presidencia",
-    "texto": "🇸🇻 Orlando Delcid, candidato presidencial opositor en El Salvador, promete vender los bitcoin del Estado y dejar de comprar uno por día si gana. Dice que usaría el dinero para préstamos a microempresarios.",
-    "fuente": {
-      "nombre": "CriptoNoticias",
-      "url": "https://www.criptonoticias.com/comunidad/adopcion/opositor-bukele-vendera-bitcoin-salvador-gana-elecciones/"
-    }
   }
 ]
