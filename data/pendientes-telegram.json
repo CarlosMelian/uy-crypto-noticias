@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "2026-12-29-ripio-retiros-afectados-30-horas",
+    "titulo": "Ripio lleva más de 30 horas con retiros afectados y los usuarios reclaman explicaciones",
+    "texto": "⚠️ Ripio lleva más de 30 horas con depósitos y retiros afectados por un \"mantenimiento\" que ya se extendió dos veces. La empresa no explicó el motivo y los usuarios reclaman en redes.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/comunidad/ripio-30-horas-retiros-afectados-reclamos/"
+    }
+  },
+  {
+    "id": "2026-12-29-milei-excluye-bitcoin-ciudadania",
+    "titulo": "Argentina excluye a las criptomonedas de su programa de ciudadanía por inversión",
+    "texto": "🇦🇷 El gobierno de Milei excluyó a las criptomonedas de su programa de ciudadanía por inversión: los pagos, desde USD 500.000, deberán entrar por transferencias en moneda extranjera a través de bancos locales.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/regulacion/gobierno-milei-argentina-excluye-bitcoin-programa-ciudadania-inversion/"
+    }
+  }
+]

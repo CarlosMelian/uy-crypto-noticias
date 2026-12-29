@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    {"tipo": "portada", "etiqueta": "Ripio", "titulo": "Ripio lleva más de 30 horas con retiros afectados y los usuarios reclaman explicaciones"},
+    {"tipo": "pasó", "texto": "Desde las 00:19 del lunes 28, Ripio mantiene la plataforma en \"mantenimiento\". El plazo inicial era de 6 horas y se extendió dos veces."},
+    {"tipo": "pasó", "texto": "Están afectados los depósitos, las transferencias, el envío de cripto y la tarjeta Ripio Card, en seis países. Ripio no explicó el motivo."},
+    {"tipo": "dato", "cifra": "38 horas", "pie": "Lo que durará el mantenimiento si se cumple la última previsión, frente a las 6 horas iniciales."},
+    {"tipo": "importa", "texto": "Para quien cobra, ahorra en dólares o mueve fondos entre países, no poder retirar por más de un día podría complicar pagos, sobre todo en fin de año."},
+    {"tipo": "mirar", "texto": "Si Ripio cumple las 14:19 del martes, explica la causa y confirma que los saldos quedaron intactos."}
+  ],
+  "caption": "Ripio lleva más de 30 horas con depósitos y retiros afectados por un mantenimiento que se extendió dos veces. No explicó el motivo.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Ripio", "#Argentina", "#criptomonedas", "#exchanges"]
+}

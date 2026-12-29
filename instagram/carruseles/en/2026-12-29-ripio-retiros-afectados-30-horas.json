@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    {"tipo": "portada", "etiqueta": "Ripio", "titulo": "Ripio has had withdrawals disrupted for over 30 hours as users demand answers"},
+    {"tipo": "pasó", "texto": "Since 00:19 on Monday, Dec. 28, Ripio has kept its platform under \"maintenance.\" The initial window was 6 hours and was extended twice."},
+    {"tipo": "pasó", "texto": "Deposits, transfers, crypto sends and the Ripio Card are affected in six countries. Ripio has not explained why."},
+    {"tipo": "dato", "cifra": "38 hours", "pie": "How long the maintenance will have lasted if the latest estimate holds, versus 6 hours at first."},
+    {"tipo": "importa", "texto": "For people who get paid, save in dollars or move money across borders, being unable to withdraw for over a day could complicate payments, especially at year-end."},
+    {"tipo": "mirar", "texto": "Whether Ripio meets 14:19 on Tuesday, explains the cause and confirms balances were left intact."}
+  ],
+  "caption": "Ripio has had deposits and withdrawals disrupted for over 30 hours by maintenance that was extended twice. It has not said why.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Ripio", "#Argentina", "#crypto", "#exchanges"]
+}
