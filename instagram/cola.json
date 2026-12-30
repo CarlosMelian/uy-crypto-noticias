@@ -328,24 +328,6 @@
   "uycryptonews": {
     "pendientes": [
       {
-        "id": "2026-12-28-mt-gox-mueve-34000-bitcoin",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-28T12:20:00.000Z",
-        "encolado": "2026-12-28T12:13:00.652Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-28-mt-gox-mueve-34000-bitcoin/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-28-mt-gox-mueve-34000-bitcoin/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-28-mt-gox-mueve-34000-bitcoin/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-28-mt-gox-mueve-34000-bitcoin/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-28-mt-gox-mueve-34000-bitcoin/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-28-mt-gox-mueve-34000-bitcoin/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-28-mt-gox-mueve-34000-bitcoin/07.jpg"
-        ],
-        "caption": "Mt. Gox moved about 34,000 bitcoin to fresh addresses, its first move since June. It is unclear whether it still controls them.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#MtGox #Bitcoin #crypto #LatAm",
-        "historia": "https://uycryptonews.com/instagram/en/historias/2026-12-28-mt-gox-mueve-34000-bitcoin.jpg"
-      },
-      {
         "id": "2026-12-29-ripio-retiros-afectados-30-horas",
         "lang": "en",
         "prioridad": 3,
@@ -625,29 +607,16 @@
         "id": "2026-12-27-debank-error-mensajes-hi",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-29"
+      },
+      {
+        "id": "2026-12-28-mt-gox-mueve-34000-bitcoin",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-29"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-28-mt-gox-mueve-34000-bitcoin",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-28T12:20:00.000Z",
-        "encolado": "2026-12-28T12:13:00.653Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-28-mt-gox-mueve-34000-bitcoin/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-28-mt-gox-mueve-34000-bitcoin/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-28-mt-gox-mueve-34000-bitcoin/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-28-mt-gox-mueve-34000-bitcoin/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-28-mt-gox-mueve-34000-bitcoin/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-28-mt-gox-mueve-34000-bitcoin/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-28-mt-gox-mueve-34000-bitcoin/07.jpg"
-        ],
-        "caption": "A Mt. Gox moveu cerca de 34 mil bitcoins para endereços novos, sua primeira movimentação desde junho. Não está claro se ainda os controla.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#MtGox #Bitcoin #criptomoedas #credores",
-        "historia": "https://uycryptonews.com/instagram/pt/historias/2026-12-28-mt-gox-mueve-34000-bitcoin.jpg"
-      },
       {
         "id": "2026-12-29-ripio-retiros-afectados-30-horas",
         "lang": "pt",
@@ -926,6 +895,11 @@
       },
       {
         "id": "2026-12-27-debank-error-mensajes-hi",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-29"
+      },
+      {
+        "id": "2026-12-28-mt-gox-mueve-34000-bitcoin",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-29"
       }
