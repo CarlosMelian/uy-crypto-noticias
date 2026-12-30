@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Coinbase", "titulo": "Coinbase calcula em US$ 87,5 milhões a perda com falha na Solana" },
+    { "tipo": "pasó", "texto": "Um atacante levou fundos da empresa no dia de Natal. A Coinbase diz que nenhum cliente foi afetado." },
+    { "tipo": "pasó", "texto": "O sistema conferia os depósitos de tokens na Solana pelo endereço, mas não verificava se o dono da conta havia mudado na mesma transação." },
+    { "tipo": "dato", "cifra": "US$ 87,5 mi", "pie": "Perda estimada, 1% do caixa que a Coinbase declarou em 30 de setembro." },
+    { "tipo": "importa", "texto": "O fato de a perda ser de dinheiro da empresa poderia tranquilizar quem tem saldo lá, mas lembra que as corretoras concentram riscos técnicos que o usuário não vê." },
+    { "tipo": "mirar", "texto": "Se outras corretoras revisam como processam depósitos na Solana e se a Coinbase dá mais detalhes." }
+  ],
+  "caption": "A Coinbase estimou em US$ 87,5 milhões a perda de fundos próprios por uma falha ao processar depósitos na Solana. Diz que nenhum cliente perdeu dinheiro.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#Coinbase", "#Solana", "#segurancacripto", "#criptomoedas"]
+}

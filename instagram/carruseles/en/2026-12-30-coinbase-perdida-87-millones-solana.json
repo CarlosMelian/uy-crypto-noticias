@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Coinbase", "titulo": "Coinbase puts the loss from its Solana deposit bug at $87.5 million" },
+    { "tipo": "pasó", "texto": "An attacker took company funds on Christmas Day. Coinbase says no customer was affected." },
+    { "tipo": "pasó", "texto": "Its system checked Solana token deposits by address but did not check whether the account's owner had changed within the same transaction." },
+    { "tipo": "dato", "cifra": "$87.5M", "pie": "Estimated loss, 1% of the cash Coinbase reported as of September 30." },
+    { "tipo": "importa", "texto": "That the loss was the company's own money could reassure account holders, though it is a reminder that exchanges concentrate technical risks users cannot see." },
+    { "tipo": "mirar", "texto": "Whether other exchanges review how they process Solana deposits and whether Coinbase shares more detail." }
+  ],
+  "caption": "Coinbase estimated at $87.5 million the loss of its own funds from a bug in processing Solana deposits. It says no customer lost money.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Coinbase", "#Solana", "#cryptosecurity", "#crypto"]
+}
