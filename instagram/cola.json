@@ -2,24 +2,6 @@
   "uycryptonoticias": {
     "pendientes": [
       {
-        "id": "2026-12-30-argentina-arca-deroga-control-cripto-2027",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-30T12:30:00.000Z",
-        "encolado": "2026-12-30T12:13:50.460Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-30-argentina-arca-deroga-control-cripto-2027/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-30-argentina-arca-deroga-control-cripto-2027/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-30-argentina-arca-deroga-control-cripto-2027/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-30-argentina-arca-deroga-control-cripto-2027/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-30-argentina-arca-deroga-control-cripto-2027/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-30-argentina-arca-deroga-control-cripto-2027/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-30-argentina-arca-deroga-control-cripto-2027/07.jpg"
-        ],
-        "caption": "ARCA derogó la norma que ampliaba el intercambio internacional de información financiera a criptoactivos desde 2027. Estuvo vigente una semana.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Argentina #ARCA #criptomonedas #impuestos",
-        "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-30-argentina-arca-deroga-control-cripto-2027.jpg"
-      },
-      {
         "id": "2026-12-30-diputada-strada-blockchain-compras-estado",
         "lang": "es",
         "prioridad": 2,
@@ -272,6 +254,13 @@
         "mediaId": "18174947425480586",
         "publicadoEn": "2026-12-29T20:45:02.069Z",
         "historiaId": "18131394920319901"
+      },
+      {
+        "id": "2026-12-30-argentina-arca-deroga-control-cripto-2027",
+        "fecha": "2026-12-30",
+        "mediaId": "17907521550610264",
+        "publicadoEn": "2026-12-30T20:12:10.873Z",
+        "historiaId": "18351402751273583"
       }
     ],
     "descartados": [
