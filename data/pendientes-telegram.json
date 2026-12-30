@@ -7,5 +7,23 @@
       "nombre": "Bitcoin Magazine",
       "url": "https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase"
     }
+  },
+  {
+    "id": "2026-12-30-argentina-arca-deroga-control-cripto-2027",
+    "titulo": "Argentina deroga la norma que ampliaba el control fiscal sobre cripto en 2027",
+    "texto": "🇦🇷 ARCA derogó la norma que, desde 2027, ampliaba el intercambio internacional de información financiera a criptoactivos y billeteras virtuales. Estuvo vigente una semana y nunca se aplicó.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/regulacion/gobierno-argentina-frena-controles-criptomonedas-2027/"
+    }
+  },
+  {
+    "id": "2026-12-30-diputada-strada-blockchain-compras-estado",
+    "titulo": "Diputada argentina propone usar blockchain para controlar las compras del Estado",
+    "texto": "🇦🇷 La diputada Julia Strada presentó un proyecto para registrar en blockchain las contrataciones del Estado argentino y permitir que cualquier ciudadano las verifique con un código QR.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/tecnologia/diputada-argentina-blockchain-controlar-compras-estado/"
+    }
   }
 ]

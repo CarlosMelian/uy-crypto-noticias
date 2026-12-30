@@ -1,0 +1,38 @@
+{
+  "prioridad": 3,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Argentina",
+      "titulo": "Argentina revoga a norma que ampliava o controle fiscal sobre cripto em 2027"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "A ARCA publicou a Resolução Geral 5944/2026, que anula a 5938/2026 de 23 de dezembro, com efeito retroativo."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "A norma incluía criptoativos e carteiras virtuais na troca internacional de informações financeiras da OCDE a partir de 2027."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "1 semana",
+      "pie": "Quanto tempo a resolução ficou em vigor, sem chegar a ser aplicada."
+    },
+    {
+      "tipo": "importa",
+      "texto": "Para quem tem cripto em corretoras ou carteiras, poderia significar que, por ora, esses ativos não entrem na troca automática a partir de 2027. A pausa poderia ser temporária."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Se a ARCA publicará uma nova versão, com que alcance e data, rumo ao compromisso de 2029."
+    }
+  ],
+  "caption": "A ARCA revogou a norma que incluía criptoativos na troca internacional de informações financeiras a partir de 2027. Ficou em vigor uma semana.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": [
+    "#Argentina",
+    "#ARCA",
+    "#criptomoedas",
+    "#impostos"
+  ]
+}

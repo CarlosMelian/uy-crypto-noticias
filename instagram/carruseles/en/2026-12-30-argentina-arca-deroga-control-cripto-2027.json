@@ -1,0 +1,38 @@
+{
+  "prioridad": 3,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Argentina",
+      "titulo": "Argentina repeals the rule that would have expanded crypto tax reporting in 2027"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "ARCA published General Resolution 5944/2026, which annuls 5938/2026 from December 23, retroactively."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "The rule brought crypto assets and virtual wallets into the OECD's international financial information exchange starting in 2027."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "1 week",
+      "pie": "How long the resolution was in force without ever being applied."
+    },
+    {
+      "tipo": "importa",
+      "texto": "For people holding crypto on exchanges or in wallets, it could mean those assets stay out of automatic information exchange for now from 2027. The pause could be temporary."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Whether ARCA issues a new version, with what scope and date, ahead of the 2029 commitment."
+    }
+  ],
+  "caption": "ARCA repealed the rule that would have brought crypto assets into international financial information exchange from 2027. It was in force for a week.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": [
+    "#Argentina",
+    "#ARCA",
+    "#crypto",
+    "#taxes"
+  ]
+}

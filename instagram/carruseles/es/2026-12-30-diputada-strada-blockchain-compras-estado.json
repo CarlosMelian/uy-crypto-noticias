@@ -1,0 +1,38 @@
+{
+  "prioridad": 2,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Argentina",
+      "titulo": "Diputada argentina propone usar blockchain para controlar las compras del Estado"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Julia Strada presentó el proyecto \"Régimen de tokenización de las contrataciones públicas\", firmado por otros 14 legisladores."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Registraría las contrataciones en blockchain, permitiría verificar documentos con un código QR e incluiría las contrataciones directas del Ejecutivo."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "14 firmantes",
+      "pie": "Legisladores que acompañan el proyecto, que pasó a comisiones de Diputados."
+    },
+    {
+      "tipo": "importa",
+      "texto": "Podría ser un ejemplo de blockchain más allá de las cripto. Un registro inalterable garantizaría que el dato no se modifique, no que el dato cargado sea correcto."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Si las comisiones de Obras Públicas y de Presupuesto tratan el proyecto."
+    }
+  ],
+  "caption": "La diputada Julia Strada propone registrar en blockchain las contrataciones del Estado argentino y permitir verificarlas con un código QR.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": [
+    "#Argentina",
+    "#blockchain",
+    "#transparencia",
+    "#criptomonedas"
+  ]
+}

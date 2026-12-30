@@ -1,6 +1,43 @@
 {
   "uycryptonoticias": {
-    "pendientes": [],
+    "pendientes": [
+      {
+        "id": "2026-12-30-argentina-arca-deroga-control-cripto-2027",
+        "lang": "es",
+        "prioridad": 3,
+        "fechaNota": "2026-12-30T12:30:00.000Z",
+        "encolado": "2026-12-30T12:13:50.460Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/es/2026-12-30-argentina-arca-deroga-control-cripto-2027/01.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-30-argentina-arca-deroga-control-cripto-2027/02.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-30-argentina-arca-deroga-control-cripto-2027/03.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-30-argentina-arca-deroga-control-cripto-2027/04.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-30-argentina-arca-deroga-control-cripto-2027/05.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-30-argentina-arca-deroga-control-cripto-2027/06.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-30-argentina-arca-deroga-control-cripto-2027/07.jpg"
+        ],
+        "caption": "ARCA derogó la norma que ampliaba el intercambio internacional de información financiera a criptoactivos desde 2027. Estuvo vigente una semana.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Argentina #ARCA #criptomonedas #impuestos",
+        "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-30-argentina-arca-deroga-control-cripto-2027.jpg"
+      },
+      {
+        "id": "2026-12-30-diputada-strada-blockchain-compras-estado",
+        "lang": "es",
+        "prioridad": 2,
+        "fechaNota": "2026-12-30T12:30:00.000Z",
+        "encolado": "2026-12-30T12:13:50.520Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/es/2026-12-30-diputada-strada-blockchain-compras-estado/01.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-30-diputada-strada-blockchain-compras-estado/02.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-30-diputada-strada-blockchain-compras-estado/03.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-30-diputada-strada-blockchain-compras-estado/04.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-30-diputada-strada-blockchain-compras-estado/05.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-30-diputada-strada-blockchain-compras-estado/06.jpg",
+          "https://uycryptonews.com/instagram/es/2026-12-30-diputada-strada-blockchain-compras-estado/07.jpg"
+        ],
+        "caption": "La diputada Julia Strada propone registrar en blockchain las contrataciones del Estado argentino y permitir verificarlas con un código QR.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Argentina #blockchain #transparencia #criptomonedas",
+        "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-30-diputada-strada-blockchain-compras-estado.jpg"
+      }
+    ],
     "publicados": [
       {
         "id": "2026-12-03-bitcoin-cae-alerta-nsa-criptografia-cuantica",
@@ -344,6 +381,42 @@
         ],
         "caption": "Ripio has had deposits and withdrawals disrupted for over 30 hours by maintenance that was extended twice. It has not said why.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Ripio #Argentina #crypto #exchanges",
         "historia": "https://uycryptonews.com/instagram/en/historias/2026-12-29-ripio-retiros-afectados-30-horas.jpg"
+      },
+      {
+        "id": "2026-12-30-argentina-arca-deroga-control-cripto-2027",
+        "lang": "en",
+        "prioridad": 3,
+        "fechaNota": "2026-12-30T12:30:00.000Z",
+        "encolado": "2026-12-30T12:13:50.463Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/en/2026-12-30-argentina-arca-deroga-control-cripto-2027/01.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-30-argentina-arca-deroga-control-cripto-2027/02.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-30-argentina-arca-deroga-control-cripto-2027/03.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-30-argentina-arca-deroga-control-cripto-2027/04.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-30-argentina-arca-deroga-control-cripto-2027/05.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-30-argentina-arca-deroga-control-cripto-2027/06.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-30-argentina-arca-deroga-control-cripto-2027/07.jpg"
+        ],
+        "caption": "ARCA repealed the rule that would have brought crypto assets into international financial information exchange from 2027. It was in force for a week.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Argentina #ARCA #crypto #taxes",
+        "historia": "https://uycryptonews.com/instagram/en/historias/2026-12-30-argentina-arca-deroga-control-cripto-2027.jpg"
+      },
+      {
+        "id": "2026-12-30-diputada-strada-blockchain-compras-estado",
+        "lang": "en",
+        "prioridad": 2,
+        "fechaNota": "2026-12-30T12:30:00.000Z",
+        "encolado": "2026-12-30T12:13:50.522Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/en/2026-12-30-diputada-strada-blockchain-compras-estado/01.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-30-diputada-strada-blockchain-compras-estado/02.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-30-diputada-strada-blockchain-compras-estado/03.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-30-diputada-strada-blockchain-compras-estado/04.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-30-diputada-strada-blockchain-compras-estado/05.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-30-diputada-strada-blockchain-compras-estado/06.jpg",
+          "https://uycryptonews.com/instagram/en/2026-12-30-diputada-strada-blockchain-compras-estado/07.jpg"
+        ],
+        "caption": "Deputy Julia Strada proposes recording Argentine government procurement on a blockchain and letting anyone verify it with a QR code.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Argentina #blockchain #transparency #crypto",
+        "historia": "https://uycryptonews.com/instagram/en/historias/2026-12-30-diputada-strada-blockchain-compras-estado.jpg"
       }
     ],
     "publicados": [],
@@ -634,6 +707,42 @@
         ],
         "caption": "A Ripio está há mais de 30 horas com depósitos e saques afetados por uma manutenção prorrogada duas vezes. Não explicou o motivo.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Ripio #Argentina #criptomoedas #corretoras",
         "historia": "https://uycryptonews.com/instagram/pt/historias/2026-12-29-ripio-retiros-afectados-30-horas.jpg"
+      },
+      {
+        "id": "2026-12-30-argentina-arca-deroga-control-cripto-2027",
+        "lang": "pt",
+        "prioridad": 3,
+        "fechaNota": "2026-12-30T12:30:00.000Z",
+        "encolado": "2026-12-30T12:13:50.463Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/pt/2026-12-30-argentina-arca-deroga-control-cripto-2027/01.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-30-argentina-arca-deroga-control-cripto-2027/02.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-30-argentina-arca-deroga-control-cripto-2027/03.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-30-argentina-arca-deroga-control-cripto-2027/04.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-30-argentina-arca-deroga-control-cripto-2027/05.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-30-argentina-arca-deroga-control-cripto-2027/06.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-30-argentina-arca-deroga-control-cripto-2027/07.jpg"
+        ],
+        "caption": "A ARCA revogou a norma que incluía criptoativos na troca internacional de informações financeiras a partir de 2027. Ficou em vigor uma semana.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Argentina #ARCA #criptomoedas #impostos",
+        "historia": "https://uycryptonews.com/instagram/pt/historias/2026-12-30-argentina-arca-deroga-control-cripto-2027.jpg"
+      },
+      {
+        "id": "2026-12-30-diputada-strada-blockchain-compras-estado",
+        "lang": "pt",
+        "prioridad": 2,
+        "fechaNota": "2026-12-30T12:30:00.000Z",
+        "encolado": "2026-12-30T12:13:50.523Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/pt/2026-12-30-diputada-strada-blockchain-compras-estado/01.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-30-diputada-strada-blockchain-compras-estado/02.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-30-diputada-strada-blockchain-compras-estado/03.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-30-diputada-strada-blockchain-compras-estado/04.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-30-diputada-strada-blockchain-compras-estado/05.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-30-diputada-strada-blockchain-compras-estado/06.jpg",
+          "https://uycryptonews.com/instagram/pt/2026-12-30-diputada-strada-blockchain-compras-estado/07.jpg"
+        ],
+        "caption": "A deputada Julia Strada propõe registrar em blockchain as contratações do Estado argentino e permitir verificá-las com um QR code.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Argentina #blockchain #transparência #criptomoedas",
+        "historia": "https://uycryptonews.com/instagram/pt/historias/2026-12-30-diputada-strada-blockchain-compras-estado.jpg"
       }
     ],
     "publicados": [],

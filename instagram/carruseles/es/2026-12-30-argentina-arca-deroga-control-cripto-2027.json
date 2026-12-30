@@ -1,0 +1,38 @@
+{
+  "prioridad": 3,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Argentina",
+      "titulo": "Argentina deroga la norma que ampliaba el control fiscal sobre cripto en 2027"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "ARCA publicó la Resolución General 5944/2026, que anula la 5938/2026 del 23 de diciembre, con efecto retroactivo."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "La norma incluía criptoactivos y billeteras virtuales en el intercambio internacional de información financiera de la OCDE desde 2027."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "1 semana",
+      "pie": "Lo que estuvo vigente la resolución, sin llegar a aplicarse."
+    },
+    {
+      "tipo": "importa",
+      "texto": "Para quien tiene cripto en exchanges o billeteras, podría significar que por ahora esos activos no entren en el intercambio automático desde 2027. La pausa podría ser temporal."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Si ARCA publica una nueva versión, con qué alcance y fecha, rumbo al compromiso de 2029."
+    }
+  ],
+  "caption": "ARCA derogó la norma que ampliaba el intercambio internacional de información financiera a criptoactivos desde 2027. Estuvo vigente una semana.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": [
+    "#Argentina",
+    "#ARCA",
+    "#criptomonedas",
+    "#impuestos"
+  ]
+}

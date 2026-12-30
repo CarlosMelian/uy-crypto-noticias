@@ -1,0 +1,38 @@
+{
+  "prioridad": 2,
+  "slides": [
+    {
+      "tipo": "portada",
+      "etiqueta": "Argentina",
+      "titulo": "Argentine lawmaker proposes using blockchain to monitor government purchases"
+    },
+    {
+      "tipo": "pasó",
+      "texto": "Julia Strada filed the \"Public Procurement Tokenization Regime\" bill, signed by 14 other lawmakers."
+    },
+    {
+      "tipo": "pasó",
+      "texto": "It would record procurement on a blockchain, let anyone verify documents with a QR code and cover the Executive's direct contracts."
+    },
+    {
+      "tipo": "dato",
+      "cifra": "14 signatories",
+      "pie": "Lawmakers backing the bill, which was sent to Chamber of Deputies committees."
+    },
+    {
+      "tipo": "importa",
+      "texto": "It could be an example of blockchain beyond crypto. An unalterable record could guarantee data is not changed, not that the data entered is accurate."
+    },
+    {
+      "tipo": "mirar",
+      "texto": "Whether the Public Works and Budget committees take up the bill."
+    }
+  ],
+  "caption": "Deputy Julia Strada proposes recording Argentine government procurement on a blockchain and letting anyone verify it with a QR code.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": [
+    "#Argentina",
+    "#blockchain",
+    "#transparency",
+    "#crypto"
+  ]
+}
