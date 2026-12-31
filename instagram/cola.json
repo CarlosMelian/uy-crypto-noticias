@@ -372,24 +372,6 @@
   "uycryptonews": {
     "pendientes": [
       {
-        "id": "2026-12-29-ripio-retiros-afectados-30-horas",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-29T12:30:00.000Z",
-        "encolado": "2026-12-29T12:11:59.164Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-29-ripio-retiros-afectados-30-horas/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-29-ripio-retiros-afectados-30-horas/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-29-ripio-retiros-afectados-30-horas/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-29-ripio-retiros-afectados-30-horas/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-29-ripio-retiros-afectados-30-horas/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-29-ripio-retiros-afectados-30-horas/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-29-ripio-retiros-afectados-30-horas/07.jpg"
-        ],
-        "caption": "Ripio has had deposits and withdrawals disrupted for over 30 hours by maintenance that was extended twice. It has not said why.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Ripio #Argentina #crypto #exchanges",
-        "historia": "https://uycryptonews.com/instagram/en/historias/2026-12-29-ripio-retiros-afectados-30-horas.jpg"
-      },
-      {
         "id": "2026-12-30-argentina-arca-deroga-control-cripto-2027",
         "lang": "en",
         "prioridad": 3,
@@ -710,29 +692,16 @@
         "id": "2026-12-28-mt-gox-mueve-34000-bitcoin",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-29"
+      },
+      {
+        "id": "2026-12-29-ripio-retiros-afectados-30-horas",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-30"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-29-ripio-retiros-afectados-30-horas",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-29T12:30:00.000Z",
-        "encolado": "2026-12-29T12:11:59.165Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-29-ripio-retiros-afectados-30-horas/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-29-ripio-retiros-afectados-30-horas/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-29-ripio-retiros-afectados-30-horas/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-29-ripio-retiros-afectados-30-horas/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-29-ripio-retiros-afectados-30-horas/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-29-ripio-retiros-afectados-30-horas/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-29-ripio-retiros-afectados-30-horas/07.jpg"
-        ],
-        "caption": "A Ripio está há mais de 30 horas com depósitos e saques afetados por uma manutenção prorrogada duas vezes. Não explicou o motivo.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Ripio #Argentina #criptomoedas #corretoras",
-        "historia": "https://uycryptonews.com/instagram/pt/historias/2026-12-29-ripio-retiros-afectados-30-horas.jpg"
-      },
       {
         "id": "2026-12-30-argentina-arca-deroga-control-cripto-2027",
         "lang": "pt",
@@ -1054,6 +1023,11 @@
         "id": "2026-12-28-mt-gox-mueve-34000-bitcoin",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-29"
+      },
+      {
+        "id": "2026-12-29-ripio-retiros-afectados-30-horas",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2026-12-30"
       }
     ]
   }
