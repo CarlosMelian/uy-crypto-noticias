@@ -36,24 +36,6 @@
         ],
         "caption": "Coinbase estimó en USD 87,5 millones la pérdida de fondos propios por un fallo al procesar depósitos en Solana. Dice que ningún cliente perdió dinero.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Coinbase #Solana #seguridad #criptomonedas",
         "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-30-coinbase-perdida-87-millones-solana.jpg"
-      },
-      {
-        "id": "2026-12-31-nsa-cripto-curvas-elipticas-bitcoin",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2026-12-31T12:20:00.000Z",
-        "encolado": "2026-12-31T12:11:10.684Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin/07.jpg"
-        ],
-        "caption": "La NSA y otras cuatro agencias de EE. UU. pidieron acelerar la migración a la criptografía poscuántica. Su lista incluye la curva elíptica que usa Bitcoin, aunque el aviso no nombra a la red.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Bitcoin #NSA #seguridad #criptomonedas",
-        "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin.jpg"
       }
     ],
     "publicados": [
@@ -297,6 +279,13 @@
         "mediaId": "17907521550610264",
         "publicadoEn": "2026-12-30T20:12:10.873Z",
         "historiaId": "18351402751273583"
+      },
+      {
+        "id": "2026-12-31-nsa-cripto-curvas-elipticas-bitcoin",
+        "fecha": "2026-12-31",
+        "mediaId": "17974793094228723",
+        "publicadoEn": "2026-12-31T20:30:31.214Z",
+        "historiaId": "18124623053046116"
       }
     ],
     "descartados": [
