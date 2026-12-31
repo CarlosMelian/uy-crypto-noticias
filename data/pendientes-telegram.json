@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "2026-12-31-nsa-cripto-curvas-elipticas-bitcoin",
+    "titulo": "La NSA pide acelerar la migración poscuántica y su lista incluye la curva de Bitcoin",
+    "texto": "🔐 La NSA y otras cuatro agencias de EE. UU. pidieron a las empresas acelerar el paso a la criptografía poscuántica. Su lista incluye la curva elíptica que usa Bitcoin, aunque el aviso no nombra a la red. Los desarrolladores de Bitcoin ya discuten una propuesta de actualización.",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/news/nsa-urges-faster-post-quantum-migration"
+    }
+  },
+  {
+    "id": "2026-12-31-bitcoin-roza-50000-actas-fed",
+    "titulo": "Bitcoin roza USD 50.000 tras caer con las actas de la Fed y las acciones cierran a la baja",
+    "texto": "📈 Bitcoin llegó a USD 49.946 en un repunte de último momento, después de caer a USD 48.128 con las actas de la Fed. Las actas mostraron preocupación por la inflación y Wall Street cerró a la baja. Sigue cerca de 43% por debajo de su precio de inicio de año.",
+    "fuente": {
+      "nombre": "Bitcoin Magazine",
+      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000"
+    }
+  },
+  {
+    "id": "2026-12-31-eeuu-regulacion-cripto-2026-ley-genius",
+    "titulo": "EE. UU. cierra 2026 con nuevas reglas cripto, pero la Ley CLARITY sigue bloqueada",
+    "texto": "🏛️ EE. UU. cierra 2026 con más reglas cripto, pero sin una ley integral. La SEC y la CFTC clasificaron 18 activos como materias primas digitales (entre ellos BTC, ETH, SOL y XRP) y la Ley GENIUS de stablecoins entra en vigor el 18 de enero de 2027.",
+    "fuente": {
+      "nombre": "DiarioBitcoin",
+      "url": "https://www.diariobitcoin.com/regulacion/ee-uu-avanza-en-regulacion-cripto-pero-la-ley-clarity-queda-bloqueada/"
+    }
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "NSA pede acelerar a migração pós-quântica e sua lista inclui a curva do Bitcoin" },
+    { "tipo": "pasó", "texto": "A NSA e outras quatro agências dos EUA pediram que as empresas acelerem a migração para a criptografia pós-quântica, com \"maior senso de urgência e prioridade\"." },
+    { "tipo": "pasó", "texto": "Entre os algoritmos a substituir estão curvas elípticas como a secp256k1, usada pelo Bitcoin. O aviso não cita o Bitcoin nem descreve um ataque específico." },
+    { "tipo": "pasó", "texto": "Desenvolvedores do Bitcoin se aproximaram de um acordo sobre uma atualização: a Waystone aceitou que as carteiras usem a curva atual sozinha." },
+    { "tipo": "importa", "texto": "Para quem guarda bitcoin como poupança, poderia gerar dúvidas no longo prazo. Por ora não há ataque conhecido, e a mudança exigiria amplo consenso e tempo." },
+    { "tipo": "mirar", "texto": "Se Waystone e Hashstone convergem e se as agências fixam prazos mais firmes." }
+  ],
+  "caption": "A NSA e outras quatro agências dos EUA pediram acelerar a migração para a criptografia pós-quântica. A lista inclui a curva elíptica que o Bitcoin usa, embora o aviso não cite a rede.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#Bitcoin", "#NSA", "#segurança", "#criptomoedas"]
+}

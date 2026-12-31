@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "NSA urges faster post-quantum migration, and its list covers Bitcoin's curve" },
+    { "tipo": "pasó", "texto": "The NSA and four other U.S. agencies urged companies to speed up their move to post-quantum cryptography, with \"an increased sense of urgency and prioritization.\"" },
+    { "tipo": "pasó", "texto": "The algorithms to replace include elliptic curves like secp256k1, which Bitcoin uses. The notice does not mention Bitcoin or describe a specific attack." },
+    { "tipo": "pasó", "texto": "Bitcoin developers moved closer to agreement on an upgrade: Waystone agreed that wallets can use the current curve on its own." },
+    { "tipo": "importa", "texto": "For people who hold bitcoin as savings, it could raise long-term questions. For now there is no known attack, and any change would need broad consensus and time." },
+    { "tipo": "mirar", "texto": "Whether Waystone and Hashstone converge and whether the agencies set firmer deadlines." }
+  ],
+  "caption": "The NSA and four other U.S. agencies urged faster migration to post-quantum cryptography. Their list covers the elliptic curve Bitcoin uses, though the notice never names the network.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Bitcoin", "#NSA", "#cryptosecurity", "#crypto"]
+}
