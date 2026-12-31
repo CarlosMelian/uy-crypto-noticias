@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Argentina", "titulo": "Prisma hack: about 1 million cards reportedly compromised" },
+    { "tipo": "pasó", "texto": "Payments processor Prisma suffered a cyberattack. According to iProUP, data from about 1 million cards from various banks may have been compromised." },
+    { "tipo": "pasó", "texto": "Prisma notified the central bank on Dec. 30. The most affected would be Banco Nación, Santander and Petersen Group entities." },
+    { "tipo": "dato", "cifra": "~1 million", "pie": "cards may have been compromised, according to iProUP." },
+    { "tipo": "importa", "texto": "Cardholders in Argentina could face replacement cards or limits on online purchases. Watching your bank's notices could help." },
+    { "tipo": "mirar", "texto": "How many cards are confirmed as affected and what statements the issuing banks publish." }
+  ],
+  "caption": "Argentine payments processor Prisma suffered a hack that may have compromised data from about 1 million cards, according to iProUP.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Argentina", "#cybersecurity", "#cards", "#fintech", "#crypto"]
+}

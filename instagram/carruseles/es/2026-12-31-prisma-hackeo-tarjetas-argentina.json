@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Argentina", "titulo": "Hackeo a Prisma: cerca de 1 millón de tarjetas, comprometidas" },
+    { "tipo": "pasó", "texto": "La procesadora Prisma sufrió un ataque. Según iProUP, los datos de cerca de 1 millón de tarjetas de varios bancos habrían quedado comprometidos." },
+    { "tipo": "pasó", "texto": "Prisma avisó al Banco Central el 30 de diciembre. Los más afectados serían el Banco Nación, Santander y entidades del Grupo Petersen." },
+    { "tipo": "dato", "cifra": "~1 millón", "pie": "de tarjetas habrían quedado comprometidas, según iProUP." },
+    { "tipo": "importa", "texto": "Si tienes tarjeta en Argentina, podrían cambiarte el plástico o limitar las compras por internet. Presta atención a los avisos de tu banco." },
+    { "tipo": "mirar", "texto": "Cuántas tarjetas se confirman como afectadas y qué comunicados publican los bancos emisores." }
+  ],
+  "caption": "Prisma, procesadora de pagos de Argentina, sufrió un hackeo que habría comprometido datos de cerca de 1 millón de tarjetas, según iProUP.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Argentina", "#ciberseguridad", "#tarjetas", "#fintech", "#criptomonedas"]
+}

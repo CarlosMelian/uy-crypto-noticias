@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "2026-12-31-prisma-hackeo-tarjetas-argentina",
+    "titulo": "Hackeo a Prisma: unas 1 millón de tarjetas en Argentina, comprometidas",
+    "texto": "🚨 Prisma, procesadora de pagos de Argentina, sufrió un hackeo: según iProUP, los datos de cerca de 1 millón de tarjetas de varios bancos habrían quedado comprometidos. La empresa avisó al Banco Central el 30 de diciembre. El mayor riesgo estaría en las compras por internet.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/seguridad-bitcoin/hackeo-prisma-compromete-datos-tarjetas-credito-argentina/"
+    }
+  },
+  {
+    "id": "2026-12-31-bittensor-robo-tao-parche-sin-aplicar",
+    "titulo": "Bittensor perdió 229.000 TAO por un parche de seguridad que no se había aplicado",
+    "texto": "🔓 Bittensor sufrió el robo de unos 229.000 TAO el 30 de diciembre. Según su fundación, los desarrolladores no habían aplicado un parche de seguridad publicado el 10 de diciembre. Unos 159.000 TAO salieron de la red por puentes y otros 70.000 se lograron asegurar.",
+    "fuente": {
+      "nombre": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084"
+    }
+  },
+  {
+    "id": "2026-12-31-bitcoin-dos-anos-seguidos-en-rojo",
+    "titulo": "Bitcoin cierra 2026 con su primer segundo año seguido de pérdidas, cerca de 42% abajo",
+    "texto": "📉 Bitcoin supera los USD 50.000 en el último día del año, pero cerraría 2026 con una caída cercana a 42%. Sería el primer caso en que acumula dos años seguidos de pérdidas, tras bajar 6,33% en 2025. El mínimo del año fue USD 40.863, el 5 de diciembre.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/mercados/precio-bitcoin-supera-usd-50000-segundo-rojo/"
+    }
+  }
+]

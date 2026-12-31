@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Argentina", "titulo": "Hackeamento da Prisma: cerca de 1 milhão de cartões comprometidos" },
+    { "tipo": "pasó", "texto": "A processadora Prisma sofreu um ataque. Segundo o iProUP, dados de cerca de 1 milhão de cartões de vários bancos teriam sido comprometidos." },
+    { "tipo": "pasó", "texto": "A Prisma avisou o Banco Central em 30 de dezembro. Os mais afetados seriam o Banco Nación, o Santander e entidades do Grupo Petersen." },
+    { "tipo": "dato", "cifra": "~1 milhão", "pie": "de cartões teriam sido comprometidos, segundo o iProUP." },
+    { "tipo": "importa", "texto": "Quem tem cartão na Argentina poderia ter de trocá-lo ou enfrentar limites em compras online. Vale acompanhar os avisos do banco." },
+    { "tipo": "mirar", "texto": "Quantos cartões serão confirmados como afetados e quais comunicados os bancos emissores publicarão." }
+  ],
+  "caption": "A processadora argentina Prisma sofreu um hackeamento que teria comprometido dados de cerca de 1 milhão de cartões, segundo o iProUP.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#Argentina", "#cibersegurança", "#cartões", "#fintech", "#cripto"]
+}
