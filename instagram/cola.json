@@ -1,43 +1,6 @@
 {
   "uycryptonoticias": {
-    "pendientes": [
-      {
-        "id": "2026-12-30-coinbase-perdida-87-millones-solana",
-        "lang": "es",
-        "prioridad": 2,
-        "fechaNota": "2026-12-30T21:20:00.000Z",
-        "encolado": "2026-12-30T21:15:47.155Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2026-12-30-coinbase-perdida-87-millones-solana/01.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-30-coinbase-perdida-87-millones-solana/02.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-30-coinbase-perdida-87-millones-solana/03.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-30-coinbase-perdida-87-millones-solana/04.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-30-coinbase-perdida-87-millones-solana/05.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-30-coinbase-perdida-87-millones-solana/06.jpg",
-          "https://uycryptonews.com/instagram/es/2026-12-30-coinbase-perdida-87-millones-solana/07.jpg"
-        ],
-        "caption": "Coinbase estimó en USD 87,5 millones la pérdida de fondos propios por un fallo al procesar depósitos en Solana. Dice que ningún cliente perdió dinero.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Coinbase #Solana #seguridad #criptomonedas",
-        "historia": "https://uycryptonews.com/instagram/es/historias/2026-12-30-coinbase-perdida-87-millones-solana.jpg"
-      },
-      {
-        "id": "2027-01-01-inversion-vc-cripto-cae-40-2026",
-        "lang": "es",
-        "prioridad": 2,
-        "fechaNota": "2027-01-01T12:30:00.000Z",
-        "encolado": "2027-01-01T12:12:25.299Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2027-01-01-inversion-vc-cripto-cae-40-2026/01.jpg",
-          "https://uycryptonews.com/instagram/es/2027-01-01-inversion-vc-cripto-cae-40-2026/02.jpg",
-          "https://uycryptonews.com/instagram/es/2027-01-01-inversion-vc-cripto-cae-40-2026/03.jpg",
-          "https://uycryptonews.com/instagram/es/2027-01-01-inversion-vc-cripto-cae-40-2026/04.jpg",
-          "https://uycryptonews.com/instagram/es/2027-01-01-inversion-vc-cripto-cae-40-2026/05.jpg",
-          "https://uycryptonews.com/instagram/es/2027-01-01-inversion-vc-cripto-cae-40-2026/06.jpg",
-          "https://uycryptonews.com/instagram/es/2027-01-01-inversion-vc-cripto-cae-40-2026/07.jpg"
-        ],
-        "caption": "Las startups cripto levantaron más de USD 12.000 millones en 2026, cerca de 40% menos que en 2025, según The Block.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#criptomonedas #fintech #startups #stablecoins #inversion",
-        "historia": "https://uycryptonews.com/instagram/es/historias/2027-01-01-inversion-vc-cripto-cae-40-2026.jpg"
-      }
-    ],
+    "pendientes": [],
     "publicados": [
       {
         "id": "2026-12-03-bitcoin-cae-alerta-nsa-criptografia-cuantica",
@@ -293,6 +256,13 @@
         "mediaId": "18365614933168955",
         "publicadoEn": "2027-01-01T01:37:35.906Z",
         "historiaId": "17889676662523220"
+      },
+      {
+        "id": "2027-01-01-inversion-vc-cripto-cae-40-2026",
+        "fecha": "2027-01-01",
+        "mediaId": "18459174832121532",
+        "publicadoEn": "2027-01-01T20:49:59.521Z",
+        "historiaId": "18658942243003818"
       }
     ],
     "descartados": [
@@ -385,29 +355,16 @@
         "id": "2026-12-30-diputada-strada-blockchain-compras-estado",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-31"
+      },
+      {
+        "id": "2026-12-30-coinbase-perdida-87-millones-solana",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2027-01-01"
       }
     ]
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-30-coinbase-perdida-87-millones-solana",
-        "lang": "en",
-        "prioridad": 2,
-        "fechaNota": "2026-12-30T21:20:00.000Z",
-        "encolado": "2026-12-30T21:15:47.158Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-30-coinbase-perdida-87-millones-solana/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-30-coinbase-perdida-87-millones-solana/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-30-coinbase-perdida-87-millones-solana/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-30-coinbase-perdida-87-millones-solana/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-30-coinbase-perdida-87-millones-solana/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-30-coinbase-perdida-87-millones-solana/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-30-coinbase-perdida-87-millones-solana/07.jpg"
-        ],
-        "caption": "Coinbase estimated at $87.5 million the loss of its own funds from a bug in processing Solana deposits. It says no customer lost money.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Coinbase #Solana #cryptosecurity #crypto",
-        "historia": "https://uycryptonews.com/instagram/en/historias/2026-12-30-coinbase-perdida-87-millones-solana.jpg"
-      },
       {
         "id": "2026-12-31-nsa-cripto-curvas-elipticas-bitcoin",
         "lang": "en",
@@ -744,29 +701,16 @@
         "id": "2026-12-30-diputada-strada-blockchain-compras-estado",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-31"
+      },
+      {
+        "id": "2026-12-30-coinbase-perdida-87-millones-solana",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2027-01-01"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-30-coinbase-perdida-87-millones-solana",
-        "lang": "pt",
-        "prioridad": 2,
-        "fechaNota": "2026-12-30T21:20:00.000Z",
-        "encolado": "2026-12-30T21:15:47.159Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-30-coinbase-perdida-87-millones-solana/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-30-coinbase-perdida-87-millones-solana/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-30-coinbase-perdida-87-millones-solana/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-30-coinbase-perdida-87-millones-solana/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-30-coinbase-perdida-87-millones-solana/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-30-coinbase-perdida-87-millones-solana/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-30-coinbase-perdida-87-millones-solana/07.jpg"
-        ],
-        "caption": "A Coinbase estimou em US$ 87,5 milhões a perda de fundos próprios por uma falha ao processar depósitos na Solana. Diz que nenhum cliente perdeu dinheiro.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Coinbase #Solana #segurancacripto #criptomoedas",
-        "historia": "https://uycryptonews.com/instagram/pt/historias/2026-12-30-coinbase-perdida-87-millones-solana.jpg"
-      },
       {
         "id": "2026-12-31-nsa-cripto-curvas-elipticas-bitcoin",
         "lang": "pt",
@@ -1103,6 +1047,11 @@
         "id": "2026-12-30-diputada-strada-blockchain-compras-estado",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2026-12-31"
+      },
+      {
+        "id": "2026-12-30-coinbase-perdida-87-millones-solana",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2027-01-01"
       }
     ]
   }
