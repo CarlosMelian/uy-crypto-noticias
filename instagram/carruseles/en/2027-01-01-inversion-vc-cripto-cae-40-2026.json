@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Venture capital", "titulo": "Crypto venture funding fell 40% in 2026" },
+    { "tipo": "pasó", "texto": "Crypto companies raised more than $12 billion across 480+ deals, per The Block. In 2025 it was about $20 billion across 1,264." },
+    { "tipo": "pasó", "texto": "Fewer but bigger rounds: the median rose from $5 million to $8 million. Prediction markets took 27% of the money." },
+    { "tipo": "dato", "cifra": "-40%", "pie": "drop in money raised by crypto startups in 2026." },
+    { "tipo": "importa", "texto": "If investors keep favoring payments and financial services, wallets, remittances and dollar-savings products could have better odds of getting funded." },
+    { "tipo": "mirar", "texto": "Whether Q4, the year's lowest, marks a floor, and how much capital reaches payments." }
+  ],
+  "caption": "Crypto startups raised more than $12 billion in 2026, about 40% less than in 2025, according to The Block.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#crypto", "#fintech", "#venturecapital", "#stablecoins", "#LatAm"]
+}

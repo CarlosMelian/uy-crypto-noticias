@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Capital de riesgo", "titulo": "El capital de riesgo en cripto cayó 40% en 2026" },
+    { "tipo": "pasó", "texto": "Las empresas cripto levantaron más de USD 12.000 millones en más de 480 acuerdos, según The Block. En 2025 fueron unos USD 20.000 millones en 1.264." },
+    { "tipo": "pasó", "texto": "Hubo menos rondas, pero más grandes: la mediana subió de USD 5 a USD 8 millones. Los mercados de predicción se llevaron 27% del dinero." },
+    { "tipo": "dato", "cifra": "-40%", "pie": "cayó el dinero levantado por las startups cripto en 2026." },
+    { "tipo": "importa", "texto": "Si los inversores siguen apostando por pagos y servicios financieros, billeteras, remesas y ahorro en dólares podrían tener más chances de financiarse." },
+    { "tipo": "mirar", "texto": "Si el cuarto trimestre, el más bajo del año, marca un piso y cuánto capital llega a pagos." }
+  ],
+  "caption": "Las startups cripto levantaron más de USD 12.000 millones en 2026, cerca de 40% menos que en 2025, según The Block.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#criptomonedas", "#fintech", "#startups", "#stablecoins", "#inversion"]
+}

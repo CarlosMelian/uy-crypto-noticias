@@ -1,0 +1,13 @@
+{
+  "prioridad": 2,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Capital de risco", "titulo": "O capital de risco em cripto caiu 40% em 2026" },
+    { "tipo": "pasó", "texto": "As empresas de cripto captaram mais de US$ 12 bilhões em mais de 480 negócios, segundo o The Block. Em 2025 foram cerca de US$ 20 bilhões em 1.264." },
+    { "tipo": "pasó", "texto": "Menos rodadas, porém maiores: a mediana subiu de US$ 5 para US$ 8 milhões. Os mercados de previsão levaram 27% do dinheiro." },
+    { "tipo": "dato", "cifra": "-40%", "pie": "queda no dinheiro captado pelas startups cripto em 2026." },
+    { "tipo": "importa", "texto": "Se os investidores continuarem apostando em pagamentos e serviços financeiros, carteiras, remessas e poupança em dólar poderiam ter mais chances de financiamento." },
+    { "tipo": "mirar", "texto": "Se o quarto trimestre, o mais baixo do ano, marca um piso e quanto capital chega a pagamentos." }
+  ],
+  "caption": "As startups cripto captaram mais de US$ 12 bilhões em 2026, cerca de 40% menos que em 2025, segundo o The Block.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.",
+  "hashtags": ["#criptomoedas", "#fintech", "#capitaldeRisco", "#stablecoins", "#AmericaLatina"]
+}
