@@ -1,0 +1,9 @@
+{"prioridad":3,"slides":[
+{"tipo":"portada","etiqueta":"Binance","titulo":"Binance Wallet suspende el puente Relay tras un ataque de USD 10,9 millones"},
+{"tipo":"pasó","texto":"Una falla en el registro de depósitos de Relay Protocol permitió al atacante liberar fondos contra depósitos ficticios."},
+{"tipo":"pasó","texto":"El contrato tenía 53 ETH, pero el código contabilizó cerca de 6.200 ETH. Lo robado quedó en 6.662,8 ETH en dos direcciones."},
+{"tipo":"dato","cifra":"USD 10,9 M","pie":"Robo estimado, según CriptoNoticias."},
+{"tipo":"importa","texto":"Quien cambia pesos por stablecoins o envía remesas entre cadenas podría depender de contratos de terceros dentro de una app conocida. Revisar permisos sería buena higiene."},
+{"tipo":"mirar","texto":"Si Relay publica la causa completa y una fecha de reanudación, y si Binance Wallet reactiva la ruta."}],
+"caption":"Binance Wallet suspendió su ruta de intercambio multicadena operada por Relay tras un ataque. Binance dice que sus usuarios no tuvieron pérdidas directas.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+"hashtags":["#Binance","#hackeo","#Ethereum","#seguridadcripto"]}

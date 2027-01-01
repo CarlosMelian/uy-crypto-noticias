@@ -1,6 +1,43 @@
 {
   "uycryptonoticias": {
-    "pendientes": [],
+    "pendientes": [
+      {
+        "id": "2027-01-01-relay-binance-wallet-puente-hackeo",
+        "lang": "es",
+        "prioridad": 3,
+        "fechaNota": "2027-01-01T21:20:00.000Z",
+        "encolado": "2027-01-01T21:15:21.440Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/es/2027-01-01-relay-binance-wallet-puente-hackeo/01.jpg",
+          "https://uycryptonews.com/instagram/es/2027-01-01-relay-binance-wallet-puente-hackeo/02.jpg",
+          "https://uycryptonews.com/instagram/es/2027-01-01-relay-binance-wallet-puente-hackeo/03.jpg",
+          "https://uycryptonews.com/instagram/es/2027-01-01-relay-binance-wallet-puente-hackeo/04.jpg",
+          "https://uycryptonews.com/instagram/es/2027-01-01-relay-binance-wallet-puente-hackeo/05.jpg",
+          "https://uycryptonews.com/instagram/es/2027-01-01-relay-binance-wallet-puente-hackeo/06.jpg",
+          "https://uycryptonews.com/instagram/es/2027-01-01-relay-binance-wallet-puente-hackeo/07.jpg"
+        ],
+        "caption": "Binance Wallet suspendió su ruta de intercambio multicadena operada por Relay tras un ataque. Binance dice que sus usuarios no tuvieron pérdidas directas.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Binance #hackeo #Ethereum #seguridadcripto",
+        "historia": "https://uycryptonews.com/instagram/es/historias/2027-01-01-relay-binance-wallet-puente-hackeo.jpg"
+      },
+      {
+        "id": "2027-01-01-billeteras-satoshi-despiertan-2026",
+        "lang": "es",
+        "prioridad": 2,
+        "fechaNota": "2027-01-01T21:20:00.000Z",
+        "encolado": "2027-01-01T21:15:21.489Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/es/2027-01-01-billeteras-satoshi-despiertan-2026/01.jpg",
+          "https://uycryptonews.com/instagram/es/2027-01-01-billeteras-satoshi-despiertan-2026/02.jpg",
+          "https://uycryptonews.com/instagram/es/2027-01-01-billeteras-satoshi-despiertan-2026/03.jpg",
+          "https://uycryptonews.com/instagram/es/2027-01-01-billeteras-satoshi-despiertan-2026/04.jpg",
+          "https://uycryptonews.com/instagram/es/2027-01-01-billeteras-satoshi-despiertan-2026/05.jpg",
+          "https://uycryptonews.com/instagram/es/2027-01-01-billeteras-satoshi-despiertan-2026/06.jpg",
+          "https://uycryptonews.com/instagram/es/2027-01-01-billeteras-satoshi-despiertan-2026/07.jpg"
+        ],
+        "caption": "Según Decrypt, los bitcoin más antiguos se movieron en 2026 a un ritmo inusual, con picos en diciembre.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Bitcoin #Satoshi #criptomonedas #cuántica",
+        "historia": "https://uycryptonews.com/instagram/es/historias/2027-01-01-billeteras-satoshi-despiertan-2026.jpg"
+      }
+    ],
     "publicados": [
       {
         "id": "2026-12-03-bitcoin-cae-alerta-nsa-criptografia-cuantica",
@@ -418,6 +455,42 @@
         ],
         "caption": "Crypto startups raised more than $12 billion in 2026, about 40% less than in 2025, according to The Block.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#crypto #fintech #venturecapital #stablecoins #LatAm",
         "historia": "https://uycryptonews.com/instagram/en/historias/2027-01-01-inversion-vc-cripto-cae-40-2026.jpg"
+      },
+      {
+        "id": "2027-01-01-relay-binance-wallet-puente-hackeo",
+        "lang": "en",
+        "prioridad": 3,
+        "fechaNota": "2027-01-01T21:20:00.000Z",
+        "encolado": "2027-01-01T21:15:21.441Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/en/2027-01-01-relay-binance-wallet-puente-hackeo/01.jpg",
+          "https://uycryptonews.com/instagram/en/2027-01-01-relay-binance-wallet-puente-hackeo/02.jpg",
+          "https://uycryptonews.com/instagram/en/2027-01-01-relay-binance-wallet-puente-hackeo/03.jpg",
+          "https://uycryptonews.com/instagram/en/2027-01-01-relay-binance-wallet-puente-hackeo/04.jpg",
+          "https://uycryptonews.com/instagram/en/2027-01-01-relay-binance-wallet-puente-hackeo/05.jpg",
+          "https://uycryptonews.com/instagram/en/2027-01-01-relay-binance-wallet-puente-hackeo/06.jpg",
+          "https://uycryptonews.com/instagram/en/2027-01-01-relay-binance-wallet-puente-hackeo/07.jpg"
+        ],
+        "caption": "Binance Wallet suspended its cross-chain swap route run by Relay after an exploit. Binance says its users had no direct losses.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Binance #crypto #Ethereum #cryptosecurity",
+        "historia": "https://uycryptonews.com/instagram/en/historias/2027-01-01-relay-binance-wallet-puente-hackeo.jpg"
+      },
+      {
+        "id": "2027-01-01-billeteras-satoshi-despiertan-2026",
+        "lang": "en",
+        "prioridad": 2,
+        "fechaNota": "2027-01-01T21:20:00.000Z",
+        "encolado": "2027-01-01T21:15:21.491Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/en/2027-01-01-billeteras-satoshi-despiertan-2026/01.jpg",
+          "https://uycryptonews.com/instagram/en/2027-01-01-billeteras-satoshi-despiertan-2026/02.jpg",
+          "https://uycryptonews.com/instagram/en/2027-01-01-billeteras-satoshi-despiertan-2026/03.jpg",
+          "https://uycryptonews.com/instagram/en/2027-01-01-billeteras-satoshi-despiertan-2026/04.jpg",
+          "https://uycryptonews.com/instagram/en/2027-01-01-billeteras-satoshi-despiertan-2026/05.jpg",
+          "https://uycryptonews.com/instagram/en/2027-01-01-billeteras-satoshi-despiertan-2026/06.jpg",
+          "https://uycryptonews.com/instagram/en/2027-01-01-billeteras-satoshi-despiertan-2026/07.jpg"
+        ],
+        "caption": "According to Decrypt, the oldest bitcoin moved at an unusual pace in 2026, with peaks in December.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Bitcoin #Satoshi #crypto #quantum",
+        "historia": "https://uycryptonews.com/instagram/en/historias/2027-01-01-billeteras-satoshi-despiertan-2026.jpg"
       }
     ],
     "publicados": [],
@@ -764,6 +837,42 @@
         ],
         "caption": "As startups cripto captaram mais de US$ 12 bilhões em 2026, cerca de 40% menos que em 2025, segundo o The Block.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#criptomoedas #fintech #capitaldeRisco #stablecoins #AmericaLatina",
         "historia": "https://uycryptonews.com/instagram/pt/historias/2027-01-01-inversion-vc-cripto-cae-40-2026.jpg"
+      },
+      {
+        "id": "2027-01-01-relay-binance-wallet-puente-hackeo",
+        "lang": "pt",
+        "prioridad": 3,
+        "fechaNota": "2027-01-01T21:20:00.000Z",
+        "encolado": "2027-01-01T21:15:21.442Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/pt/2027-01-01-relay-binance-wallet-puente-hackeo/01.jpg",
+          "https://uycryptonews.com/instagram/pt/2027-01-01-relay-binance-wallet-puente-hackeo/02.jpg",
+          "https://uycryptonews.com/instagram/pt/2027-01-01-relay-binance-wallet-puente-hackeo/03.jpg",
+          "https://uycryptonews.com/instagram/pt/2027-01-01-relay-binance-wallet-puente-hackeo/04.jpg",
+          "https://uycryptonews.com/instagram/pt/2027-01-01-relay-binance-wallet-puente-hackeo/05.jpg",
+          "https://uycryptonews.com/instagram/pt/2027-01-01-relay-binance-wallet-puente-hackeo/06.jpg",
+          "https://uycryptonews.com/instagram/pt/2027-01-01-relay-binance-wallet-puente-hackeo/07.jpg"
+        ],
+        "caption": "A Binance Wallet suspendeu sua rota de troca entre redes operada pelo Relay após um ataque. A Binance diz que seus usuários não tiveram perdas diretas.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Binance #cripto #Ethereum #segurancacripto",
+        "historia": "https://uycryptonews.com/instagram/pt/historias/2027-01-01-relay-binance-wallet-puente-hackeo.jpg"
+      },
+      {
+        "id": "2027-01-01-billeteras-satoshi-despiertan-2026",
+        "lang": "pt",
+        "prioridad": 2,
+        "fechaNota": "2027-01-01T21:20:00.000Z",
+        "encolado": "2027-01-01T21:15:21.491Z",
+        "imagenes": [
+          "https://uycryptonews.com/instagram/pt/2027-01-01-billeteras-satoshi-despiertan-2026/01.jpg",
+          "https://uycryptonews.com/instagram/pt/2027-01-01-billeteras-satoshi-despiertan-2026/02.jpg",
+          "https://uycryptonews.com/instagram/pt/2027-01-01-billeteras-satoshi-despiertan-2026/03.jpg",
+          "https://uycryptonews.com/instagram/pt/2027-01-01-billeteras-satoshi-despiertan-2026/04.jpg",
+          "https://uycryptonews.com/instagram/pt/2027-01-01-billeteras-satoshi-despiertan-2026/05.jpg",
+          "https://uycryptonews.com/instagram/pt/2027-01-01-billeteras-satoshi-despiertan-2026/06.jpg",
+          "https://uycryptonews.com/instagram/pt/2027-01-01-billeteras-satoshi-despiertan-2026/07.jpg"
+        ],
+        "caption": "Segundo o Decrypt, os bitcoins mais antigos se moveram em 2026 num ritmo incomum, com picos em dezembro.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Bitcoin #Satoshi #cripto #quantica",
+        "historia": "https://uycryptonews.com/instagram/pt/historias/2027-01-01-billeteras-satoshi-despiertan-2026.jpg"
       }
     ],
     "publicados": [],

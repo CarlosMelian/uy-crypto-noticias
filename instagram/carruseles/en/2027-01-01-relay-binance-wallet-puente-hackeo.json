@@ -1,0 +1,9 @@
+{"prioridad":3,"slides":[
+{"tipo":"portada","etiqueta":"Binance","titulo":"Binance Wallet suspends Relay bridge after $10.9 million exploit"},
+{"tipo":"pasó","texto":"A flaw in Relay Protocol's deposit registry let an attacker release funds against fictitious deposits."},
+{"tipo":"pasó","texto":"The contract held 53 ETH, but the code recorded about 6,200 ETH. The loot ended up as 6,662.8 ETH in two addresses."},
+{"tipo":"dato","cifra":"$10.9M","pie":"Estimated theft, per CriptoNoticias."},
+{"tipo":"importa","texto":"People swapping local-currency funds into stablecoins or sending remittances across chains could depend on third-party contracts inside a familiar app. Reviewing permissions could be good hygiene."},
+{"tipo":"mirar","texto":"Whether Relay publishes the full cause and a restart date, and whether Binance Wallet re-enables the route."}],
+"caption":"Binance Wallet suspended its cross-chain swap route run by Relay after an exploit. Binance says its users had no direct losses.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+"hashtags":["#Binance","#crypto","#Ethereum","#cryptosecurity"]}

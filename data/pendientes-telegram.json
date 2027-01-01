@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "2027-01-01-relay-binance-wallet-puente-hackeo",
+    "titulo": "Binance Wallet suspende el puente Relay tras un ataque de USD 10,9 millones",
+    "texto": "🚨 Binance Wallet suspendió su ruta de intercambio multicadena operada por Relay tras un ataque que, según CriptoNoticias, habría dejado un robo de unos USD 10,9 millones. Binance asegura que sus usuarios no sufrieron pérdidas directas y pide revocar permisos.",
+    "fuente": {
+      "nombre": "CriptoNoticias",
+      "url": "https://www.criptonoticias.com/seguridad-bitcoin/binance-wallet-suspende-puente-relay-tras-incidente-seguridad/"
+    }
+  },
+  {
+    "id": "2027-01-01-billeteras-satoshi-despiertan-2026",
+    "titulo": "Las billeteras de la era de Satoshi se despertaron como nunca en 2026",
+    "texto": "👀 2026 fue el año en que más se movieron los bitcoin de la era de Satoshi: un minero despertó 15.400 BTC (unos USD 714 millones) desde diciembre. Decrypt repasa quiénes fueron y por qué podría estar pasando ahora.",
+    "fuente": {
+      "nombre": "Decrypt",
+      "url": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026"
+    }
+  }
+]
