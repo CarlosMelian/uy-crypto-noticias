@@ -2,24 +2,6 @@
   "uycryptonoticias": {
     "pendientes": [
       {
-        "id": "2027-01-01-relay-binance-wallet-puente-hackeo",
-        "lang": "es",
-        "prioridad": 3,
-        "fechaNota": "2027-01-01T21:20:00.000Z",
-        "encolado": "2027-01-01T21:15:21.440Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/es/2027-01-01-relay-binance-wallet-puente-hackeo/01.jpg",
-          "https://uycryptonews.com/instagram/es/2027-01-01-relay-binance-wallet-puente-hackeo/02.jpg",
-          "https://uycryptonews.com/instagram/es/2027-01-01-relay-binance-wallet-puente-hackeo/03.jpg",
-          "https://uycryptonews.com/instagram/es/2027-01-01-relay-binance-wallet-puente-hackeo/04.jpg",
-          "https://uycryptonews.com/instagram/es/2027-01-01-relay-binance-wallet-puente-hackeo/05.jpg",
-          "https://uycryptonews.com/instagram/es/2027-01-01-relay-binance-wallet-puente-hackeo/06.jpg",
-          "https://uycryptonews.com/instagram/es/2027-01-01-relay-binance-wallet-puente-hackeo/07.jpg"
-        ],
-        "caption": "Binance Wallet suspendió su ruta de intercambio multicadena operada por Relay tras un ataque. Binance dice que sus usuarios no tuvieron pérdidas directas.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.\n\n#Binance #hackeo #Ethereum #seguridadcripto",
-        "historia": "https://uycryptonews.com/instagram/es/historias/2027-01-01-relay-binance-wallet-puente-hackeo.jpg"
-      },
-      {
         "id": "2027-01-01-billeteras-satoshi-despiertan-2026",
         "lang": "es",
         "prioridad": 2,
@@ -300,6 +282,13 @@
         "mediaId": "18459174832121532",
         "publicadoEn": "2027-01-01T20:49:59.521Z",
         "historiaId": "18658942243003818"
+      },
+      {
+        "id": "2027-01-01-relay-binance-wallet-puente-hackeo",
+        "fecha": "2027-01-01",
+        "mediaId": "18359634061268631",
+        "publicadoEn": "2027-01-02T01:57:01.911Z",
+        "historiaId": "18124928737960320"
       }
     ],
     "descartados": [
@@ -402,24 +391,6 @@
   },
   "uycryptonews": {
     "pendientes": [
-      {
-        "id": "2026-12-31-nsa-cripto-curvas-elipticas-bitcoin",
-        "lang": "en",
-        "prioridad": 3,
-        "fechaNota": "2026-12-31T12:20:00.000Z",
-        "encolado": "2026-12-31T12:11:10.686Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/en/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin/01.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin/02.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin/03.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin/04.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin/05.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin/06.jpg",
-          "https://uycryptonews.com/instagram/en/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin/07.jpg"
-        ],
-        "caption": "The NSA and four other U.S. agencies urged faster migration to post-quantum cryptography. Their list covers the elliptic curve Bitcoin uses, though the notice never names the network.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.\n\n#Bitcoin #NSA #cryptosecurity #crypto",
-        "historia": "https://uycryptonews.com/instagram/en/historias/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin.jpg"
-      },
       {
         "id": "2026-12-31-prisma-hackeo-tarjetas-argentina",
         "lang": "en",
@@ -779,29 +750,16 @@
         "id": "2026-12-30-coinbase-perdida-87-millones-solana",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2027-01-01"
+      },
+      {
+        "id": "2026-12-31-nsa-cripto-curvas-elipticas-bitcoin",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2027-01-01"
       }
     ]
   },
   "uycryptonewsbr": {
     "pendientes": [
-      {
-        "id": "2026-12-31-nsa-cripto-curvas-elipticas-bitcoin",
-        "lang": "pt",
-        "prioridad": 3,
-        "fechaNota": "2026-12-31T12:20:00.000Z",
-        "encolado": "2026-12-31T12:11:10.686Z",
-        "imagenes": [
-          "https://uycryptonews.com/instagram/pt/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin/01.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin/02.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin/03.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin/04.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin/05.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin/06.jpg",
-          "https://uycryptonews.com/instagram/pt/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin/07.jpg"
-        ],
-        "caption": "A NSA e outras quatro agências dos EUA pediram acelerar a migração para a criptografia pós-quântica. A lista inclui a curva elíptica que o Bitcoin usa, embora o aviso não cite a rede.\n\nA notícia completa, com as fontes, está em uycryptonews.com/pt (link na bio).\n\nInformação, não recomendação de investimento.\n\n#Bitcoin #NSA #segurança #criptomoedas",
-        "historia": "https://uycryptonews.com/instagram/pt/historias/2026-12-31-nsa-cripto-curvas-elipticas-bitcoin.jpg"
-      },
       {
         "id": "2026-12-31-prisma-hackeo-tarjetas-argentina",
         "lang": "pt",
@@ -1159,6 +1117,11 @@
       },
       {
         "id": "2026-12-30-coinbase-perdida-87-millones-solana",
+        "motivo": "más de 36 h sin publicarse",
+        "fecha": "2027-01-01"
+      },
+      {
+        "id": "2026-12-31-nsa-cripto-curvas-elipticas-bitcoin",
         "motivo": "más de 36 h sin publicarse",
         "fecha": "2027-01-01"
       }
