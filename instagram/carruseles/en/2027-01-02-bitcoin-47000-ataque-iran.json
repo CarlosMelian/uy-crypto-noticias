@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin falls below $47,000 after new U.S. and Israeli strikes on Iran" },
+    { "tipo": "pasó", "texto": "Bitcoin fell below $47,000 on the first day of 2027, after the U.S. and Israel struck targets in Iran and Tehran fired missiles toward Israel." },
+    { "tipo": "pasó", "texto": "The drop erased the year-end rally, which had taken it as high as $51,636 on Thursday. Still, 2026 ended with a 43.6% loss." },
+    { "tipo": "dato", "cifra": "-43.6%", "pie": "What bitcoin lost in 2026, according to Bitcoin Magazine." },
+    { "tipo": "importa", "texto": "People in Latin America who save in bitcoin could be reminded that its price reacts to geopolitics and interest rates. More expensive oil could add inflation pressure." },
+    { "tipo": "mirar", "texto": "Whether it regains the $50,000 area, and how the conflict, oil and Fed rates develop." }
+  ],
+  "caption": "Bitcoin fell below $47,000 after new U.S. and Israeli strikes on Iran, according to Bitcoin Magazine.\n\nThe full story, with its sources, is on uycryptonews.com/en (link in bio).\n\nNews, not financial advice.",
+  "hashtags": ["#Bitcoin", "#Iran", "#oil", "#crypto", "#markets"]
+}

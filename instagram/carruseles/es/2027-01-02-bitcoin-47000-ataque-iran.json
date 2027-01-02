@@ -1,0 +1,13 @@
+{
+  "prioridad": 3,
+  "slides": [
+    { "tipo": "portada", "etiqueta": "Bitcoin", "titulo": "Bitcoin cae bajo USD 47.000 tras nuevos ataques de EE. UU. e Israel a Irán" },
+    { "tipo": "pasó", "texto": "Bitcoin bajó de USD 47.000 el primer día de 2027, después de que EE. UU. e Israel atacaran objetivos en Irán y Teherán respondiera con misiles hacia Israel." },
+    { "tipo": "pasó", "texto": "La caída borró el repunte de fin de año, que lo llevó hasta USD 51.636 el jueves. Aun así, 2026 cerró con una pérdida de 43,6%." },
+    { "tipo": "dato", "cifra": "-43,6%", "pie": "Lo que perdió bitcoin en 2026, según Bitcoin Magazine." },
+    { "tipo": "importa", "texto": "Quien ahorra en bitcoin en la región podría ver otra vez que su precio reacciona a la geopolítica y a las tasas. Un petróleo más caro podría sumar presión inflacionaria." },
+    { "tipo": "mirar", "texto": "Si recupera la zona de USD 50.000 y cómo evolucionan el conflicto, el petróleo y las tasas de la Fed." }
+  ],
+  "caption": "Bitcoin cayó por debajo de USD 47.000 tras los nuevos ataques de EE. UU. e Israel a Irán, según Bitcoin Magazine.\n\nLa nota completa, con sus fuentes, está en uycryptonews.com (link en la bio).\n\nInformación, no consejo financiero.",
+  "hashtags": ["#Bitcoin", "#Irán", "#petróleo", "#criptomonedas", "#mercados"]
+}
